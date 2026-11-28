@@ -106,7 +106,7 @@
 
 > CORE Banking System 的 CORE 是 **C**entralized **O**nline **R**eal-time **E**xchange（集中式在线实时交互）的缩写，并非字面"核心"之意。
 
-> **演进细节的去处**：五大建设模式（外购 / 外包 / 自研 / 主导 / 托管）属换代实施方法，见 [migration.md](migration.md)「五大建设模式」；主机技术栈（z/OS / COBOL / DB2 / CICS）与 COBOL 兴衰属历史科普，见 [resources.md](resources.md)「主机时代技术栈与语言科普」；金融科技三阶段见 [timeline.md](timeline.md)「补充视角：金融科技的三个阶段」。本节只保留"是什么 / 边界在哪"的主线。
+> **演进细节的去处**：五大建设模式（外购 / 外包 / 自研 / 主导 / 托管）属换代实施方法，见 [delivery.md](delivery.md)「五大建设模式」；主机技术栈（z/OS / COBOL / DB2 / CICS）与 COBOL 兴衰属历史科普，见 [resources.md](resources.md)「主机时代技术栈与语言科普」；金融科技三阶段见 [timeline.md](timeline.md)「补充视角：金融科技的三个阶段」。本节只保留"是什么 / 边界在哪"的主线。
 
 ### 功能边界：核心是什么、不是什么
 
