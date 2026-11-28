@@ -1,4 +1,4 @@
-# 分布式核心银行发展时间线（2014—2026）
+# 银行分布式核心系统发展时间线（2014—2026）
 
 > 按时间轴组织 [cases.md](cases.md)、[databases.md](databases.md)、[papers.md](papers.md)、[vendors.md](vendors.md) 中的事件，覆盖 2014—2024 年的历史脉络。
 >
