@@ -52,7 +52,7 @@
 | [deposits.md](deposits.md) | **存款业务**（7 篇）：存款（一/二）、支取方式、计提、自贸区、不动户/久悬户 |
 | [loans.md](loans.md) | **贷款业务**（8 篇）：贷款（一~四）、账单分期、贷款流程科普与入门 |
 
-> **篇数与打散去向**：本组三篇业务教程为「账务处理」10 篇、「存款业务」7 篇、「贷款业务」8 篇独立成篇（文件名用英文）；业务建模一篇为跨案例方法提炼，不属于公众号文章。「银行核心系统」专辑 **51 篇**与「整体认知」**23 篇**已全部按主题打散融入前面各组文档——架构技术/灾备/微服务入 [architecture.md](architecture.md) 与 [application.md](application.md)，7×24/批量/双余额/产品工厂入 [application.md](application.md)，分表分区/SQL/死锁/缓存入 [databases.md](databases.md) / [middleware.md](middleware.md)，账户体系/银行卡入 [accounting.md](accounting.md)、技术演进入 [concepts.md](concepts.md)，迁移与测试入 [migration.md](migration.md)，厂商名单/金融科技观察入 [vendors.md](vendors.md) / [cases.md](cases.md)，CRS 入 [papers.md](papers.md)，工程工具与职业成长入 [resources.md](resources.md)。跨专辑去重后共 **88 篇**，每篇保留原文链接。
+> **篇数与打散去向**：本组三篇业务教程为「账务处理」10 篇、「存款业务」7 篇、「贷款业务」8 篇独立成篇（文件名用英文）；业务建模一篇为跨案例方法提炼，不属于公众号文章。「银行核心系统」专辑 **51 篇**与「整体认知」**23 篇**已全部按主题打散融入前面各组文档——架构技术/灾备/微服务入 [architecture.md](architecture.md) 与 [application.md](application.md)，7×24/批量/双余额/产品工厂入 [application.md](application.md)，分表分区/SQL/死锁/缓存入 [databases.md](databases.md) / [middleware.md](middleware.md)，账户体系/银行卡入 [accounting.md](accounting.md)、技术演进入 [concepts.md](concepts.md)，迁移与测试入 [migration.md](migration.md)，厂商名单入 [vendors.md](vendors.md)，金融科技观察（含 P2P 风险反思）与工程工具、职业成长入 [resources.md](resources.md)，CRS 入 [papers.md](papers.md)。跨专辑去重后共 **88 篇**，每篇保留原文链接。
 
 ### 六、实践、市场与查阅
 
