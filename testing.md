@@ -69,7 +69,7 @@
 - **容量规划前置**：按峰值 TPS 留余量（密码服务留 1.5—2 倍，见 [security.md](security.md)）；压分片键——携带/不携带分片键的 TPS 差异、跨分片事务占比是银行核心迁移的关键指标（见 [databases.md](databases.md)）。
 - **混沌工程三要素**：故障注入场景（节点宕机、网络延迟/隔离、CPU 抢占、数据混乱、依赖服务异常）+ 爆炸半径控制与自动中止 + 可量化 SLA 断言。四川银行对注册中心、配置中心、文件传输、COS、数据库、密管系统等非核心依赖注入网络故障，验证对核心业务的影响程度。
 - **常态化演练机制**：恒丰银行基于混沌平台做红蓝对抗——每季度全员演练（覆盖全行应用、评分排名、累计 7 轮 1100+ 人次）、生产值班小组每月演练（结合 RTO/RPO 验证时效性）、新员工上岗前多轮模拟并达标准入；演练含合规测评、监控观测、应急处置、问题反馈、复盘考核闭环（来源：[恒丰银行混沌工程探索实践](https://www.fintechinchina.com/cases/9514)）。
-- **工具与原则**：ChaosBlade、Chaos Mesh 等工具的故障能力与爆炸半径控制见 [resources.md](resources.md)；混沌工程原则与 Jepsen/TLA+ 的分工见 [migration.md](migration.md)。
+- **工具与原则**：ChaosBlade、Chaos Mesh 等工具的故障能力与爆炸半径控制见 [resources.md](resources.md)；混沌工程原则与 Jepsen/TLA+ 的分工见 [migration.md](migration.md)。本节讲**测试阶段验证到什么标准**；生产环境的常态化演练体系、演练平台建设与数字化应急预案见 [operations.md](operations.md)「稳态运维」与 [ecc.md](ecc.md)。
 
 ## 测试数据与环境：脱敏是红线，构造是能力
 

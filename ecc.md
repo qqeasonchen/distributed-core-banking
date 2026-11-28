@@ -2,7 +2,7 @@
 
 银行分布式核心系统的稳定性不仅靠架构设计，还靠一套"异常发生时快速处置"的组织与工具能力。ECC（Enterprise Command Center，企业总控中心）与 UIOC（Urgent Incident Operations Center，紧急事件处理中心）是微众银行在这方面的核心机制：前者是 7×24 的监控告警中枢，后者是故障升级后的联合处置流程。UIOC 流程与告警治理两篇为微众基础科技产品部一手署名文章，总控中心空间介绍为第三方设计媒体转载，来源标注约定同 [cases.md](cases.md)。
 
-> 机房级 ECC 的动环监控、消防告警联动见 [infrastructure.md](infrastructure.md)；切换演练与故障注入属架构验证，见 [architecture.md](architecture.md) 与 [migration.md](migration.md)。本文先介绍 ECC 作为运维中枢的实体形态与职能定位，再聚焦**故障发生后的指挥流程与告警治理**，不与这些主题复述。
+> 机房级 ECC 的动环监控、消防告警联动见 [infrastructure.md](infrastructure.md)；切换演练与故障注入属架构验证，见 [architecture.md](architecture.md) 与 [migration.md](migration.md)；**平时的稳态运营**（可观测性、SLO、变更治理、容量成本、常态化演练、智能运维）见 [operations.md](operations.md)。本文先介绍 ECC 作为运维中枢的实体形态与职能定位，再聚焦**故障发生后的指挥流程与告警治理**，不与这些主题复述。
 
 ## ECC 总控中心：实体形态与职能定位（2025）
 
