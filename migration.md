@@ -139,7 +139,7 @@ cache.invalidate()    // ③ 失败 → 脏读
 
 来源：[Jepsen 官网与分析报告](https://jepsen.io/analyses)、[jepsen-io/jepsen 框架](https://github.com/jepsen-io/jepsen)、[Jepsen 方法论综述](https://www.scixa.com/article?lang=en&slug=jepsen-linearizability-testing)、[CockroachDB Jepsen 测试用例（bank/sets/register）](https://github.com/jepsen-io/cockroachdb)。
 
-> **分布式事务的去向**：分布式事务的两条路线（引擎层托管 / 应用层协调）与按场景选模式属应用架构方法，见 [application.md](application.md)「八、分布式事务：按场景选模式」；本文只保留迁移切换与一致性验证。
+> **分布式事务的去向**：分布式事务的两条路线（引擎层托管 / 应用层协调）与按场景选模式属应用架构方法，见 [application.md](application.md)「二、分布式事务：按场景选模式」；本文只保留迁移切换与一致性验证。
 
 ## 切换与灰度：控制爆炸半径
 

@@ -22,7 +22,7 @@
 | 文件 | 内容 |
 |---|---|
 | [architecture.md](architecture.md) | **分布式架构**（案例在前、方案在后）：蚂蚁 LDC 单元化、RZone/GZone/CZone、分片键与单元数量判据、流量路由与封闭、多活三形态、两地三中心 vs 异地多活、切换演练工艺、微众两地七中心、腾讯云六大设计要点与两条路线选型判据 |
-| [application.md](application.md) | **应用架构：核心账务与分布式应用方案**：热点账户、业会分离、双余额与毫秒级日切、产品工厂与参数化、数据标准与全链路追溯、分布式与微服务的应用边界、分布式事务两条路线（引擎托管 / 应用层协调）、应用集成与松耦合，附痛点—方案速查表 |
+| [application.md](application.md) | **应用架构：分布式应用方案**：分布式与微服务的应用边界、分布式事务两条路线（引擎层托管 / 应用层协调）与按场景选模式、应用集成与松耦合（综合前置 / 交易渠道 / 电子银行） |
 | [migration.md](migration.md) | **迁移工程**：不停机换引擎——渐进式替换与切片顺序、双写陷阱到 CDC、交易回放与一致性校验、故障注入对抗性验证、灰度切换控制爆炸半径、迁移完成判据 |
 | [delivery.md](delivery.md) | **建设交付实施**：全流程 WBS（总体架构→需求→设计→开发→测试→投产）、五大建设模式（外购/外包/自研/主导/托管）与利弊、设计阶段关键产物、项目启动期三件事（高阶需求 SOW→选型→差异分析） |
 | [security.md](security.md) | **安全与合规**（案例在前、方案在后）：国密改造（双算法适配器/范围分级/密评）、三级密钥体系与 HSM、金融数据分类分级、个人金融信息 C3/C2/C1 与账户模型、零信任与纵深防御、软件供应链治理（可信软件库双标签/SBOM）、合规落地节奏 |
@@ -50,11 +50,11 @@
 | 文件 | 内容 |
 |---|---|
 | [modeling.md](modeling.md) | **业务建模与领域模型**（案例在前、方案在后）：邮储企业级三模型五层级、中信银河模型驱动研发工艺、中小银行精简版建模、DDD 限界上下文与服务拆分、BIAN 参考架构、范围裁剪与落地五条判据 |
-| [accounting.md](accounting.md) | **账务处理与账户体系**（代堂鸣一手，14 篇）：账务处理 10 篇——资金业务同业 / 定价利息核算 / 清算体系 / 内部户 / 错账处理 / 账务设计与会计分录 / 第三方支付账务 / 银行会计科普；账户体系 4 篇——演进与层次 / 分类与结构模型 / 账户类型 / 银行卡 |
+| [accounting.md](accounting.md) | **账务处理与账户体系**：第一部分工程方案（案例在前、方案在后）——热点账户、业会分离与会计引擎、双余额与毫秒级日切、产品工厂与参数化、数据标准与全链路追溯、账务底座六条不变量、专项业务账务处理，附痛点—方案速查表与来源；第二部分代堂鸣一手 14 篇——账务处理 10 篇（资金业务同业 / 定价利息核算 / 清算 / 内部户 / 错账 / 账务设计与分录 / 第三方支付账务 / 银行会计科普）+ 账户体系 4 篇（演进与层次 / 分类与结构模型 / 账户类型 / 银行卡） |
 | [deposits.md](deposits.md) | **存款业务**（7 篇）：存款（一/二）、支取方式、计提、自贸区、不动户/久悬户 |
 | [loans.md](loans.md) | **贷款业务**（8 篇）：贷款（一~四）、账单分期、贷款流程科普与入门 |
 
-> **篇数与打散去向**：本组三篇业务教程为「账务处理」10 篇、「存款业务」7 篇、「贷款业务」8 篇独立成篇（文件名用英文）；业务建模一篇为跨案例方法提炼，不属于公众号文章。「银行核心系统」专辑 **51 篇**与「整体认知」**23 篇**已全部按主题打散融入前面各组文档——架构技术/灾备/微服务入 [architecture.md](architecture.md) 与 [application.md](application.md)，7×24/批量/双余额/产品工厂入 [application.md](application.md)，分表分区/SQL/死锁/缓存入 [databases.md](databases.md) / [middleware.md](middleware.md)，账户体系/银行卡入 [accounting.md](accounting.md)、技术演进入 [concepts.md](concepts.md)，迁移方法论入 [migration.md](migration.md)、建设实施过程入 [delivery.md](delivery.md)、测试阶段方法与质量保障入 [testing.md](testing.md)，厂商名单入 [vendors.md](vendors.md)，金融科技观察（含 P2P 风险反思）与工程工具、职业成长入 [resources.md](resources.md)，CRS 入 [papers.md](papers.md)。跨专辑去重后共 **88 篇**，每篇保留原文链接。
+> **篇数与打散去向**：本组三篇业务教程为「账务处理」10 篇、「存款业务」7 篇、「贷款业务」8 篇独立成篇（文件名用英文）；业务建模一篇为跨案例方法提炼，不属于公众号文章。「银行核心系统」专辑 **51 篇**与「整体认知」**23 篇**已全部按主题打散融入前面各组文档——架构技术/灾备/微服务入 [architecture.md](architecture.md) 与 [application.md](application.md)，7×24/批量/双余额/产品工厂入 [accounting.md](accounting.md)，分表分区/SQL/死锁/缓存入 [databases.md](databases.md) / [middleware.md](middleware.md)，账户体系/银行卡入 [accounting.md](accounting.md)、技术演进入 [concepts.md](concepts.md)，迁移方法论入 [migration.md](migration.md)、建设实施过程入 [delivery.md](delivery.md)、测试阶段方法与质量保障入 [testing.md](testing.md)，厂商名单入 [vendors.md](vendors.md)，金融科技观察（含 P2P 风险反思）与工程工具、职业成长入 [resources.md](resources.md)，CRS 入 [papers.md](papers.md)。跨专辑去重后共 **88 篇**，每篇保留原文链接。
 
 ### 六、实践、市场与查阅
 
@@ -65,7 +65,7 @@
 | [papers.md](papers.md) | **论文、白皮书与标准**：分布式数据库与共识事务论文、2024—2026 前沿、厂商白皮书（腾讯云分布式转型、SBOM）、金融科技蓝皮书专章、行业标准与监管文件（JR/T 0203/0204/0205、39 号文、PSD2/ISO 20022）、按用途查阅指引 |
 | [resources.md](resources.md) | **学习资源**：开源项目（基础/金融中间件/核心实现与可观测性）及起源时间线、按角色查阅、社区、认证课程、书单、架构专题与迁移工程方法体系 |
 
-从内容性质看，文档分为两层：`concepts.md` / `modeling.md` / `architecture.md` / `application.md` / `migration.md` / `delivery.md` / `security.md` / `testing.md` / `operations.md` 九份为**知识层**（对应上方第一、二、四组的 operations.md 及第五组的 modeling.md），从业界主流真实实践提炼可复用的方案、判据与踩坑经验；其余为**资料层**。两层互不复述、交叉索引——案例档案在资料层，方法与知识点在概念/业务建模/分布式架构/应用架构/迁移工程/建设交付/安全合规/测试质量/稳态运维九份文档。
+从内容性质看，文档分为两层：`concepts.md` / `modeling.md` / `architecture.md` / `application.md` / `accounting.md` / `migration.md` / `delivery.md` / `security.md` / `testing.md` / `operations.md` 十份为**知识层**（分布在上方第一、二、四、五组），从业界主流真实实践提炼可复用的方案、判据与踩坑经验；其余为**资料层**。两层互不复述、交叉索引——案例档案在资料层，方法与知识点在概念/业务建模/分布式架构/应用架构/账务处理/迁移工程/建设交付/安全合规/测试质量/稳态运维十份文档。
 
 ## 来源标注约定
 
