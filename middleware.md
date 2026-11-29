@@ -31,25 +31,6 @@
 
 来源：[实战 | 数字银行的云原生中间件探索与实践](https://mp.weixin.qq.com/s?__biz=MzIxMjI0NjQwNQ==&mid=2654194160&idx=1&sn=f187bc4b99963d9a8475b50344de5aed)（[短链](https://mp.weixin.qq.com/s/HsS46ePRPVSiXJdDzMnngg)，《金融电子化》，作者卢道和 / 陈广胜，微众银行基础科技产品部，2022-12，一手）。
 
-## 可观测性的中间件底座：Trace / Log / Metric 的组件选型（2022）
-
-上一节提到"借助可观测性平台用一笔交易流水还原完整交易路径"——这条能力的底座同样是中间件。微众银行高级开发工程师陈翼（Apache EventMesh Committer / Skywalking Contributor）在 ArchSummit 深圳 2022 披露了三大支柱的选型与改造：主角不是新建一套平台，而是**用消息、存储、采集类中间件把开源组件改造成能扛金融规模的基础设施**。
-
-| 支柱 | 开源方案在金融规模下的问题 | 中间件选型与改造 |
-|---|---|---|
-| **Trace 追踪** | TraceSDK 接入成本高、JavaAgent 接入风险高；后端高 TPS 写入带来高存储成本 | 对比 Skywalking / Pinpoint / OpenTelemetry / ElasticAPM 后选 Skywalking 为基础原型；在 JavaAgent 之上抽取埋点 TraceSDK，提供两种埋点方式供业务接入；服务端用 **TiDB** 存追踪数据，持续优化 Batch 写入、写入前压缩、写入前合并 |
-| **Log 日志** | ELK 存储成本高、日志高峰丢数据、数据脱敏困难 | 从 ELK 定制转向 **LOKI + Grafana**；用 **WeMQ 消息中间件**做缓存、**MSS-LOGIMPORT** 模块做日志导入，解决存储成本与定制脱敏 |
-| **Metric 指标** | 云原生主流 Prometheus 在行内需要统一入口 | **Prometheus + JavaAgent** 实现指标统一采集、统一存储查询，并基于 **WeMQ** 做指标共享与告警 |
-
-**组件层面的四个判断**：
-
-- **存储成本是金融规模下的第一约束**：Trace 数据高 TPS 写入，直接照搬开源方案存储成本失控；改造方向是写入侧（Batch / 压缩 / 合并）与存储选型（TiDB 存 Trace、LOKI 替 ELK）双管齐下，而不是先上平台再优化。
-- **消息中间件是可观测性数据总线的枢纽**：WeMQ 同时承担日志缓存与指标共享 / 告警，与它在消息总线演进中的角色一脉相承（见本文第一节）；[ecc.md](ecc.md) 的告警治理是它的下游——这里解决"数据怎么采、怎么存"，那里解决"告警怎么降噪、怎么升级"。
-- **接入成本靠埋点抽象消化**：在 JavaAgent 之上抽一层 TraceSDK、提供两种埋点方式，是降低业务接入成本、又不把 JavaAgent 风险直接暴露给应用的关键；这与"把非功能逻辑收敛到 SDK / 代理"的中间件主线一致。
-- EventMesh 的 OpenTelemetry / Prometheus 插件是可观测性在事件网格侧的对应形态（见本文第一节）——打通同步调用与异步事件的可观测，才能用一笔交易流水还原跨中间件的完整路径。
-
-来源：[微众银行可观测性探索与实践](https://archsummit.infoq.cn/2022/shenzhen/presentation/4742)（ArchSummit 全球架构师峰会深圳 2022，演讲人陈翼，微众银行高级开发工程师、Apache EventMesh Committer / Skywalking Contributor，一手会议演讲）。可观测性体系的运维价值（与核心改造同步验收、`trace_id` 贯穿、SLO 告警）见 [operations.md](operations.md)。
-
 ## 从卡脖子到自主可控：DeFiBus 自研与 EventMesh 开源（2014—2021）
 
 第一篇讲的是中间件"是什么、怎么演进"，这篇第三方报道补上了"为什么必须自己造、以及怎么走完自研到开源全程"的时间线——这段史实在一手技术文里着墨不多。
@@ -154,3 +135,22 @@ WeRedis 是行内基于 Redis 的基础技术服务，为包括 GNS 在内的众
 **工程要点**：金融容器化的难点不在"把应用装进容器"，而在适配既有基础设施与运维体系、满足固定 IP 与审计等监管要求、并把稳定性置于资源利用率之上——这三点决定了微众选择 underlay、自研插件与收敛 kubectl，而非照搬开源云原生栈。后续规划从"推动系统容器化"转向拥抱云原生，在 CI/CD、微服务、动态扩缩容上发力并回馈开源。（DCN 单元化的架构语义见 [architecture.md](architecture.md)；Redis 这类 PaaS 应用的容器化流程见本文 WeRedis 一节。）
 
 来源：[微众银行案例｜容器化实践在金融行业落地面临的问题和挑战](https://mp.weixin.qq.com/s/AZgylzVXwzxCjdgeSXjowQ)（Techo 开发者大会分享，作者陈广镇 / 李焕，微众银行容器平台负责人，2021-01，一手）。
+
+## 可观测性的中间件底座：Trace / Log / Metric 的组件选型（2022）
+
+第一节提到"借助可观测性平台用一笔交易流水还原完整交易路径"——这条能力的底座同样是中间件。微众银行高级开发工程师陈翼（Apache EventMesh Committer / Skywalking Contributor）在 ArchSummit 深圳 2022 披露了三大支柱的选型与改造：主角不是新建一套平台，而是**用消息、存储、采集类中间件把开源组件改造成能扛金融规模的基础设施**。
+
+| 支柱 | 开源方案在金融规模下的问题 | 中间件选型与改造 |
+|---|---|---|
+| **Trace 追踪** | TraceSDK 接入成本高、JavaAgent 接入风险高；后端高 TPS 写入带来高存储成本 | 对比 Skywalking / Pinpoint / OpenTelemetry / ElasticAPM 后选 Skywalking 为基础原型；在 JavaAgent 之上抽取埋点 TraceSDK，提供两种埋点方式供业务接入；服务端用 **TiDB** 存追踪数据，持续优化 Batch 写入、写入前压缩、写入前合并 |
+| **Log 日志** | ELK 存储成本高、日志高峰丢数据、数据脱敏困难 | 从 ELK 定制转向 **LOKI + Grafana**；用 **WeMQ 消息中间件**做缓存、**MSS-LOGIMPORT** 模块做日志导入，解决存储成本与定制脱敏 |
+| **Metric 指标** | 云原生主流 Prometheus 在行内需要统一入口 | **Prometheus + JavaAgent** 实现指标统一采集、统一存储查询，并基于 **WeMQ** 做指标共享与告警 |
+
+**组件层面的四个判断**：
+
+- **存储成本是金融规模下的第一约束**：Trace 数据高 TPS 写入，直接照搬开源方案存储成本失控；改造方向是写入侧（Batch / 压缩 / 合并）与存储选型（TiDB 存 Trace、LOKI 替 ELK）双管齐下，而不是先上平台再优化。
+- **消息中间件是可观测性数据总线的枢纽**：WeMQ 同时承担日志缓存与指标共享 / 告警，与它在消息总线演进中的角色一脉相承（见本文第一节）；[ecc.md](ecc.md) 的告警治理是它的下游——这里解决"数据怎么采、怎么存"，那里解决"告警怎么降噪、怎么升级"。
+- **接入成本靠埋点抽象消化**：在 JavaAgent 之上抽一层 TraceSDK、提供两种埋点方式，是降低业务接入成本、又不把 JavaAgent 风险直接暴露给应用的关键；这与"把非功能逻辑收敛到 SDK / 代理"的中间件主线一致。
+- EventMesh 的 OpenTelemetry / Prometheus 插件是可观测性在事件网格侧的对应形态（见本文第一节）——打通同步调用与异步事件的可观测，才能用一笔交易流水还原跨中间件的完整路径。
+
+来源：[微众银行可观测性探索与实践](https://archsummit.infoq.cn/2022/shenzhen/presentation/4742)（ArchSummit 全球架构师峰会深圳 2022，演讲人陈翼，微众银行高级开发工程师、Apache EventMesh Committer / Skywalking Contributor，一手会议演讲）。可观测性体系的运维价值（与核心改造同步验收、`trace_id` 贯穿、SLO 告警）见 [operations.md](operations.md)。

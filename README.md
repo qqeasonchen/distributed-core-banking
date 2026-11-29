@@ -33,7 +33,7 @@
 | 文件 | 内容 |
 |---|---|
 | [databases.md](databases.md) | **分布式数据库**：OceanBase/GoldenDB/GaussDB/TiDB 等产品演进与 2025—2026 进展、AI 原生能力、微众三则实证（分场景选型 / TiDB 批量 / TDSQL 存算分离）、国际参考与选型关注点 |
-| [middleware.md](middleware.md) | **中间件**（微众一手实践四篇 + 第三方报道一篇）：消息总线→EventMesh/ServiceMesh 演进、可观测性中间件底座（WeMQ / TiDB / Skywalking / LOKI）、DeFiBus 自研与开源、WeRedis 缓存与持久化 KV 选型、金融场景 K8s 容器化取舍 |
+| [middleware.md](middleware.md) | **中间件**（微众一手实践四篇 + 第三方报道一篇）：消息总线→EventMesh/ServiceMesh 演进、DeFiBus 自研与开源、WeRedis 缓存与持久化 KV 选型、金融场景 K8s 容器化取舍、可观测性中间件底座（WeMQ / TiDB / Skywalking / LOKI） |
 | [bigdata.md](bigdata.md) | **大数据平台**（微众一手实践）：金融级平台自建的四个问题、BDP/WeDataSphere 分层、Linkis 统一计算入口、DataSphereStudio 一站式工具链、生产/探索双集群与异地灾备 |
 
 ### 四、基础设施与运维
