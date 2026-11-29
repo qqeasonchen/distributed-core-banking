@@ -33,7 +33,7 @@
 | 文件 | 内容 |
 |---|---|
 | [databases.md](databases.md) | **分布式数据库**：OceanBase/GoldenDB/GaussDB/TiDB 等产品演进与 2025—2026 进展、AI 原生能力、微众三则实证（分场景选型 / TiDB 批量 / TDSQL 存算分离）、国际参考与选型关注点 |
-| [middleware.md](middleware.md) | **中间件**（微众一手实践四篇）：消息总线→EventMesh/ServiceMesh 演进、DeFiBus 自研与开源、WeRedis 缓存与持久化 KV 选型、金融场景 K8s 容器化取舍 |
+| [middleware.md](middleware.md) | **中间件**（微众一手实践四篇 + 第三方报道一篇）：消息总线→EventMesh/ServiceMesh 演进、可观测性中间件底座（WeMQ / TiDB / Skywalking / LOKI）、DeFiBus 自研与开源、WeRedis 缓存与持久化 KV 选型、金融场景 K8s 容器化取舍 |
 | [bigdata.md](bigdata.md) | **大数据平台**（微众一手实践）：金融级平台自建的四个问题、BDP/WeDataSphere 分层、Linkis 统一计算入口、DataSphereStudio 一站式工具链、生产/探索双集群与异地灾备 |
 
 ### 四、基础设施与运维
@@ -41,7 +41,7 @@
 | 文件 | 内容 |
 |---|---|
 | [infrastructure.md](infrastructure.md) | **基础设施**（微众一手实践）：机房系统与合规分级、全三层网络搬迁、POD 架构迁移与数据中心裁撤、WeCloud 运维风控、蓝光存储归档 |
-| [operations.md](operations.md) | **稳态运维**（案例在前、方案在后）：微众可观测性三支柱与智能运维成本账、工行/建行混沌工程常态化、农行×华为白皮书、泰隆银行运维设计；提炼运维范式跃迁、四层监控与 trace 贯穿、SLO 与变更治理、三阶段演进与避坑 |
+| [operations.md](operations.md) | **稳态运维**（案例在前、方案在后）：微众可观测性的运维价值与智能运维成本账、工行/建行混沌工程常态化、农行×华为白皮书、泰隆银行运维设计；提炼运维范式跃迁、四层监控与 trace 贯穿、SLO 与变更治理、三阶段演进与避坑 |
 | [ecc.md](ecc.md) | **运维应急**（微众一手实践）：ECC 总控中心实体形态与职能定位、UIOC 故障处置升级流程（角色固化/清单化/三级升级）、告警治理与 Smart 运维 |
 | [xinchuang.md](xinchuang.md) | **金融信创生态全景**：政策节奏（2020 元年→2027 大限）、芯片—服务器—OS—数据库—中间件—云平台六大环节图谱与国产化格局、银行全栈信创实证、一云多芯与选型判据、风险误区 |
 

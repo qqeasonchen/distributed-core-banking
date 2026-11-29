@@ -1,6 +1,6 @@
 # 中间件
 
-银行分布式核心系统的服务通信与数据访问底座：消息、服务治理与缓存。微众银行依托 XML（X86 服务器 + MySQL + Linux）金融级分布式架构支撑亿级用户、日均亿级交易，中间件自研演进的路径——从商用消息总线到云原生 EventMesh/ServiceMesh、从缓存到持久化 KV——对同类机构有直接借鉴价值。本文四篇中三篇为微众一线团队一手分享、一篇为第三方报道（均在文内标明），来源标注约定同 [cases.md](cases.md)。
+银行分布式核心系统的服务通信与数据访问底座：消息、服务治理与缓存。微众银行依托 XML（X86 服务器 + MySQL + Linux）金融级分布式架构支撑亿级用户、日均亿级交易，中间件自研演进的路径——从商用消息总线到云原生 EventMesh/ServiceMesh、从缓存到持久化 KV——对同类机构有直接借鉴价值。本文五篇中四篇为微众一线团队一手分享、一篇为第三方报道（均在文内标明），来源标注约定同 [cases.md](cases.md)。
 
 > 单元化 DCN、多活与流量切换的架构方案见 [architecture.md](architecture.md)；EventMesh 等开源项目的索引与社区脉络见 [resources.md](resources.md)。本文聚焦中间件自身的架构演进与选型取舍，不复述上层方案与开源项目清单。
 
@@ -30,6 +30,25 @@
 - 云原生改造的收益要落到可验证的账上：容器化后资源碎片闲置率下降、多语言客户端升级频率远低于直连、发布与扩容效率随容器平台提升，以及借助可观测性平台用**一笔交易流水还原完整交易路径**——后者是定位跨中间件问题的关键能力。
 
 来源：[实战 | 数字银行的云原生中间件探索与实践](https://mp.weixin.qq.com/s?__biz=MzIxMjI0NjQwNQ==&mid=2654194160&idx=1&sn=f187bc4b99963d9a8475b50344de5aed)（[短链](https://mp.weixin.qq.com/s/HsS46ePRPVSiXJdDzMnngg)，《金融电子化》，作者卢道和 / 陈广胜，微众银行基础科技产品部，2022-12，一手）。
+
+## 可观测性的中间件底座：Trace / Log / Metric 的组件选型（2022）
+
+上一节提到"借助可观测性平台用一笔交易流水还原完整交易路径"——这条能力的底座同样是中间件。微众银行高级开发工程师陈翼（Apache EventMesh Committer / Skywalking Contributor）在 ArchSummit 深圳 2022 披露了三大支柱的选型与改造：主角不是新建一套平台，而是**用消息、存储、采集类中间件把开源组件改造成能扛金融规模的基础设施**。
+
+| 支柱 | 开源方案在金融规模下的问题 | 中间件选型与改造 |
+|---|---|---|
+| **Trace 追踪** | TraceSDK 接入成本高、JavaAgent 接入风险高；后端高 TPS 写入带来高存储成本 | 对比 Skywalking / Pinpoint / OpenTelemetry / ElasticAPM 后选 Skywalking 为基础原型；在 JavaAgent 之上抽取埋点 TraceSDK，提供两种埋点方式供业务接入；服务端用 **TiDB** 存追踪数据，持续优化 Batch 写入、写入前压缩、写入前合并 |
+| **Log 日志** | ELK 存储成本高、日志高峰丢数据、数据脱敏困难 | 从 ELK 定制转向 **LOKI + Grafana**；用 **WeMQ 消息中间件**做缓存、**MSS-LOGIMPORT** 模块做日志导入，解决存储成本与定制脱敏 |
+| **Metric 指标** | 云原生主流 Prometheus 在行内需要统一入口 | **Prometheus + JavaAgent** 实现指标统一采集、统一存储查询，并基于 **WeMQ** 做指标共享与告警 |
+
+**组件层面的四个判断**：
+
+- **存储成本是金融规模下的第一约束**：Trace 数据高 TPS 写入，直接照搬开源方案存储成本失控；改造方向是写入侧（Batch / 压缩 / 合并）与存储选型（TiDB 存 Trace、LOKI 替 ELK）双管齐下，而不是先上平台再优化。
+- **消息中间件是可观测性数据总线的枢纽**：WeMQ 同时承担日志缓存与指标共享 / 告警，与它在消息总线演进中的角色一脉相承（见本文第一节）；[ecc.md](ecc.md) 的告警治理是它的下游——这里解决"数据怎么采、怎么存"，那里解决"告警怎么降噪、怎么升级"。
+- **接入成本靠埋点抽象消化**：在 JavaAgent 之上抽一层 TraceSDK、提供两种埋点方式，是降低业务接入成本、又不把 JavaAgent 风险直接暴露给应用的关键；这与"把非功能逻辑收敛到 SDK / 代理"的中间件主线一致。
+- EventMesh 的 OpenTelemetry / Prometheus 插件是可观测性在事件网格侧的对应形态（见本文第一节）——打通同步调用与异步事件的可观测，才能用一笔交易流水还原跨中间件的完整路径。
+
+来源：[微众银行可观测性探索与实践](https://archsummit.infoq.cn/2022/shenzhen/presentation/4742)（ArchSummit 全球架构师峰会深圳 2022，演讲人陈翼，微众银行高级开发工程师、Apache EventMesh Committer / Skywalking Contributor，一手会议演讲）。可观测性体系的运维价值（与核心改造同步验收、`trace_id` 贯穿、SLO 告警）见 [operations.md](operations.md)。
 
 ## 从卡脖子到自主可控：DeFiBus 自研与 EventMesh 开源（2014—2021）
 
