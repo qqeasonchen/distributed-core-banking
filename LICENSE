@@ -9,11 +9,11 @@ Canonical URL: https://creativecommons.org/licenses/by-sa/4.0/
 适用声明 / Scope of this license
 ------------------------------------------------------------
 
-本仓库是一个资料集（concept / architecture / case / paper 等整理内容），
+本仓库是一个知识库（concept / architecture / case / paper 等整理内容），
 而非软件源代码仓库。仓库中由本仓库原创撰写的文字、结构、编排、时间线、
 分析与评论，采用 CC BY-SA 4.0 授权。
 
-This repository is a curated resource collection, not a software source
+This repository is a curated knowledge base, not a software source
 repository. Original writing, structure, arrangement, timelines, analysis
 and commentary in this repository are licensed under CC BY-SA 4.0.
 
@@ -42,7 +42,7 @@ holders directly; this license does not grant rights to such material.
 
 使用本仓库原创内容时，请按 TASL 四要素署名：
 
-  Title    标题：Distributed Core Banking 资料集
+  Title    标题：Distributed Core Banking 知识库
   Author   作者：Eason Chen (qqeasonchen)
   Source   来源：https://github.com/qqeasonchen/distributed-core-banking
   License  协议：CC BY-SA 4.0（附协议链接，并标明是否修改）
