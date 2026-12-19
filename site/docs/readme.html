@@ -73,12 +73,12 @@
 <p><strong>银行分布式核心系统</strong>：= Core Banking + 分布式技术架构。业务职能不变，架构从"大型机集中式"变为"x86 集群 + 微服务 + 分布式数据库"，兼有国产化替代（信创）的时代背景。</p></blockquote>
 <blockquote><p><strong>仓库快照（2026-12-19）</strong>：根目录文档 <strong>29 份</strong>（知识层 12 份，其余为案例 / 组件 / 资料与清单）｜ 案例索引 <strong>41 家</strong>机构与厂商（<a href="cases.html#按机构索引">cases.md</a>）｜ 待核实 <strong>16</strong> 条、跟踪项 <strong>11</strong> 条（<a href="verification.html">verification.md</a>）｜ 校验脚本 <code class="inline-code">scripts/check_docs.py</code>。</p></blockquote>
 <h2 id="在线阅读网站">在线阅读网站<a class="h-anchor" href="#在线阅读网站" aria-label="复制本节链接">#</a></h2>
-<p>仓库除 Markdown 原文外，还提供由全部文档生成的静态网站（GitHub Pages 发布 <code class="inline-code">site/</code>）：</p>
+<p>仓库除 Markdown 原文外，还提供由全部文档生成的静态网站（GitHub Pages 发布）：</p>
 <p><strong>在线地址</strong>：&lt;https://qqeasonchen.github.io/distributed-core-banking/&gt;</p>
 <div class="table-wrap"><table><thead><tr><th>入口</th><th>说明</th></tr></thead><tbody><tr><td><a href="https://qqeasonchen.github.io/distributed-core-banking/" target="_blank" rel="noopener noreferrer">知识门户</a></td><td>全站搜索（标题 / 小标题 / 正文打分 + 章节定位 + 高亮）、按角色阅读路径（入门 / 架构师 / 决策者）、六组内容地图过滤、继续阅读记忆</td></tr><tr><td><a href="https://qqeasonchen.github.io/distributed-core-banking/atlas.html" target="_blank" rel="noopener noreferrer">案例图谱</a></td><td>44 个案例节点：机构类型 / 时期 / 阶段 / 关键词四重筛选，卡片与详情联动，精选案例结构化指标与原文摘录，支持 <code class="inline-code">#case=&lt;id&gt;</code> 深链</td></tr><tr><td><a href="https://qqeasonchen.github.io/distributed-core-banking/docs/architecture.html" target="_blank" rel="noopener noreferrer">深度阅读器</a></td><td>29 份文档的阅读页：右侧目录滚动高亮、标题锚点复制、上下篇、相关案例跳转、字号调节、移动端侧栏抽屉</td></tr></tbody></table></div>
 <p>本地构建（纯 Python 标准库，无第三方依赖）：</p>
 <pre class="code-block"><code>python3 scripts/build_site.py   # 重新生成 site/（29 个文档页 + 门户 + 图谱 + 搜索索引 + 案例数据）</code></pre>
-<p><code class="inline-code">site/</code> 为生成产物，由 GitHub Pages 直接从 <code class="inline-code">main</code> 分支 <code class="inline-code">/site</code> 目录发布；<code class="inline-code">prototypes/</code> 是早期设计原型，仅作参考，不参与发布。修改任意根目录 Markdown 后请重新运行 <code class="inline-code">build_site.py</code> 并一并提交 <code class="inline-code">site/</code>，不要手工编辑 <code class="inline-code">site/</code> 下的 HTML/JS。</p>
+<p><code class="inline-code">site/</code> 为生成产物，由 GitHub Actions（<code class="inline-code">.github/workflows/pages.yml</code>）在 push 到 <code class="inline-code">main</code> 时自动校验、构建并部署到 GitHub Pages；<code class="inline-code">prototypes/</code> 是早期设计原型，仅作参考，不参与发布。修改任意根目录 Markdown 后请重新运行 <code class="inline-code">build_site.py</code> 并一并提交 <code class="inline-code">site/</code>，不要手工编辑 <code class="inline-code">site/</code> 下的 HTML/JS。</p>
 <h2 id="目录">目录<a class="h-anchor" href="#目录" aria-label="复制本节链接">#</a></h2>
 <p>按"整体到局部"组织：先建立全局认知，再给出可复用的方法与方案，然后逐层展开支撑系统的技术组件、基础设施与运维（含稳态运维、运维应急与金融信创生态全景），接着是业务建模与业务专题教程，最后是具体实践、市场供给与查阅资料。</p>
 <h3 id="一全局认知">一、全局认知<a class="h-anchor" href="#一全局认知" aria-label="复制本节链接">#</a></h3>

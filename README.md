@@ -10,7 +10,7 @@
 
 ## 在线阅读网站
 
-仓库除 Markdown 原文外，还提供由全部文档生成的静态网站（GitHub Pages 发布 `site/`）：
+仓库除 Markdown 原文外，还提供由全部文档生成的静态网站（GitHub Pages 发布）：
 
 **在线地址**：<https://qqeasonchen.github.io/distributed-core-banking/>
 
@@ -26,7 +26,7 @@
 python3 scripts/build_site.py   # 重新生成 site/（29 个文档页 + 门户 + 图谱 + 搜索索引 + 案例数据）
 ```
 
-`site/` 为生成产物，由 GitHub Pages 直接从 `main` 分支 `/site` 目录发布；`prototypes/` 是早期设计原型，仅作参考，不参与发布。修改任意根目录 Markdown 后请重新运行 `build_site.py` 并一并提交 `site/`，不要手工编辑 `site/` 下的 HTML/JS。
+`site/` 为生成产物，由 GitHub Actions（`.github/workflows/pages.yml`）在 push 到 `main` 时自动校验、构建并部署到 GitHub Pages；`prototypes/` 是早期设计原型，仅作参考，不参与发布。修改任意根目录 Markdown 后请重新运行 `build_site.py` 并一并提交 `site/`，不要手工编辑 `site/` 下的 HTML/JS。
 
 ## 目录
 

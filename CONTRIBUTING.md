@@ -76,7 +76,7 @@ python3 scripts/check_docs.py
 python3 scripts/build_site.py
 ```
 
-该脚本用全部文档重新生成 `site/`（知识门户、案例图谱、29 个文档阅读页、搜索索引与案例数据），GitHub Pages 直接发布 `site/`。`site/` 是生成产物，不要手工编辑其中的 HTML/JS/CSS；只改 `scripts/build_site.py` 与 `site/assets/` 里的源样式与脚本，再重新构建并连同 `site/` 一起提交。
+该脚本用全部文档重新生成 `site/`（知识门户、案例图谱、29 个文档阅读页、搜索索引与案例数据），`.github/workflows/pages.yml` 在 push 到 `main` 后校验文档、重新构建并部署 `site/` 到 GitHub Pages。`site/` 是生成产物，不要手工编辑其中的 HTML/JS/CSS；只改 `scripts/build_site.py` 与 `site/assets/` 里的源样式与脚本，再重新构建并连同 `site/` 一起提交。
 
 提交清单：
 
