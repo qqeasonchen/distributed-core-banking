@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>应用架构：分布式应用方案 — 银行分布式核心系统资料集</title>
+<meta name="description" content="微服务边界、分布式事务两条路线与松耦合集成。">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="page-reader" id="top">
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header light reader-header">
+  <div class="wrap-wide top-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">阅</span><span>银行分布式核心系统资料集<span class="brand-sub">DEEP READER · 文档阅读</span></span></a>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="nav-link" href="../index.html">知识门户</a>
+        <a class="nav-link" href="../atlas.html">案例图谱</a>
+        <a class="nav-link" href="../index.html#map">内容地图</a>
+        <a class="nav-link active" href="../docs/concepts.html">文档阅读</a>
+        <a class="nav-link" href="../docs/readme.html">仓库说明</a>
+    </nav>
+    <div class="tools" aria-label="阅读工具">
+      <button class="menu-btn" type="button" id="menuBtn" aria-label="打开文档目录" aria-expanded="false">目录</button>
+      <span class="label">字号</span>
+      <button type="button" id="fontDown" aria-label="缩小字号">A−</button>
+      <button type="button" id="fontUp" aria-label="放大字号">A+</button>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="打开导航" data-nav-toggle><span></span></button>
+  </div>
+</header>
+
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+<div class="reader-layout">
+  <aside class="sidebar" id="sidebar" aria-label="文档目录">
+    <div class="side-head">
+      <div><p class="side-cap">LIBRARY · 27 篇正文</p><h2>文档目录</h2></div>
+      <button class="side-toggle" type="button" id="toggleAll" aria-label="展开或收起全部分组">展开全部</button>
+    </div>
+    <details class="nav-group"><summary><span><span class="gnum">01</span>全局认知</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="timeline.html" data-doc="timeline"><span>发展时间线</span><span class="en">timeline.md</span></a><a class="side-doc" href="concepts.html" data-doc="concepts"><span>核心概念与工程判断</span><span class="en">concepts.md</span></a></div></details>
+<details class="nav-group" open><summary><span><span class="gnum">02</span>方案与工程</span><span class="gcount">6</span></summary><div class="docs"><a class="side-doc" href="architecture.html" data-doc="architecture"><span>分布式架构</span><span class="en">architecture.md</span></a><a class="side-doc active" href="application.html" data-doc="application"><span>应用架构：分布式应用方案</span><span class="en">application.md</span></a><a class="side-doc" href="migration.html" data-doc="migration"><span>迁移工程</span><span class="en">migration.md</span></a><a class="side-doc" href="delivery.html" data-doc="delivery"><span>建设交付实施</span><span class="en">delivery.md</span></a><a class="side-doc" href="security.html" data-doc="security"><span>安全与合规</span><span class="en">security.md</span></a><a class="side-doc" href="testing.html" data-doc="testing"><span>测试与质量保障</span><span class="en">testing.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">03</span>技术组件</span><span class="gcount">3</span></summary><div class="docs"><a class="side-doc" href="databases.html" data-doc="databases"><span>分布式数据库</span><span class="en">databases.md</span></a><a class="side-doc" href="middleware.html" data-doc="middleware"><span>中间件</span><span class="en">middleware.md</span></a><a class="side-doc" href="bigdata.html" data-doc="bigdata"><span>大数据平台</span><span class="en">bigdata.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">04</span>基础设施与运维</span><span class="gcount">4</span></summary><div class="docs"><a class="side-doc" href="infrastructure.html" data-doc="infrastructure"><span>基础设施</span><span class="en">infrastructure.md</span></a><a class="side-doc" href="operations.html" data-doc="operations"><span>稳态运维</span><span class="en">operations.md</span></a><a class="side-doc" href="ecc.html" data-doc="ecc"><span>运维应急体系</span><span class="en">ecc.md</span></a><a class="side-doc" href="xinchuang.html" data-doc="xinchuang"><span>金融信创生态全景</span><span class="en">xinchuang.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">05</span>业务专题教程</span><span class="gcount">7</span></summary><div class="docs"><a class="side-doc" href="modeling.html" data-doc="modeling"><span>业务建模与领域模型</span><span class="en">modeling.md</span></a><a class="side-doc" href="channels.html" data-doc="channels"><span>渠道与前置</span><span class="en">channels.md</span></a><a class="side-doc" href="accounting.html" data-doc="accounting"><span>账务处理与账户体系</span><span class="en">accounting.md</span></a><a class="side-doc" href="deposits.html" data-doc="deposits"><span>存款业务</span><span class="en">deposits.md</span></a><a class="side-doc" href="loans.html" data-doc="loans"><span>贷款业务</span><span class="en">loans.md</span></a><a class="side-doc" href="credit-card.html" data-doc="credit-card"><span>信用卡核心</span><span class="en">credit-card.md</span></a><a class="side-doc" href="payments-reporting.html" data-doc="payments-reporting"><span>支付清算与监管报送</span><span class="en">payments-reporting.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">06</span>实践、市场与查阅</span><span class="gcount">5</span></summary><div class="docs"><a class="side-doc" href="cases.html" data-doc="cases"><span>银行实践案例</span><span class="en">cases.md</span></a><a class="side-doc" href="vendors.html" data-doc="vendors"><span>厂商与产品</span><span class="en">vendors.md</span></a><a class="side-doc" href="papers.html" data-doc="papers"><span>论文、白皮书与标准</span><span class="en">papers.md</span></a><a class="side-doc" href="resources.html" data-doc="resources"><span>学习资源</span><span class="en">resources.md</span></a><a class="side-doc" href="verification.html" data-doc="verification"><span>待核实与跟踪清单</span><span class="en">verification.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">07</span>仓库说明</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="readme.html" data-doc="readme"><span>仓库说明与索引</span><span class="en">README.md</span></a><a class="side-doc" href="contributing.html" data-doc="contributing"><span>贡献与维护指南</span><span class="en">CONTRIBUTING.md</span></a></div></details>
+    <div class="side-note">
+      <strong>按案例查：</strong><a href="../atlas.html">打开案例图谱 →</a><br>
+      <strong>回首页：</strong><a href="../index.html#map">六组内容地图</a>
+    </div>
+  </aside>
+
+  <article class="reader" id="article" data-doc="application">
+    <nav class="crumbs" aria-label="面包屑">
+      <a href="../index.html">首页</a><span>/</span><a href="../index.html#group-engineering">方案与工程</a><span>/</span><span class="current">应用架构：分布式应用方案</span>
+    </nav>
+    <div class="doc-meta">
+      <span class="badge primary">知识层</span>
+      <span>application.md</span>
+      <span>106 行</span>
+      <span>约 8 分钟</span>
+      <span>资料快照 2026-12-19</span>
+      <a class="meta-link" href="https://github.com/qqeasonchen/distributed-core-banking/blob/main/application.md" target="_blank" rel="noopener">在 GitHub 查看源文件 ↗</a>
+    </div>
+    <details class="mobile-toc" id="mobileToc">
+      <summary>本文目录</summary>
+      <div class="mobile-toc-body" id="mobileTocBody"></div>
+    </details>
+    <div class="md-body" id="mdBody">
+<h1 id="应用架构分布式应用方案">应用架构：分布式应用方案<a class="h-anchor" href="#应用架构分布式应用方案" aria-label="复制本节链接">#</a></h1>
+<blockquote><p><strong>本文定位</strong>：以业界主流的真实工程实践为论据，提炼银行分布式核心系统<strong>应用侧</strong>的可复用方案与判据——<strong>案例在前，方案在后</strong>。 案例在此作为方法的证据，不做档案式罗列；<strong>哪家银行何时投产、规模数字、完整时间线</strong>见 <a href="cases.html">cases.md</a>。 <strong>账务模块方案</strong>（热点账户、业会分离、双余额日切、产品工厂、数据标准与全链路追溯、账务底座不变量、专项业务账务处理）已整段并入 <a href="accounting.html">accounting.md</a>。<strong>单元化、多活、容灾与切换演练</strong>等分布式架构见 <a href="architecture.html">architecture.md</a>，<strong>工程切换路径</strong>见 <a href="migration.html">migration.md</a>，"核心是什么"的概念辨析见 <a href="concepts.html">concepts.md</a>。</p></blockquote>
+<h2 id="案例与方案的对应关系">案例与方案的对应关系<a class="h-anchor" href="#案例与方案的对应关系" aria-label="复制本节链接">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>真实实践</th><th>提炼出的方案主题</th></tr></thead><tbody><tr><td>分布式微服务工程全景（原系列梳理）</td><td>微服务六层架构与柔性事务四类</td></tr><tr><td>微众银行 DCN + TDSQL noshard + GNS / RMB、平安银行分布式事务引擎、张家港农商行 TDSQL shard、中电金信新核心</td><td>分布式事务两条路线（引擎层托管 / 应用层协调）与按业务性质选模式</td></tr></tbody></table></div>
+<h2 id="一分布式与微服务的应用边界">一、分布式与微服务的应用边界<a class="h-anchor" href="#一分布式与微服务的应用边界" aria-label="复制本节链接">#</a></h2>
+<p>本节从「整体认知」系列归入本篇，讲的是<strong>应用侧怎么拆、怎么集成</strong>；账务模块的方案（热点账户、业会分离、双余额日切、产品工厂、数据标准、账务不变量）已并入 <a href="accounting.html">accounting.md</a>，两者同属应用架构方法；而"核心是什么"的概念辨析留在 <a href="concepts.html">concepts.md</a>。</p>
+<p>两个常被混用的概念：<strong>分布式</strong>针对数据存储，用多机分片突破单机容量、缩小单点故障影响面；<strong>微服务</strong>是应用的部署拆分模式，按模块拆包降低耦合。</p>
+<ul><li><strong>数据库演进四模式</strong>：应用 / 数据库一体化（本地调用快、资源争抢，如 IBM 大机）→ 应用集群 + 数据库集中（应用无状态可扩容，跨机网络耗时靠万兆网与缓存缓解）→ 应用集群 + 分布式数据库（分片内保事务一致、对应用改动小）→ 单元化（按 hash / range 切分，需应用层实现分布式事务，难以全系统同一时点备份恢复）。</li><li><strong>应用部署三模式</strong>：整体打包（易耦合）→ 模块打包整体运行（分开编译、禁止跨模块直调、进程内调用高效）→ 应用微服务（各模块独立部署并拆库，跨模块远程调用需自行实现分布式事务）。</li><li>一致性常用 SAGA / TCC 回冲，均属最终一致，可能出现"读未提交"式脏读；核心需精心编排交易顺序（先做对银行安全的步骤，如先记账再付款），避免带事务的深层嵌套调用。这与 <a href="accounting.html">accounting.md</a> 的业会分离、账务不变量是同一约束的不同侧面——<strong>跨服务的一致性靠编排与补偿兜底，单笔账务的平衡靠数据库不变量守住</strong>。</li><li>作者提醒：分布式不宜激进——"客户与交易量的增长没有摩尔定律快"，量小优先加内存 / CPU，量大才谈架构。这与 <a href="architecture.html">architecture.md</a> "单元数与业务匹配、不过度单元化"的判断一致。</li></ul>
+<p><strong>来源文章补充：微服务的工程全景与一致性工具箱</strong>。来源：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484186&amp;idx=1&amp;sn=7c22a28d68dd1eda38a4f4391cf5653c" target="_blank" rel="noopener noreferrer">银行核心系统之分布式微服务</a>（2019-02，「小代嘚吧嘚」）。</p>
+<ul><li><strong>定义与优缺点</strong>：微服务=单体拆为一组独立进程的小服务，轻量 RPC 通信、围绕业务能力构建、自动化独立部署（CI/CD）、可用不同语言和存储；优点是解耦业务复杂度、模块化边界强、可独立部署升级、技术多样；缺点是分布式复杂性、一致性（银行对资金要求更高）、运维与测试复杂。</li><li><strong>架构六层</strong>：基础设施层、平台服务层、支撑服务层、业务服务层（聚合服务+基础服务）、网关层（黑名单过滤、安全认证）、接入层（负载均衡）。</li><li><strong>一致性三级别</strong>：强一致（刚性事务 ACID，性能影响大，网银金融交易须与核心对账）、弱一致、最终一致（弱一致特例、借异步消息实现，业界大型分布式系统推崇）；微服务后本地事务变跨库远程调用，一致性无保障。</li><li><strong>刚性事务</strong>：ACID、本地事务优缺点、X/Open DTP 两阶段提交（准备阶段可提交回滚并加锁，缺点是长时间资源占用、持久成本、故障点多、隔离恢复难题），标准分布式事务严格 ACID 但效率低、微服务下少用。</li><li><strong>CAP 与 BASE</strong>：CAP 定理（一致性/可用性/分区容错性）——CP 放弃可用性基本不选、AP 放弃强一致性常见于 NoSQL、CA 即单机数据库；BASE 理论（基本可用/柔性状态/最终一致）为可用性降低 C 与 I，原子性与持久性必须保障。</li><li><strong>柔性事务四类</strong>：两阶段型（红包/更新客户账/收费）、补偿型、异步确保型（热点账户异步记账/核算分离/虚实账户余额更新）、最大努力通知型（动账短信/理财提前到期/商户通知/对账文件）；TCC 分 Try（业务检查+预留资源）、Confirm（真正执行且幂等）、Cancel（释放资源且幂等），位于业务服务层、开发成本高，适合强隔离严格一致且执行短的业务（账户、收费、转账）；可靠消息最终一致（支付宝/eBay）、最大努力通知（银行通知）。</li><li><strong>作者的谨慎结论</strong>：传统小行/民营行没必要上分布式微服务——创新成本巨大、拆出上千交易后跨网络传输效率未必提升、小行话语权少风险大；且应全行统一考虑，若核心分布式而外围传统则需 ESB 串接、配置与调用关系清理复杂。这印证了上文"量小优先加内存/CPU"的判断。</li></ul>
+<blockquote><p><strong>可借鉴的关键点</strong>：分布式（数据分片）与微服务（应用拆包）是两个正交维度，可分别演进、不必捆绑；单元化属于两者叠加的进阶形态。对核心而言，无论怎么拆，单笔账务仍要在某个强一致单元内闭环。</p></blockquote>
+<h2 id="二分布式事务按场景选模式">二、分布式事务：按场景选模式<a class="h-anchor" href="#二分布式事务按场景选模式" aria-label="复制本节链接">#</a></h2>
+<p>跨服务、跨分片的资金流转需要一致性保证，但<strong>不能依赖数据库层回滚外部不可逆资源</strong>（如已发出的支付指令）。这是核心系统事务设计的根本约束。</p>
+<p>具体实现上有两条并列路线：<strong>引擎层托管</strong>（分片数据库 + 分布式事务引擎）与<strong>应用层协调</strong>（单元化自包含 + 自研协调总线）。选哪条取决于单元粒度、数据库形态与业务透明性要求，不是单纯的技术优劣。</p>
+<h3 id="路线-a引擎层托管平安银行">路线 A：引擎层托管（平安银行）<a class="h-anchor" href="#路线-a引擎层托管平安银行" aria-label="复制本节链接">#</a></h3>
+<p>平安银行自研分布式事务引擎基于两阶段提交——一阶段资源预留、二阶段提交或释放；基于事件溯源把事务事件持久化到各参与方，支持幂等与防悬挂、去中心化管理；并支持 TCC 与 Saga 混合编排，按场景选择。中电金信在新核心中让核心支持业务流水、分录流水、异步/实时清算，按全行核算体系设计。</p>
+<p>来源：<a href="https://m.toutiao.com/article/7626952021127741992" target="_blank" rel="noopener noreferrer">平安银行新一代分布式核心</a>、<a href="https://www.gientech.com/detail/70.html" target="_blank" rel="noopener noreferrer">中电金信某省农信新核心</a>。</p>
+<h3 id="路线-b应用层协调微众银行">路线 B：应用层协调（微众银行）<a class="h-anchor" href="#路线-b应用层协调微众银行" aria-label="复制本节链接">#</a></h3>
+<p>微众的选择是<strong>不让数据库承担跨单元事务</strong>：DCN（Data Center Node）是自包含的「虚拟分行」——完整应用层 + 接入层 + 数据库，单 DCN 约承载 <strong>500 万账户</strong>（压测验证的安全上限），DCN 之间<strong>互不相连</strong>；数据库采用 TDSQL <strong>noshard 单实例</strong>（一主两备强同步，RPO=0），单元内只有本地事务。TDSQL shard 版本身支持两阶段 XA，微众评估后选择"应用做分布式"，理由是<strong>最可控、最安全、最灵活、最可扩展</strong>（腾讯云 TDSQL 首席架构师张文披露），换来数据库架构简洁与业务兼容；代价是跨 DCN 对业务不透明——传统的 <code class="inline-code">begin → CRUD → commit</code> 在多个 DCN 上做不到。</p>
+<div class="table-wrap"><table><thead><tr><th>组件</th><th>角色</th><th>职责</th></tr></thead><tbody><tr><td><strong>GNS</strong>（Global Name Service）</td><td>全局路由</td><td>按客户号定位所属 DCN，业务先查 GNS 再发 SQL 到目标 DCN；Redis 扛 QPS、TDSQL 持久化</td></tr><tr><td><strong>DCN 内</strong></td><td>本地事务</td><td>TDSQL noshard 单实例，不产生分布式事务</td></tr><tr><td><strong>RMB</strong>（Reliable Message Bus）</td><td>跨 DCN 协调</td><td>微众自研自维护：一笔分布式事务到达 → <strong>先在 RMB 注册总事务</strong> → <strong>分发子事务</strong> → <strong>确保所有涉及的 DCN 处理完成后返回业务端</strong></td></tr></tbody></table></div>
+<p>工程原则（微众科技合作支持部架构师刘力，2021-04）：</p>
+<ul><li>在<strong>账户层、每个互联网核心里</strong>实现应用级分布式事务，当时没有成熟框架可依赖；</li><li><strong>服务发起者</strong>确保发起的子事务状态一致性；</li><li><strong>服务处理方</strong>提供异常处理接口，供调用方在异常状态下调用；</li><li>同步异常处理，或<strong>登记差错登记表并触发预警</strong>；</li><li>交易流程上<strong>先做业务检查、再做业务处理</strong>，主动降低事务异常概率；</li><li>一致性既可走统一的分布式事务管理中间件，也可直接由应用代码实现。</li></ul>
+<blockquote><p><strong>必须澄清的误区</strong>：<code class="inline-code">dtm-labs/dtm</code> <strong>不是微众银行开源的</strong>。作者是叶东富（yedf，前搜狗架构师、前常青藤爸爸 CTO），支持 SAGA/TCC/XA/二阶段消息并提出"子事务屏障"处理空补偿、幂等、悬挂。常被误归于微众，整理资料时须分开。</p></blockquote>
+<blockquote><p><strong>对照</strong>：同用 TDSQL 的张家港农商行走另一极——直接用 shard 版，由 SQL 引擎自动路由并托管分布式事务，不需要 GNS/RMB，业务只需重设分片键、把存储过程逻辑上移到代码层，半年完成改造。可见 <strong>GNS/RMB 不是 TDSQL 的必需件，而是微众单元化路线的自研配套</strong>。</p></blockquote>
+<p>来源：<a href="https://cloud.tencent.com.cn/developer/news/803719" target="_blank" rel="noopener noreferrer">微众银行：分布式架构之高可用</a>（51CTO 演讲整理，刘力，2021-04）· <a href="http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649743640&amp;idx=2&amp;sn=e2f7ef0c2b0424c43e6b7b797fad237d" target="_blank" rel="noopener noreferrer">TDSQL 在微众银行的大规模实践</a>（胡盼盼 / 黄德志署名）· <a href="https://www.163.com/dy/article/G0N3RH6U05118HA4.html" target="_blank" rel="noopener noreferrer">腾讯云数据库技术方法论·张文演讲</a>（雷锋网，2021-01）· <a href="https://cloud.tencent.com.cn/developer/article/1823732" target="_blank" rel="noopener noreferrer">单元化数据库架构</a>。</p>
+<h3 id="提炼方案按业务性质分模式不一刀切">提炼方案——按业务性质分模式，不一刀切<a class="h-anchor" href="#提炼方案按业务性质分模式不一刀切" aria-label="复制本节链接">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>场景</th><th>模式</th><th>理由</th></tr></thead><tbody><tr><td><strong>资金类</strong>（转账、支付、清算）</td><td>TCC / Saga 在业务层冻结与补偿</td><td>外部资源不可逆，需业务层显式预留与反向操作</td></tr><tr><td><strong>内部可控 CRUD</strong></td><td>AT 模式 / 本地事务</td><td>参与方都在可控范围内，可依赖框架自动补偿</td></tr><tr><td><strong>需审计与回放</strong></td><td>事件溯源</td><td>事务事件持久化，天然支持幂等、防悬挂与追溯</td></tr></tbody></table></div>
+<blockquote><p><strong>可借鉴的关键点</strong>：两条路线各自成立——数据库形态与单元粒度决定事务放在哪一层：分片版可托管到引擎，单元化 noshard 则把跨单元一致性交给应用层。无论走哪条，资金类一律走业务层的冻结补偿；事件溯源 + 事务上下文传递是保障幂等、防悬挂的关键工程手段。清算账户是热点账户的典型，治理方式见 <a href="accounting.html">accounting.md</a>「热点账户」。</p></blockquote>
+<h2 id="三应用集成与松耦合">三、应用集成与松耦合<a class="h-anchor" href="#三应用集成与松耦合" aria-label="复制本节链接">#</a></h2>
+<p><strong>案例实践</strong>。核心不是孤岛，要通过集成与外围系统（渠道、信贷、理财、总账、监管报送）互通；集成方式的选择直接决定后续的耦合程度与变更成本。</p>
+<p><strong>集成模式五阶段</strong>（作者强调各行起点不同，非严格时间划分）：网状点对点（路径短但牵一发动全身）→ 轮状 Hub（连接数减但中心成瓶颈）→ 总线 ESB（SOA 中介、目前最广，但中心化有雪崩风险）→ API 平台（服务访问 / 管理组织 / 运维管控）→ 云服务总线 CSB（跨专有云 / 混合云服务互通）。集成技术含 WebService、JMS、RMI、Socket、FTP、ETL、DBLink、JDBC；四种集成方式为文件传输、共享数据库、RPC、消息传递（异步削峰、解耦，为主流）——消息传递与 <a href="accounting.html">accounting.md</a> 中业会分离的"会计引擎接收交易流水"、全链路追溯的"全局流水号随报文透传"是同一套集成底座。</p>
+<p><strong>松耦合三判断</strong>：耦合点越少越好（单一职责）、耦合点越小越好（接口隔离，如把活期动账拆成入账 / 扣账两接口）、耦合方要求越低越好（最少知识，改配置即可）。代价是系统更复杂、调用链长、故障定位难——没有脱离场景的绝对好坏，SOA 与微服务本质都是化繁为简。</p>
+<p><strong>渠道与前置的判据</strong>（三篇原文教程见 <a href="channels.html">channels.md</a>）：</p>
+<ul><li><strong>职责边界</strong>：前置只做协议 / 格式转换、路由与安全校验，不做业务处理——"核心是心脏，前置是血管"；业务受理留在核心，避免渠道侧出现第二份账务状态。</li><li><strong>流水与冲正是前置的核心机制</strong>：综合前置由服务接入、中央核心、异步处理、服务接出四部分组成；中央控制五步（取服务管理信息 → 记流水 → 调度流程 → 更新流水 → 判断冲正）配合待冲正表轮询与冲正策略 0 / 1 / 2，把"终端已成功、主机无响应"的中间态收敛到可监控、可人工兜底。这与第二节的补偿思路同源，只是补偿发生在接入层而非核心事务层。</li><li><strong>渠道治理靠参数化</strong>：渠道号 + 渠道信息表 / 限额表 / 日志表支撑渠道启停、限额调整与健康告警；异常交易链路长、响应标志可能滞后，须靠总分核对的隔日差异收口。</li><li><strong>渠道层内部再分层</strong>：电子银行分客户服务层与渠道控制层，新增渠道或跨渠道互联只需配置而非重写；安全认证走 SSL + 动态口令 / 动态密码器 / 短信 / U 盾多因子组合。</li></ul>
+<blockquote><p><strong>可借鉴的关键点</strong>：账务侧的业会分离、产品工厂、双余额日切（见 <a href="accounting.html">accounting.md</a>）本质都是"降低耦合点、缩小耦合面"在具体模块上的落地；集成方式决定主干形态，松耦合三判断给出可操作的验收口径。来源：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484957&amp;idx=1&amp;sn=cd22a6431a9a591e2c4ff716cfd5080c" target="_blank" rel="noopener noreferrer">应用集成</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484900&amp;idx=1&amp;sn=c0c64a1f3b4954310cfa2d8ac2e04783" target="_blank" rel="noopener noreferrer">银行 IT 系统松耦合</a>（2019—2020，作者个人梳理）。</p></blockquote>
+<h2 id="方法与工程来源">方法与工程来源<a class="h-anchor" href="#方法与工程来源" aria-label="复制本节链接">#</a></h2>
+<ul><li><strong>分布式与微服务的应用边界</strong>：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484186&amp;idx=1&amp;sn=7c22a28d68dd1eda38a4f4391cf5653c" target="_blank" rel="noopener noreferrer">银行核心系统之分布式微服务</a>（2019-02，「小代嘚吧嘚」）；数据库演进四模式与应用部署三模式来自「整体认知」系列。</li><li><strong>分布式事务</strong>：<a href="https://m.toutiao.com/article/7626952021127741992" target="_blank" rel="noopener noreferrer">平安银行新一代分布式核心</a>、<a href="https://www.gientech.com/detail/70.html" target="_blank" rel="noopener noreferrer">中电金信某省农信新核心</a>、<a href="https://cloud.tencent.com.cn/developer/news/803719" target="_blank" rel="noopener noreferrer">微众银行：分布式架构之高可用</a>（51CTO 演讲整理，刘力，2021-04）、<a href="http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649743640&amp;idx=2&amp;sn=e2f7ef0c2b0424c43e6b7b797fad237d" target="_blank" rel="noopener noreferrer">TDSQL 在微众银行的大规模实践</a>（胡盼盼 / 黄德志署名）、<a href="https://www.163.com/dy/article/G0N3RH6U05118HA4.html" target="_blank" rel="noopener noreferrer">腾讯云数据库技术方法论·张文演讲</a>（雷锋网，2021-01）、<a href="https://cloud.tencent.com.cn/developer/article/1823732" target="_blank" rel="noopener noreferrer">单元化数据库架构</a>。</li><li><strong>应用集成与松耦合</strong>：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484957&amp;idx=1&amp;sn=cd22a6431a9a591e2c4ff716cfd5080c" target="_blank" rel="noopener noreferrer">应用集成</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484900&amp;idx=1&amp;sn=c0c64a1f3b4954310cfa2d8ac2e04783" target="_blank" rel="noopener noreferrer">银行 IT 系统松耦合</a>（2019—2020，作者个人梳理）。综合前置 / 交易渠道 / 电子银行三篇原文见 <a href="channels.html">channels.md</a>。</li><li><strong>账务模块方案来源</strong>（热点账户、业会分离、日切、产品工厂、数据追溯、账务不变量、专项业务账务）：见 <a href="accounting.html">accounting.md</a> 来源清单。</li></ul>
+    </div>
+    <nav class="doc-pager" aria-label="上一篇与下一篇">
+      <a class="pager-card" href="architecture.html"><small>← 上一篇</small><strong>分布式架构</strong><span>architecture.md</span></a>
+      <a class="pager-card next" href="migration.html"><small>下一篇 →</small><strong>迁移工程</strong><span>migration.md</span></a>
+    </nav>
+    <div class="article-foot">
+      <span>原创整理内容 CC BY-SA 4.0 · 第三方引用归原作者，仅做要点提炼与来源索引</span>
+      <span>application.md · 2026-12-19</span>
+    </div>
+  </article>
+
+  <aside class="rail" aria-label="页内导航与关联">
+    <div class="rail-card">
+      <p class="rail-title">ON THIS PAGE</p>
+      <h3>本文目录</h3>
+      <ul class="toc" id="toc"></ul>
+    </div>
+    <div class="rail-card" id="relatedCard" hidden>
+      <p class="rail-title">RELATED CASES</p>
+      <h3>相关案例</h3>
+      <div class="rel" id="relatedCases"></div>
+    </div>
+    <div class="rail-card">
+      <p class="rail-title">SOURCE LEVELS</p>
+      <h3>证据级别</h3>
+      <div class="legend">
+        <div><span class="badge primary">一手</span><span>官网 / 年报 / 公告</span></div>
+        <div><span class="badge auth">权威二手</span><span>权威媒体 / 研究转述</span></div>
+        <div><span class="badge second">二手</span><span>一般媒体 / 第三方</span></div>
+        <div><span class="badge check">待核实</span><span><a href="verification.html">登记待核实清单</a></span></div>
+      </div>
+    </div>
+    <div class="rail-card rail-nav">
+      <a href="../index.html">← 返回知识门户</a>
+      <a href="../atlas.html">案例图谱 →</a>
+      <a href="../index.html?focus=search">全站搜索</a>
+    </div>
+    <a class="to-top" href="#top" data-to-top>↑ 返回顶部</a>
+  </aside>
+</div>
+
+<button class="to-top-float" type="button" id="toTopFloat" aria-label="返回顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/cases-data.js"></script>
+<script src="../assets/reader.js"></script>
+</body>
+</html>

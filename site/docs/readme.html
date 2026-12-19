@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>仓库说明与索引 — 银行分布式核心系统资料集</title>
+<meta name="description" content="资料集总览、双层结构、来源标注约定与维护入口。">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="page-reader" id="top">
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header light reader-header">
+  <div class="wrap-wide top-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">阅</span><span>银行分布式核心系统资料集<span class="brand-sub">DEEP READER · 文档阅读</span></span></a>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="nav-link" href="../index.html">知识门户</a>
+        <a class="nav-link" href="../atlas.html">案例图谱</a>
+        <a class="nav-link" href="../index.html#map">内容地图</a>
+        <a class="nav-link active" href="../docs/concepts.html">文档阅读</a>
+        <a class="nav-link" href="../docs/readme.html">仓库说明</a>
+    </nav>
+    <div class="tools" aria-label="阅读工具">
+      <button class="menu-btn" type="button" id="menuBtn" aria-label="打开文档目录" aria-expanded="false">目录</button>
+      <span class="label">字号</span>
+      <button type="button" id="fontDown" aria-label="缩小字号">A−</button>
+      <button type="button" id="fontUp" aria-label="放大字号">A+</button>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="打开导航" data-nav-toggle><span></span></button>
+  </div>
+</header>
+
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+<div class="reader-layout">
+  <aside class="sidebar" id="sidebar" aria-label="文档目录">
+    <div class="side-head">
+      <div><p class="side-cap">LIBRARY · 27 篇正文</p><h2>文档目录</h2></div>
+      <button class="side-toggle" type="button" id="toggleAll" aria-label="展开或收起全部分组">展开全部</button>
+    </div>
+    <details class="nav-group"><summary><span><span class="gnum">01</span>全局认知</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="timeline.html" data-doc="timeline"><span>发展时间线</span><span class="en">timeline.md</span></a><a class="side-doc" href="concepts.html" data-doc="concepts"><span>核心概念与工程判断</span><span class="en">concepts.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">02</span>方案与工程</span><span class="gcount">6</span></summary><div class="docs"><a class="side-doc" href="architecture.html" data-doc="architecture"><span>分布式架构</span><span class="en">architecture.md</span></a><a class="side-doc" href="application.html" data-doc="application"><span>应用架构：分布式应用方案</span><span class="en">application.md</span></a><a class="side-doc" href="migration.html" data-doc="migration"><span>迁移工程</span><span class="en">migration.md</span></a><a class="side-doc" href="delivery.html" data-doc="delivery"><span>建设交付实施</span><span class="en">delivery.md</span></a><a class="side-doc" href="security.html" data-doc="security"><span>安全与合规</span><span class="en">security.md</span></a><a class="side-doc" href="testing.html" data-doc="testing"><span>测试与质量保障</span><span class="en">testing.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">03</span>技术组件</span><span class="gcount">3</span></summary><div class="docs"><a class="side-doc" href="databases.html" data-doc="databases"><span>分布式数据库</span><span class="en">databases.md</span></a><a class="side-doc" href="middleware.html" data-doc="middleware"><span>中间件</span><span class="en">middleware.md</span></a><a class="side-doc" href="bigdata.html" data-doc="bigdata"><span>大数据平台</span><span class="en">bigdata.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">04</span>基础设施与运维</span><span class="gcount">4</span></summary><div class="docs"><a class="side-doc" href="infrastructure.html" data-doc="infrastructure"><span>基础设施</span><span class="en">infrastructure.md</span></a><a class="side-doc" href="operations.html" data-doc="operations"><span>稳态运维</span><span class="en">operations.md</span></a><a class="side-doc" href="ecc.html" data-doc="ecc"><span>运维应急体系</span><span class="en">ecc.md</span></a><a class="side-doc" href="xinchuang.html" data-doc="xinchuang"><span>金融信创生态全景</span><span class="en">xinchuang.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">05</span>业务专题教程</span><span class="gcount">7</span></summary><div class="docs"><a class="side-doc" href="modeling.html" data-doc="modeling"><span>业务建模与领域模型</span><span class="en">modeling.md</span></a><a class="side-doc" href="channels.html" data-doc="channels"><span>渠道与前置</span><span class="en">channels.md</span></a><a class="side-doc" href="accounting.html" data-doc="accounting"><span>账务处理与账户体系</span><span class="en">accounting.md</span></a><a class="side-doc" href="deposits.html" data-doc="deposits"><span>存款业务</span><span class="en">deposits.md</span></a><a class="side-doc" href="loans.html" data-doc="loans"><span>贷款业务</span><span class="en">loans.md</span></a><a class="side-doc" href="credit-card.html" data-doc="credit-card"><span>信用卡核心</span><span class="en">credit-card.md</span></a><a class="side-doc" href="payments-reporting.html" data-doc="payments-reporting"><span>支付清算与监管报送</span><span class="en">payments-reporting.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">06</span>实践、市场与查阅</span><span class="gcount">5</span></summary><div class="docs"><a class="side-doc" href="cases.html" data-doc="cases"><span>银行实践案例</span><span class="en">cases.md</span></a><a class="side-doc" href="vendors.html" data-doc="vendors"><span>厂商与产品</span><span class="en">vendors.md</span></a><a class="side-doc" href="papers.html" data-doc="papers"><span>论文、白皮书与标准</span><span class="en">papers.md</span></a><a class="side-doc" href="resources.html" data-doc="resources"><span>学习资源</span><span class="en">resources.md</span></a><a class="side-doc" href="verification.html" data-doc="verification"><span>待核实与跟踪清单</span><span class="en">verification.md</span></a></div></details>
+<details class="nav-group" open><summary><span><span class="gnum">07</span>仓库说明</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc active" href="readme.html" data-doc="readme"><span>仓库说明与索引</span><span class="en">README.md</span></a><a class="side-doc" href="contributing.html" data-doc="contributing"><span>贡献与维护指南</span><span class="en">CONTRIBUTING.md</span></a></div></details>
+    <div class="side-note">
+      <strong>按案例查：</strong><a href="../atlas.html">打开案例图谱 →</a><br>
+      <strong>回首页：</strong><a href="../index.html#map">六组内容地图</a>
+    </div>
+  </aside>
+
+  <article class="reader" id="article" data-doc="readme">
+    <nav class="crumbs" aria-label="面包屑">
+      <a href="../index.html">首页</a><span>/</span><a href="../index.html">知识门户</a><span>/</span><span class="current">仓库说明与索引</span>
+    </nav>
+    <div class="doc-meta">
+      <span class="badge second">仓库说明</span>
+      <span>README.md</span>
+      <span>108 行</span>
+      <span>约 8 分钟</span>
+      <span>资料快照 2026-12-19</span>
+      <a class="meta-link" href="https://github.com/qqeasonchen/distributed-core-banking/blob/main/README.md" target="_blank" rel="noopener">在 GitHub 查看源文件 ↗</a>
+    </div>
+    <details class="mobile-toc" id="mobileToc">
+      <summary>本文目录</summary>
+      <div class="mobile-toc-body" id="mobileTocBody"></div>
+    </details>
+    <div class="md-body" id="mdBody">
+<h1 id="distributed-core-banking-system--银行分布式核心系统资料集">Distributed Core Banking System / 银行分布式核心系统资料集<a class="h-anchor" href="#distributed-core-banking-system--银行分布式核心系统资料集" aria-label="复制本节链接">#</a></h1>
+<p>收集整理银行分布式核心系统（Distributed Core Banking System）的相关资料：核心概念、业务建模与领域模型、分布式架构、应用架构、迁移工程、建设交付实施、安全与合规、测试与质量保障、分布式数据库、中间件、大数据平台、基础设施、稳态运维与运维应急、金融信创生态全景、银行实践案例、厂商与产品、论文、白皮书与标准、学习资源，以及信用卡核心、支付清算与监管报送等业务专题与代堂鸣银行业务技术系列专题教程。目录按"整体到局部"组织，详见下方。</p>
+<blockquote><p><strong>Core Banking</strong>：银行支撑基础业务运转的后台核心系统（客户账户、存款、贷款、支付结算、总账会计）。</p>
+<p><strong>银行分布式核心系统</strong>：= Core Banking + 分布式技术架构。业务职能不变，架构从"大型机集中式"变为"x86 集群 + 微服务 + 分布式数据库"，兼有国产化替代（信创）的时代背景。</p></blockquote>
+<blockquote><p><strong>仓库快照（2026-12-19）</strong>：根目录文档 <strong>29 份</strong>（知识层 12 份，其余为案例 / 组件 / 资料与清单）｜ 案例索引 <strong>41 家</strong>机构与厂商（<a href="cases.html#按机构索引">cases.md</a>）｜ 待核实 <strong>16</strong> 条、跟踪项 <strong>11</strong> 条（<a href="verification.html">verification.md</a>）｜ 校验脚本 <code class="inline-code">scripts/check_docs.py</code>。</p></blockquote>
+<h2 id="在线阅读网站">在线阅读网站<a class="h-anchor" href="#在线阅读网站" aria-label="复制本节链接">#</a></h2>
+<p>仓库除 Markdown 原文外，还提供由全部文档生成的静态网站（GitHub Pages 发布 <code class="inline-code">site/</code>）：</p>
+<p><strong>在线地址</strong>：&lt;https://qqeasonchen.github.io/distributed-core-banking/&gt;</p>
+<div class="table-wrap"><table><thead><tr><th>入口</th><th>说明</th></tr></thead><tbody><tr><td><a href="https://qqeasonchen.github.io/distributed-core-banking/" target="_blank" rel="noopener noreferrer">知识门户</a></td><td>全站搜索（标题 / 小标题 / 正文打分 + 章节定位 + 高亮）、按角色阅读路径（入门 / 架构师 / 决策者）、六组内容地图过滤、继续阅读记忆</td></tr><tr><td><a href="https://qqeasonchen.github.io/distributed-core-banking/atlas.html" target="_blank" rel="noopener noreferrer">案例图谱</a></td><td>44 个案例节点：机构类型 / 时期 / 阶段 / 关键词四重筛选，卡片与详情联动，精选案例结构化指标与原文摘录，支持 <code class="inline-code">#case=&lt;id&gt;</code> 深链</td></tr><tr><td><a href="https://qqeasonchen.github.io/distributed-core-banking/docs/architecture.html" target="_blank" rel="noopener noreferrer">深度阅读器</a></td><td>29 份文档的阅读页：右侧目录滚动高亮、标题锚点复制、上下篇、相关案例跳转、字号调节、移动端侧栏抽屉</td></tr></tbody></table></div>
+<p>本地构建（纯 Python 标准库，无第三方依赖）：</p>
+<pre class="code-block"><code>python3 scripts/build_site.py   # 重新生成 site/（29 个文档页 + 门户 + 图谱 + 搜索索引 + 案例数据）</code></pre>
+<p><code class="inline-code">site/</code> 为生成产物，由 GitHub Pages 直接从 <code class="inline-code">main</code> 分支 <code class="inline-code">/site</code> 目录发布；<code class="inline-code">prototypes/</code> 是早期设计原型，仅作参考，不参与发布。修改任意根目录 Markdown 后请重新运行 <code class="inline-code">build_site.py</code> 并一并提交 <code class="inline-code">site/</code>，不要手工编辑 <code class="inline-code">site/</code> 下的 HTML/JS。</p>
+<h2 id="目录">目录<a class="h-anchor" href="#目录" aria-label="复制本节链接">#</a></h2>
+<p>按"整体到局部"组织：先建立全局认知，再给出可复用的方法与方案，然后逐层展开支撑系统的技术组件、基础设施与运维（含稳态运维、运维应急与金融信创生态全景），接着是业务建模与业务专题教程，最后是具体实践、市场供给与查阅资料。</p>
+<h3 id="一全局认知">一、全局认知<a class="h-anchor" href="#一全局认知" aria-label="复制本节链接">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>文件</th><th>内容</th></tr></thead><tbody><tr><td><a href="timeline.html">timeline.md</a></td><td><strong>发展时间线（2014—2026）</strong>：按起步、首例突破、规模化、主机收官与 AI 化四阶段梳理政策/产品/案例/国际四条线，附关键判断</td></tr><tr><td><a href="concepts.html">concepts.md</a></td><td><strong>核心概念</strong>（只讲"是什么"）：Core Banking 职能与业务模块全景、职责边界、复式记账与账务基石、客户与账户概念总览、"分布在哪"、一致性与可用性工程权衡、常见误区与术语对照</td></tr></tbody></table></div>
+<h3 id="二方案与工程">二、方案与工程<a class="h-anchor" href="#二方案与工程" aria-label="复制本节链接">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>文件</th><th>内容</th></tr></thead><tbody><tr><td><a href="architecture.html">architecture.md</a></td><td><strong>分布式架构</strong>（案例在前、方案在后）：蚂蚁 LDC 单元化、RZone/GZone/CZone、分片键与单元数量判据、流量路由与封闭、多活三形态、两地三中心 vs 异地多活、切换演练工艺、微众两地七中心、腾讯云六大设计要点与两条路线选型判据</td></tr><tr><td><a href="application.html">application.md</a></td><td><strong>应用架构：分布式应用方案</strong>：分布式与微服务的应用边界、分布式事务两条路线（引擎层托管 / 应用层协调）与按场景选模式、应用集成与松耦合（集成模式五阶段 / 松耦合三判断 / 渠道与前置判据；三篇渠道教程见 channels.md）</td></tr><tr><td><a href="migration.html">migration.md</a></td><td><strong>迁移工程</strong>：不停机换引擎——渐进式替换与切片顺序、双写陷阱到 CDC、交易回放与一致性校验、故障注入对抗性验证、灰度切换控制爆炸半径、迁移完成判据</td></tr><tr><td><a href="delivery.html">delivery.md</a></td><td><strong>建设交付实施</strong>：全流程 WBS（总体架构→需求→设计→开发→测试→投产）、五大建设模式（外购/外包/自研/主导/托管）与利弊、设计阶段关键产物、项目启动期三件事（高阶需求 SOW→选型→差异分析）、投入 / 组织 / 成本（2025 年报六大行科技投入 1300.91 亿元与 13.59 万科技人员基线、项目级周期与金额样例、五年 TCO 总账模板、组织保障）</td></tr><tr><td><a href="security.html">security.md</a></td><td><strong>安全与合规</strong>（案例在前、方案在后）：国密改造（双算法适配器/范围分级/密评）、三级密钥体系与 HSM、金融数据分类分级、个人金融信息 C3/C2/C1 与账户模型、零信任与纵深防御、软件供应链治理（可信软件库双标签/SBOM）、合规落地节奏</td></tr><tr><td><a href="testing.html">testing.md</a></td><td><strong>测试与质量保障</strong>（案例在前、方案在后）：单元→集成→系统→混沌四级分层、分布式机制专项测试（幂等/TCC/单元化）、交易核算分离下四层对账、交易回放与补偿切换测试、全链路压测与混沌演练、测试数据脱敏与组织流程</td></tr></tbody></table></div>
+<h3 id="三技术组件">三、技术组件<a class="h-anchor" href="#三技术组件" aria-label="复制本节链接">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>文件</th><th>内容</th></tr></thead><tbody><tr><td><a href="databases.html">databases.md</a></td><td><strong>分布式数据库</strong>：OceanBase/GoldenDB/GaussDB/TiDB 等产品演进与 2025—2026 进展、AI 原生能力、微众三则实证（分场景选型 / TiDB 批量 / TDSQL 存算分离）、国际参考与选型关注点</td></tr><tr><td><a href="middleware.html">middleware.md</a></td><td><strong>中间件</strong>（微众一手实践四篇 + 第三方报道一篇）：消息总线→EventMesh/ServiceMesh 演进、DeFiBus 自研与开源、WeRedis 缓存与持久化 KV 选型、金融场景 K8s 容器化取舍、可观测性中间件底座（WeMQ / TiDB / Skywalking / LOKI）</td></tr><tr><td><a href="bigdata.html">bigdata.md</a></td><td><strong>大数据平台</strong>（微众一手实践）：金融级平台自建的四个问题、BDP/WeDataSphere 分层、Linkis 统一计算入口、DataSphereStudio 一站式工具链、生产/探索双集群与异地灾备</td></tr></tbody></table></div>
+<h3 id="四基础设施与运维">四、基础设施与运维<a class="h-anchor" href="#四基础设施与运维" aria-label="复制本节链接">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>文件</th><th>内容</th></tr></thead><tbody><tr><td><a href="infrastructure.html">infrastructure.md</a></td><td><strong>基础设施</strong>（微众一手实践）：机房系统与合规分级、全三层网络搬迁、POD 架构迁移与数据中心裁撤、WeCloud 运维风控、蓝光存储归档</td></tr><tr><td><a href="operations.html">operations.md</a></td><td><strong>稳态运维</strong>（案例在前、方案在后）：微众可观测性的运维价值与智能运维成本账、工行/建行混沌工程常态化、农行×华为白皮书、泰隆银行运维设计；提炼运维范式跃迁、四层监控与 trace 贯穿、SLO 与变更治理、三阶段演进与避坑</td></tr><tr><td><a href="ecc.html">ecc.md</a></td><td><strong>运维应急</strong>（微众一手实践）：ECC 总控中心实体形态与职能定位、UIOC 故障处置升级流程（角色固化/清单化/三级升级）、告警治理与 Smart 运维</td></tr><tr><td><a href="xinchuang.html">xinchuang.md</a></td><td><strong>金融信创生态全景</strong>：政策节奏（2020 元年→2027 大限）、芯片—服务器—OS—数据库—中间件—云平台六大环节图谱与国产化格局、银行全栈信创实证、一云多芯与选型判据、风险误区</td></tr></tbody></table></div>
+<h3 id="五业务专题教程">五、业务专题教程<a class="h-anchor" href="#五业务专题教程" aria-label="复制本节链接">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>文件</th><th>内容</th></tr></thead><tbody><tr><td><a href="modeling.html">modeling.md</a></td><td><strong>业务建模与领域模型</strong>（案例在前、方案在后）：邮储企业级三模型五层级、中信银河模型驱动研发工艺、中小银行精简版建模、DDD 限界上下文与服务拆分、BIAN 参考架构、范围裁剪与落地五条判据</td></tr><tr><td><a href="channels.html">channels.md</a></td><td><strong>渠道与前置</strong>（代堂鸣一手 3 篇）：综合前置（服务接入 / 中央核心 / 异步处理 / 服务接出、中央控制五步、路由与冲正管理）、交易渠道（交易与渠道分类、渠道形态与三阶段、前置职责边界、配置与运维）、电子银行（客户服务层 / 渠道控制层、SSL 与多因子认证、B+C/S 架构）</td></tr><tr><td><a href="accounting.html">accounting.md</a></td><td><strong>账务处理与账户体系</strong>：第一部分工程方案（案例在前、方案在后）——热点账户、业会分离与会计引擎、双余额与毫秒级日切、产品工厂与参数化、数据标准与全链路追溯、账务底座六条不变量、专项业务账务处理，附痛点—方案速查表与来源；第二部分代堂鸣一手 14 篇——账务处理 10 篇（资金业务同业 / 定价利息核算 / 清算 / 内部户 / 错账 / 账务设计与分录 / 第三方支付账务 / 银行会计科普）+ 账户体系 4 篇（演进与层次 / 分类与结构模型 / 账户类型 / 银行卡）</td></tr><tr><td><a href="deposits.html">deposits.md</a></td><td><strong>存款业务</strong>（7 篇）：存款（一/二）、支取方式、计提、自贸区、不动户/久悬户</td></tr><tr><td><a href="loans.html">loans.md</a></td><td><strong>贷款业务</strong>（8 篇）：贷款（一~四）、账单分期、贷款流程科普与入门</td></tr><tr><td><a href="credit-card.html">credit-card.md</a></td><td><strong>信用卡核心</strong>（业务专题，案例在前、方案在后）：信用卡核心与存款 / 借记卡核心的差异；六家股份行路径对比（中信 StarCard / 平安 A+ / 浦发 / 广发 / 民生 / 光大）与口径辨析；提炼六条判据——卡账客建模、额度树、单元化、联机批量与授权账务解耦、参数化、切换工艺</td></tr><tr><td><a href="payments-reporting.html">payments-reporting.md</a></td><td><strong>支付清算与监管报送</strong>（业务专题，案例在前、方案在后）：CNAPS2 大小额 / 超网 / 境内外币 / SAPS 与银联 / 网联 / 城银清 / 农信银 / CIPS；行内支付系统三层架构与支付中台；对账差错闭环与案例（四川 / 绍兴 / 天津 / 中关村 / 东莞等）；1104 / EAST / RCPMIS / 一表通、报送区 + 可信区、数据治理左移与湖仓双活</td></tr></tbody></table></div>
+<blockquote><p><strong>篇数与打散去向</strong>：本组代堂鸣公众号教程为四篇——「账务处理」10 篇、「渠道与前置」3 篇、「存款业务」7 篇、「贷款业务」8 篇独立成篇（文件名用英文）；业务建模、信用卡核心、支付清算与监管报送三篇为跨案例或业务专题提炼，不属于公众号文章。「银行核心系统」专辑 <strong>51 篇</strong>与「整体认知」<strong>23 篇</strong>已全部按主题打散融入前面各组文档——架构技术/灾备/微服务入 <a href="architecture.html">architecture.md</a> 与 <a href="application.html">application.md</a>，7×24/批量/双余额/产品工厂入 <a href="accounting.html">accounting.md</a>，综合前置/交易渠道/电子银行入 <a href="channels.html">channels.md</a>，分表分区/SQL/死锁/缓存入 <a href="databases.html">databases.md</a> / <a href="middleware.html">middleware.md</a>，账户体系/银行卡入 <a href="accounting.html">accounting.md</a>、技术演进入 <a href="concepts.html">concepts.md</a>，迁移方法论入 <a href="migration.html">migration.md</a>、建设实施过程入 <a href="delivery.html">delivery.md</a>、测试阶段方法与质量保障入 <a href="testing.html">testing.md</a>，厂商名单入 <a href="vendors.html">vendors.md</a>，金融科技观察（含 P2P 风险反思）与工程工具、职业成长入 <a href="resources.html">resources.md</a>，CRS 入 <a href="papers.html">papers.md</a>。跨专辑去重后共 <strong>88 篇</strong>，每篇保留原文链接。</p></blockquote>
+<h3 id="六实践市场与查阅">六、实践、市场与查阅<a class="h-anchor" href="#六实践市场与查阅" aria-label="复制本节链接">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>文件</th><th>内容</th></tr></thead><tbody><tr><td><a href="cases.html">cases.md</a></td><td><strong>银行实践案例</strong>：微众/民生等先行者、2014—2018 早期改造、2025—2026 大行"去主机"收官（工行/中行/建行/农行/邮储/中信）、股份行分化（恒丰/广发/民生/光大/兴业/华夏）、省级农信换芯、中小银行标杆、政策性银行（国开行/农发行/进出口银行）、厂商白皮书匿名案例、国际案例（含中国技术厂商出海：中国香港/东南亚）</td></tr><tr><td><a href="vendors.html">vendors.md</a></td><td><strong>厂商与产品</strong>：国际厂商与开放银行 API 层、国内厂商与银行科技子公司、云厂商与 ISV 联合方案（腾讯云 + 神州信息/长亮/中电金信）、2025—2026 市场格局、厂商沿革（Thought Machine 时间线等）</td></tr><tr><td><a href="papers.html">papers.md</a></td><td><strong>论文、白皮书与标准</strong>：分布式数据库与共识事务论文、2024—2026 前沿、厂商白皮书（腾讯云分布式转型、SBOM）、金融科技蓝皮书专章、行业标准与监管文件（JR/T 0203/0204/0205、39 号文、PSD2/ISO 20022）、按用途查阅指引</td></tr><tr><td><a href="resources.html">resources.md</a></td><td><strong>学习资源</strong>：开源项目（基础/金融中间件/核心实现与可观测性）及起源时间线、按角色查阅、社区、认证课程、书单、架构专题与迁移工程方法体系</td></tr><tr><td><a href="verification.html">verification.md</a></td><td><strong>待核实与跟踪清单</strong>：集中登记各文档「待核实」证据缺口与在建 / 观察项，给出核实路径、状态与销项约定</td></tr></tbody></table></div>
+<p>从内容性质看，文档分为两层：<code class="inline-code">concepts.md</code> / <code class="inline-code">modeling.md</code> / <code class="inline-code">architecture.md</code> / <code class="inline-code">application.md</code> / <code class="inline-code">accounting.md</code> / <code class="inline-code">credit-card.md</code> / <code class="inline-code">payments-reporting.md</code> / <code class="inline-code">migration.md</code> / <code class="inline-code">delivery.md</code> / <code class="inline-code">security.md</code> / <code class="inline-code">testing.md</code> / <code class="inline-code">operations.md</code> 十二份为<strong>知识层</strong>（分布在上方第一、二、四、五组），从业界主流真实实践提炼可复用的方案、判据与踩坑经验；其余为<strong>资料层</strong>（案例、厂商、论文、资源、待核实清单），<a href="contributing.html">CONTRIBUTING.md</a> 为贡献维护指南。两层互不复述、交叉索引——案例档案在资料层，方法与知识点在概念/业务建模/分布式架构/应用架构/账务处理/信用卡核心/支付清算与监管报送/迁移工程/建设交付/安全合规/测试质量/稳态运维十二份文档。</p>
+<h2 id="来源标注约定">来源标注约定<a class="h-anchor" href="#来源标注约定" aria-label="复制本节链接">#</a></h2>
+<p><code class="inline-code">一手</code> = 银行/厂商官网、年报、公告、官方署名文章；<code class="inline-code">权威二手</code> = 权威媒体或研究报告转述；<code class="inline-code">二手</code> = 一般媒体或第三方转述；<code class="inline-code">待核实</code> = 仅有二手转述或搜索摘要线索、关键口径待确认。数字以原文为准，二手来源不建议直接当结论引用；待核实项集中登记于 <a href="verification.html">verification.md</a>。</p>
+<h2 id="贡献">贡献<a class="h-anchor" href="#贡献" aria-label="复制本节链接">#</a></h2>
+<p>欢迎提交 Issue / PR 补充资料。提交前请先读 <a href="contributing.html">CONTRIBUTING.md</a>（文档边界、来源分级、案例模板与校验流程）；提交时请注明资料来源与大致分类，并在本地运行 <code class="inline-code">python3 scripts/check_docs.py</code>（与 <code class="inline-code">.github/workflows/docs-check.yml</code> 使用同一脚本）。</p>
+<h2 id="版权与许可">版权与许可<a class="h-anchor" href="#版权与许可" aria-label="复制本节链接">#</a></h2>
+<ul><li><strong>原创整理内容</strong>（文档结构、方案提炼、判据、交叉索引）采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>（见 <a href="https://github.com/qqeasonchen/distributed-core-banking/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a>），转载请注明来源并同样方式共享。</li><li><strong>第三方内容</strong>：引用的文章、报告、白皮书、图片与商标版权归原作者 / 机构所有；本仓库只做要点提炼、摘要与来源链接索引，不替代原文、不构成商业转载。如权利人认为内容不当，欢迎提 Issue 联系调整或删除。</li><li><strong>数据与观点</strong>：以原始来源为准；二手、厂商口径与待核实内容不构成实施、投资或合规建议，落地以监管要求与本行规范为准。</li></ul>
+    </div>
+    <nav class="doc-pager" aria-label="上一篇与下一篇">
+      <a class="pager-card" href="verification.html"><small>← 上一篇</small><strong>待核实与跟踪清单</strong><span>verification.md</span></a>
+      <a class="pager-card next" href="contributing.html"><small>下一篇 →</small><strong>贡献与维护指南</strong><span>CONTRIBUTING.md</span></a>
+    </nav>
+    <div class="article-foot">
+      <span>原创整理内容 CC BY-SA 4.0 · 第三方引用归原作者，仅做要点提炼与来源索引</span>
+      <span>README.md · 2026-12-19</span>
+    </div>
+  </article>
+
+  <aside class="rail" aria-label="页内导航与关联">
+    <div class="rail-card">
+      <p class="rail-title">ON THIS PAGE</p>
+      <h3>本文目录</h3>
+      <ul class="toc" id="toc"></ul>
+    </div>
+    <div class="rail-card" id="relatedCard" hidden>
+      <p class="rail-title">RELATED CASES</p>
+      <h3>相关案例</h3>
+      <div class="rel" id="relatedCases"></div>
+    </div>
+    <div class="rail-card">
+      <p class="rail-title">SOURCE LEVELS</p>
+      <h3>证据级别</h3>
+      <div class="legend">
+        <div><span class="badge primary">一手</span><span>官网 / 年报 / 公告</span></div>
+        <div><span class="badge auth">权威二手</span><span>权威媒体 / 研究转述</span></div>
+        <div><span class="badge second">二手</span><span>一般媒体 / 第三方</span></div>
+        <div><span class="badge check">待核实</span><span><a href="verification.html">登记待核实清单</a></span></div>
+      </div>
+    </div>
+    <div class="rail-card rail-nav">
+      <a href="../index.html">← 返回知识门户</a>
+      <a href="../atlas.html">案例图谱 →</a>
+      <a href="../index.html?focus=search">全站搜索</a>
+    </div>
+    <a class="to-top" href="#top" data-to-top>↑ 返回顶部</a>
+  </aside>
+</div>
+
+<button class="to-top-float" type="button" id="toTopFloat" aria-label="返回顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/cases-data.js"></script>
+<script src="../assets/reader.js"></script>
+</body>
+</html>

@@ -8,6 +8,26 @@
 
 > **仓库快照（2026-12-19）**：根目录文档 **29 份**（知识层 12 份，其余为案例 / 组件 / 资料与清单）｜ 案例索引 **41 家**机构与厂商（[cases.md](cases.md#按机构索引)）｜ 待核实 **16** 条、跟踪项 **11** 条（[verification.md](verification.md)）｜ 校验脚本 `scripts/check_docs.py`。
 
+## 在线阅读网站
+
+仓库除 Markdown 原文外，还提供由全部文档生成的静态网站（GitHub Pages 发布 `site/`）：
+
+**在线地址**：<https://qqeasonchen.github.io/distributed-core-banking/>
+
+| 入口 | 说明 |
+|---|---|
+| [知识门户](https://qqeasonchen.github.io/distributed-core-banking/) | 全站搜索（标题 / 小标题 / 正文打分 + 章节定位 + 高亮）、按角色阅读路径（入门 / 架构师 / 决策者）、六组内容地图过滤、继续阅读记忆 |
+| [案例图谱](https://qqeasonchen.github.io/distributed-core-banking/atlas.html) | 44 个案例节点：机构类型 / 时期 / 阶段 / 关键词四重筛选，卡片与详情联动，精选案例结构化指标与原文摘录，支持 `#case=<id>` 深链 |
+| [深度阅读器](https://qqeasonchen.github.io/distributed-core-banking/docs/architecture.html) | 29 份文档的阅读页：右侧目录滚动高亮、标题锚点复制、上下篇、相关案例跳转、字号调节、移动端侧栏抽屉 |
+
+本地构建（纯 Python 标准库，无第三方依赖）：
+
+```bash
+python3 scripts/build_site.py   # 重新生成 site/（29 个文档页 + 门户 + 图谱 + 搜索索引 + 案例数据）
+```
+
+`site/` 为生成产物，由 GitHub Pages 直接从 `main` 分支 `/site` 目录发布；`prototypes/` 是早期设计原型，仅作参考，不参与发布。修改任意根目录 Markdown 后请重新运行 `build_site.py` 并一并提交 `site/`，不要手工编辑 `site/` 下的 HTML/JS。
+
 ## 目录
 
 按"整体到局部"组织：先建立全局认知，再给出可复用的方法与方案，然后逐层展开支撑系统的技术组件、基础设施与运维（含稳态运维、运维应急与金融信创生态全景），接着是业务建模与业务专题教程，最后是具体实践、市场供给与查阅资料。

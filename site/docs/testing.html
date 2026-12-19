@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>测试与质量保障 — 银行分布式核心系统资料集</title>
+<meta name="description" content="四级分层、机制专项测试、四层对账与全链路压测。">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="page-reader" id="top">
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header light reader-header">
+  <div class="wrap-wide top-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">阅</span><span>银行分布式核心系统资料集<span class="brand-sub">DEEP READER · 文档阅读</span></span></a>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="nav-link" href="../index.html">知识门户</a>
+        <a class="nav-link" href="../atlas.html">案例图谱</a>
+        <a class="nav-link" href="../index.html#map">内容地图</a>
+        <a class="nav-link active" href="../docs/concepts.html">文档阅读</a>
+        <a class="nav-link" href="../docs/readme.html">仓库说明</a>
+    </nav>
+    <div class="tools" aria-label="阅读工具">
+      <button class="menu-btn" type="button" id="menuBtn" aria-label="打开文档目录" aria-expanded="false">目录</button>
+      <span class="label">字号</span>
+      <button type="button" id="fontDown" aria-label="缩小字号">A−</button>
+      <button type="button" id="fontUp" aria-label="放大字号">A+</button>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="打开导航" data-nav-toggle><span></span></button>
+  </div>
+</header>
+
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+<div class="reader-layout">
+  <aside class="sidebar" id="sidebar" aria-label="文档目录">
+    <div class="side-head">
+      <div><p class="side-cap">LIBRARY · 27 篇正文</p><h2>文档目录</h2></div>
+      <button class="side-toggle" type="button" id="toggleAll" aria-label="展开或收起全部分组">展开全部</button>
+    </div>
+    <details class="nav-group"><summary><span><span class="gnum">01</span>全局认知</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="timeline.html" data-doc="timeline"><span>发展时间线</span><span class="en">timeline.md</span></a><a class="side-doc" href="concepts.html" data-doc="concepts"><span>核心概念与工程判断</span><span class="en">concepts.md</span></a></div></details>
+<details class="nav-group" open><summary><span><span class="gnum">02</span>方案与工程</span><span class="gcount">6</span></summary><div class="docs"><a class="side-doc" href="architecture.html" data-doc="architecture"><span>分布式架构</span><span class="en">architecture.md</span></a><a class="side-doc" href="application.html" data-doc="application"><span>应用架构：分布式应用方案</span><span class="en">application.md</span></a><a class="side-doc" href="migration.html" data-doc="migration"><span>迁移工程</span><span class="en">migration.md</span></a><a class="side-doc" href="delivery.html" data-doc="delivery"><span>建设交付实施</span><span class="en">delivery.md</span></a><a class="side-doc" href="security.html" data-doc="security"><span>安全与合规</span><span class="en">security.md</span></a><a class="side-doc active" href="testing.html" data-doc="testing"><span>测试与质量保障</span><span class="en">testing.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">03</span>技术组件</span><span class="gcount">3</span></summary><div class="docs"><a class="side-doc" href="databases.html" data-doc="databases"><span>分布式数据库</span><span class="en">databases.md</span></a><a class="side-doc" href="middleware.html" data-doc="middleware"><span>中间件</span><span class="en">middleware.md</span></a><a class="side-doc" href="bigdata.html" data-doc="bigdata"><span>大数据平台</span><span class="en">bigdata.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">04</span>基础设施与运维</span><span class="gcount">4</span></summary><div class="docs"><a class="side-doc" href="infrastructure.html" data-doc="infrastructure"><span>基础设施</span><span class="en">infrastructure.md</span></a><a class="side-doc" href="operations.html" data-doc="operations"><span>稳态运维</span><span class="en">operations.md</span></a><a class="side-doc" href="ecc.html" data-doc="ecc"><span>运维应急体系</span><span class="en">ecc.md</span></a><a class="side-doc" href="xinchuang.html" data-doc="xinchuang"><span>金融信创生态全景</span><span class="en">xinchuang.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">05</span>业务专题教程</span><span class="gcount">7</span></summary><div class="docs"><a class="side-doc" href="modeling.html" data-doc="modeling"><span>业务建模与领域模型</span><span class="en">modeling.md</span></a><a class="side-doc" href="channels.html" data-doc="channels"><span>渠道与前置</span><span class="en">channels.md</span></a><a class="side-doc" href="accounting.html" data-doc="accounting"><span>账务处理与账户体系</span><span class="en">accounting.md</span></a><a class="side-doc" href="deposits.html" data-doc="deposits"><span>存款业务</span><span class="en">deposits.md</span></a><a class="side-doc" href="loans.html" data-doc="loans"><span>贷款业务</span><span class="en">loans.md</span></a><a class="side-doc" href="credit-card.html" data-doc="credit-card"><span>信用卡核心</span><span class="en">credit-card.md</span></a><a class="side-doc" href="payments-reporting.html" data-doc="payments-reporting"><span>支付清算与监管报送</span><span class="en">payments-reporting.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">06</span>实践、市场与查阅</span><span class="gcount">5</span></summary><div class="docs"><a class="side-doc" href="cases.html" data-doc="cases"><span>银行实践案例</span><span class="en">cases.md</span></a><a class="side-doc" href="vendors.html" data-doc="vendors"><span>厂商与产品</span><span class="en">vendors.md</span></a><a class="side-doc" href="papers.html" data-doc="papers"><span>论文、白皮书与标准</span><span class="en">papers.md</span></a><a class="side-doc" href="resources.html" data-doc="resources"><span>学习资源</span><span class="en">resources.md</span></a><a class="side-doc" href="verification.html" data-doc="verification"><span>待核实与跟踪清单</span><span class="en">verification.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">07</span>仓库说明</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="readme.html" data-doc="readme"><span>仓库说明与索引</span><span class="en">README.md</span></a><a class="side-doc" href="contributing.html" data-doc="contributing"><span>贡献与维护指南</span><span class="en">CONTRIBUTING.md</span></a></div></details>
+    <div class="side-note">
+      <strong>按案例查：</strong><a href="../atlas.html">打开案例图谱 →</a><br>
+      <strong>回首页：</strong><a href="../index.html#map">六组内容地图</a>
+    </div>
+  </aside>
+
+  <article class="reader" id="article" data-doc="testing">
+    <nav class="crumbs" aria-label="面包屑">
+      <a href="../index.html">首页</a><span>/</span><a href="../index.html#group-engineering">方案与工程</a><span>/</span><span class="current">测试与质量保障</span>
+    </nav>
+    <div class="doc-meta">
+      <span class="badge primary">知识层</span>
+      <span>testing.md</span>
+      <span>105 行</span>
+      <span>约 9 分钟</span>
+      <span>资料快照 2026-12-19</span>
+      <a class="meta-link" href="https://github.com/qqeasonchen/distributed-core-banking/blob/main/testing.md" target="_blank" rel="noopener">在 GitHub 查看源文件 ↗</a>
+    </div>
+    <details class="mobile-toc" id="mobileToc">
+      <summary>本文目录</summary>
+      <div class="mobile-toc-body" id="mobileTocBody"></div>
+    </details>
+    <div class="md-body" id="mdBody">
+<h1 id="测试与质量保障体系">测试与质量保障体系<a class="h-anchor" href="#测试与质量保障体系" aria-label="复制本节链接">#</a></h1>
+<p>银行核心的测试逻辑和互联网应用有本质区别：<strong>容错率接近零</strong>——一笔账的精度偏差、一次幂等失效导致的重复扣账，都可能直接变成资金损失与合规事故。分布式改造又把新问题带进来：数据分散在多个微服务与异构库、交易与核算分离、单元化路由、信创软硬件混跑——传统"功能测通过就能上线"的经验彻底失效。</p>
+<p>本文按"案例在前、方案在后"整理分布式核心的测试质量体系：<strong>测试分层 → 分布式机制专项测试 → 业务账务验证 → 迁移切换测试 → 性能与混沌 → 测试数据与环境 → 测试阶段的方法 → 组织与流程</strong>。每节以真实项目为据提炼可复用判据。迁移工程的方法论（渐进式替换、CDC、一致性校验算法、对抗性验证）见 <a href="migration.html">migration.md</a>，测试工具与开源清单见 <a href="resources.html">resources.md</a>「测试工具」表，本文聚焦"测什么、验到什么标准"，不复述工具细节与迁移步骤。</p>
+<blockquote><p><strong>来源标注约定</strong>同 <a href="cases.html">cases.md</a>：银行/监管机构官方披露与署名文章为一手优先，行业媒体与厂商技术文章为权威二手。文中指标为项目披露口径，落地以本行规范为准。</p></blockquote>
+<h2 id="测试分层四级递进从代码到生产全栈防护">测试分层：四级递进，从代码到生产全栈防护<a class="h-anchor" href="#测试分层四级递进从代码到生产全栈防护" aria-label="复制本节链接">#</a></h2>
+<p><strong>案例实践（一手 · 银行署名文章）</strong>。四川银行由两家城商行合并组建，2022 年启动新一代全栈信创核心，面对整合两套异构核心、千万级客户与亿万级日交易的规模，构建了一套"三维立体 + 四级递进"的云原生测试体系，2025-07 通过 TMMi 4 级认证。其耦合分层框架是：<strong>单元 → 集成 → 系统（集群）→ 混沌</strong>四级——单元测试核心逻辑分支覆盖率 ≥85%；集成测试验证微服务接口契约与故障隔离；系统测试覆盖存款、贷款等 200+ 端到端业务场景；混沌测试注入基础设施宕机、网络隔离、数据混乱，要求故障恢复 ≤30 秒、零数据丢失。（来源：<a href="http://mp.weixin.qq.com/s?__biz=MzI1Njk3MTAwNg==&amp;mid=2247510126&amp;idx=1&amp;sn=fc1d52360b7f1829a809d9114f41103a" target="_blank" rel="noopener noreferrer">四川银行新一代分布式核心系统测试实践</a>，曹立龙等，《中国金融电脑》2026-03；<a href="https://www.fintechinchina.com/viewpoints/8579" target="_blank" rel="noopener noreferrer">金科创新社转载</a>）</p>
+<p><strong>方案要点</strong>：</p>
+<ul><li><strong>三级测试环境分离</strong>：功能环境（业务逻辑、接口契约、兼容性）、非功能环境（性能压测、混沌工程、容灾演练）、数据环境（脱敏、场景构造、敏感信息防护）——不同性质的验证互不干扰。</li><li><strong>版本精准测试</strong>：深度集成 DevOps，代码提交/合并自动触发 P0 级用例（单元 + 接口）；构建环节设质量门禁（100% 通过率准入）拦截缺陷；对接 K8s 动态生成测试沙盒、多环境自动部署；灰度发布后自动触发混沌实验监控业务指标。</li><li><strong>条件分类配置</strong>：类生产配置（资源/部署/技术/业务参数对齐生产，含信创设备兼容性）、时间一致配置（关联 200+ 系统保持日期一致，做跑批计结息与流水一致性测试）、数据容量配置（存量 + 新增数据在亿万级交易下验证完整性与一致性）。</li><li><strong>测试覆盖率基准</strong>：微众银行披露自动化测试覆盖率超 75%、部分产品达 95%，并应用 AI Copilot 自动生成与执行测试用例——覆盖率数字不是目标本身，但可作为体系成熟度的参照（来源：<a href="https://www.webank.com/mediaCenter/mtbd/2961" target="_blank" rel="noopener noreferrer">微众银行数字化跃迁</a>，银行官方）。</li></ul>
+<h2 id="分布式机制专项测试先把新架构特有的坑测穿">分布式机制专项测试：先把"新架构特有的坑"测穿<a class="h-anchor" href="#分布式机制专项测试先把新架构特有的坑测穿" aria-label="复制本节链接">#</a></h2>
+<p><strong>案例实践（一手 · 四川银行披露的验收指标）</strong>。分布式核心的资损风险集中在几个机制点上，四川银行为每个点设了可量化的验收线（来源同上）：</p>
+<div class="table-wrap"><table><thead><tr><th>机制</th><th>故障注入场景</th><th>验收指标</th></tr></thead><tbody><tr><td>幂等防重</td><td>1000+ TPS 重复请求、短时高频与跨 3+ 节点并发、Redis 主从切换、Token 漂移、唯一索引冲突</td><td>重复请求拦截率 100%、资损 0、吞吐波动 &lt;5%</td></tr><tr><td>分布式事务（TCC）</td><td>确认/取消阶段 30% 失败、协调者宕机、网络分区、全局锁竞争</td><td>事务恢复 ≤3 秒、无脏数据、异常捕获率 100%</td></tr><tr><td>单元化（LDC）</td><td>强制跨单元路由、单元内 200% 负载、同城双活 50ms 延迟、切断数据同步通道</td><td>路由精度 100%、调用链闭环率 ≥99.9%、单元故障隔离 ≤30 秒</td></tr><tr><td>序列号生成器</td><td>时钟回拨 + 节点宕机 + 10 万 TPS 压测</td><td>ID 重复率 0、性能波动 ≤5%</td></tr><tr><td>分布式锁</td><td>锁节点宕机、网络分区</td><td>死锁解除 ≤1 秒、锁失效防护率 100%</td></tr><tr><td>消息队列</td><td>Broker 宕机、消息重复投递、网络抖动</td><td>消息零丢失、重复拦截率 100%</td></tr><tr><td>应用监控</td><td>CPU&gt;90%、网络延迟 500ms+</td><td>指标采集延迟 ≤3 秒、告警准确率 ≥99.9%</td></tr></tbody></table></div>
+<p><strong>工程要点</strong>：</p>
+<ul><li><strong>这些测试是分布式核心特有的</strong>，功能测试用例覆盖不到——幂等失效、事务悬挂、空回滚、ID 冲突都属于"平时不出事、高峰出大事"的隐性问题。</li><li><strong>故障注入 + 指标断言成对设计</strong>：只注入故障不设量化验收线，等于没测。上表的价值在于把"高可用"翻译成可判定的数字。</li><li><strong>单元化验证要同时测路由精度与闭环率</strong>：不仅要"路由对"，还要验证单元内调用链闭环、数据访问本地化，否则多活只是部署形态而非真实能力。相关架构设计见 <a href="architecture.html">architecture.md</a>。</li></ul>
+<h2 id="业务账务验证交易核算分离下的四层对账">业务账务验证：交易核算分离下的四层对账<a class="h-anchor" href="#业务账务验证交易核算分离下的四层对账" aria-label="复制本节链接">#</a></h2>
+<p><strong>案例实践（一手 · 四川银行）</strong>。交易与核算分离后，业务流水与核算流水不再天然一致，四川银行用四层验证保障资金安全：①准实时对账引擎——以全局流水号精准匹配独立核算流水与业务流水，差异捕获延迟 ≤3 秒、漏检率 0；②基于 Spark 的 T+1 离线核对——面向亿万级日流水，按渠道/产品/账户多维差异分析，处理时效 ≤4 小时；③核算规则引擎验证——覆盖复杂利息、手续费分摊、多账簿（客户账/内部账），验证 2000+ 会计科目逻辑符合准则、误差 ≤0.01 元；④数据一致性穿透校验——跨微服务、跨异构库的实时比对工具，以全局流水号关联上下游，确保交易链路各环节状态与账务数据强一致。</p>
+<p><strong>工程要点</strong>：</p>
+<ul><li><strong>准实时 + T+1 双层</strong>：准实时抓当前差异、离线核对兜底全量，两者互补；只看日终对账会错过资金风险的处置窗口。</li><li><strong>全局流水号是贯穿线索</strong>：从渠道到账务到核算，全链路用同一流水号关联，才能做穿透式核对与差异定位（要求断裂点定位 ≤1 分钟）。这与 <a href="accounting.html">accounting.md</a> 的账务底座不变量一脉相承。</li><li><strong>账务正确性要数学校验</strong>：复式记账的恒等式约束使"账是否记平"可自动判定，原理见 <a href="concepts.html">concepts.md</a>；对账验证是把这条原理落到工程上的手段。</li><li><strong>精度与边界是银行测试的老大难</strong>：金额小数点、汇率换算、余额不足、重复提交、网络中断后重试——用例设计要大量覆盖边界与异常场景，最终必须深入底层数据库核对流水，而非只看界面显示（来源：<a href="https://m.sng.cn/yf/cs/822811.html" target="_blank" rel="noopener noreferrer">银行项目软件测试实战经验</a>，行业经验文章）。</li></ul>
+<h2 id="迁移切换测试回放补偿回退一个都不能少">迁移切换测试：回放、补偿、回退一个都不能少<a class="h-anchor" href="#迁移切换测试回放补偿回退一个都不能少" aria-label="复制本节链接">#</a></h2>
+<p><strong>案例实践（一手 · 农行研发中心）</strong>。主机 + 开放融合架构下的分布式核心，用两类补偿机制保障两端数据一致，并配套专项测试：联机补偿——开放端成功、主机因系统/网络/程序异常失败时，测试人员模拟用户在交易要素不变（或只改非主键）的情况下重复提交，验证开放程序与主机协同程序再次调起后两端数据一致；批量补偿——开放成功但主机超时无返回、联机补偿无效时，日终按交易发生顺序逐条读取协同信息，验证补偿文件的分支生成与主机执行是否正确。此外还有<strong>应急切换专项测试</strong>：QREP 查询链路故障时切回主机 DB2 表、交易路由秒级切回原主机交易，分别验证应急状态下的数据一致性与路由生效。（来源：<a href="https://www.toutiao.com/article/6828807697110925835/" target="_blank" rel="noopener noreferrer">分布式核心银行系统的测试研究与实践</a>，农行研发中心，《金融电子化》2020-05）</p>
+<p><strong>案例实践（一手 · 贵州农商联合银行）</strong>。将真实交易报文在新旧核心回放，通过交易结果、账户余额、流水、科目账多维比对验证业务连续性；对核心全量交易做基准测试与摸底测试，规避个别交易拖垮整体的风险。（来源：<a href="https://www.fintechinchina.com/cases/9861" target="_blank" rel="noopener noreferrer">贵州农商联合银行核心系统技术创新改造工程</a>，金科创新社）</p>
+<p><strong>方案要点</strong>：</p>
+<ul><li><strong>交易回放是切换前最有力的证据</strong>：用真实报文而非造数，比对维度要覆盖结果、余额、流水、科目账——只比"交易成功/失败"远远不够。</li><li><strong>补偿机制必须专项测</strong>：幂等是否真幂等、批量补偿的顺序与分支是否正确，是融合架构下数据一致性的最后防线。</li><li><strong>回退路径要实测而非写在预案里</strong>：查询链路、交易路由的应急切换都要在测试环境真实走一遍并验证切换后的数据一致性——这与 <a href="migration.html">migration.md</a> 的"对抗性验证"和 <a href="architecture.html">architecture.md</a> 的切换演练互为补充，本文只讲其中的测试设计。</li><li><strong>基准 + 摸底测试防"劣币交易"</strong>：全量交易逐一摸底，识别少数异常交易对整体性能的冲击。</li></ul>
+<h2 id="性能容量与混沌稳态与故障态都要验">性能、容量与混沌：稳态与故障态都要验<a class="h-anchor" href="#性能容量与混沌稳态与故障态都要验" aria-label="复制本节链接">#</a></h2>
+<p><strong>方案要点</strong>：</p>
+<ul><li><strong>全链路压测不是走过场</strong>：分层压测（网关 → 业务逻辑 → 数据库连接池），关注峰值下的错误率与资源占用，而非只看平均响应时间；按发薪日、节假日支付、理财抢购等真实高峰建模；把历史生产流量脱敏后回放注入测试环境，形成可追溯的性能基线档案（来源：<a href="https://www.sng.cn/yf/cs/795344.html" target="_blank" rel="noopener noreferrer">银行软件测试项目实战经验</a>）。</li><li><strong>容量规划前置</strong>：按峰值 TPS 留余量（密码服务留 1.5—2 倍，见 <a href="security.html">security.md</a>）；压分片键——携带/不携带分片键的 TPS 差异、跨分片事务占比是银行核心迁移的关键指标（见 <a href="databases.html">databases.md</a>）。</li><li><strong>混沌工程四原则</strong>：先定义<strong>稳态指标</strong>再注入故障、观察稳态是否被破坏；控制<strong>爆炸半径</strong>（blast radius）从最小范围开始；设置<strong>自动中止</strong>条件防止演练失控；在生产环境逐步扩大范围演练才有真实价值。配套要素是故障注入场景（节点宕机、网络延迟/隔离、CPU 抢占、数据混乱、依赖服务异常）+ 可量化 SLA 断言。四川银行对注册中心、配置中心、文件传输、COS、数据库、密管系统等非核心依赖注入网络故障，验证对核心业务的影响程度。</li><li><strong>常态化演练机制</strong>：恒丰银行基于混沌平台做红蓝对抗——每季度全员演练（覆盖全行应用、评分排名、累计 7 轮 1100+ 人次）、生产值班小组每月演练（结合 RTO/RPO 验证时效性）、新员工上岗前多轮模拟并达标准入；演练含合规测评、监控观测、应急处置、问题反馈、复盘考核闭环（来源：<a href="https://www.fintechinchina.com/cases/9514" target="_blank" rel="noopener noreferrer">恒丰银行混沌工程探索实践</a>）。</li><li><strong>工具与分工</strong>：ChaosBlade、Chaos Mesh 等工具的故障能力与爆炸半径控制见 <a href="resources.html">resources.md</a>；混沌工程验证<strong>可用性</strong>（故障下是否继续服务），Jepsen 验证<strong>正确性</strong>（故障下账是否仍对），TLA+ 验证<strong>设计规格</strong>——后两者的工程方法见 <a href="migration.html">migration.md</a>「对抗性验证」。本节讲<strong>测试阶段验证到什么标准</strong>；生产环境的常态化演练体系、演练平台建设与数字化应急预案见 <a href="operations.html">operations.md</a>「稳态运维」与 <a href="ecc.html">ecc.md</a>。</li></ul>
+<h2 id="测试数据与环境脱敏是红线构造是能力">测试数据与环境：脱敏是红线，构造是能力<a class="h-anchor" href="#测试数据与环境脱敏是红线构造是能力" aria-label="复制本节链接">#</a></h2>
+<p><strong>方案要点</strong>：</p>
+<ul><li><strong>测试环境严禁明文生产数据</strong>：身份证号、银行卡号、手机号等敏感字段必须加密或替换，脱敏脚本每次环境重置/数据导入前都要确认执行无误；发现泄露风险立即上报并阻断测试——这是金融项目测试人员的底线（来源：<a href="https://m.sng.cn/yf/cs/822811.html" target="_blank" rel="noopener noreferrer">银行项目软件测试实战经验</a>）。脱敏的分类分级与保特征方法见 <a href="bigdata.html">bigdata.md</a>「数据脱敏」。</li><li><strong>场景数据构造是专门能力</strong>：除了脱敏后的存量数据，还要按业务场景构造边界与异常数据——账户状态组合、额度临界、跨日切时点等，这是数据测试环境的核心价值。</li><li><strong>权限分级</strong>：普通测试账号只能访问授权范围内的业务模块；第三方联调用 Mock 挡板提前完成己方逻辑验证，避免对方系统不稳定阻塞进度。</li><li><strong>外部接口联调要懂报文</strong>：银联、网联、人行征信、第三方支付的报文格式、签名验签、超时处理都要能自己构造请求与拦截测试；签名验签还兼具防重放与中间人劫持的安全验证（安全侧见 <a href="security.html">security.md</a>）。</li></ul>
+<h2 id="组织与流程测试是工程不是一轮执行">组织与流程：测试是工程，不是一轮执行<a class="h-anchor" href="#组织与流程测试是工程不是一轮执行" aria-label="复制本节链接">#</a></h2>
+<p><strong>案例实践（一手 · 四川银行）</strong>。测试组织采用矩阵式：管控层统一调度（测试规划、进度、质量、资源、供应商、业务验收分组），执行层专业分工（业务组、技术组、数据治理组、基础支撑组）；跨部门调配 1000+ 人的业务、技术、测试团队，测试投入占科技总投入比重居行业前列。过程管控上用质量门禁、缺陷分级、5 轮次全流程投产演练，缺陷处置率 99.9%；测试窗口期推动数据标准 100% 落地、清洗数万条问题数据。（来源同四川银行测试实践）</p>
+<p><strong>方案要点</strong>：</p>
+<ul><li><strong>战略高位推动</strong>：复杂核心工程的质量不是测试组一个部门能扛的，需要纳入全行管控层统筹、资源跨部门调配。</li><li><strong>质量门禁前移</strong>：需求评审阶段介入威胁建模、用例与代码提交绑定、构建环节 100% 通过率准入——把缺陷拦截在最便宜的阶段。</li><li><strong>缺陷分级与闭环</strong>：按资损风险与阻塞程度分级，5 轮投严演练逐轮收敛，缺陷处置率作为投产判据之一。</li><li><strong>成熟度演进</strong>：四川银行路径是 TMMi 4 级（2025）→ 目标 5 级 + AI 赋能——可作为中小银行测试体系建设的参照标尺。</li></ul>
+<h2 id="测试阶段的方法任务链冒烟--uat--回归与测试分类">测试阶段的方法：任务链、冒烟 / UAT / 回归与测试分类<a class="h-anchor" href="#测试阶段的方法任务链冒烟--uat--回归与测试分类" aria-label="复制本节链接">#</a></h2>
+<blockquote><p>实操篇：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484272&amp;idx=1&amp;sn=5ec096d860e8b9095643d042e0dddbe0" target="_blank" rel="noopener noreferrer">银行核心项目之测试阶段（2019-05-15）</a>。上表"测试"一行只列阶段名，这里展开可落地的测试任务链与分类方法。</p></blockquote>
+<ul><li>主要任务链：测试规则编写（分析需求找测试要点，中高级测试人员用 Excel 即可，规则不清会导致工作量评估不准与延期）→ 案例编写（含目标/环境/输入/步骤/预期结果，细化程度要适度：太粗无指导、太细会纠结细节丢整体；新手先写、参考公共案例但不照搬）→ 案例评审（消除产品/开发/测试三方理解偏差，一般反复约三次）→ 冒烟测试（确认基本功能可测、防 bug 阻塞，迁移冒烟问题要求当天解决）→ 功能演示会 → 多轮测试（第二轮起为回归测试，SIT 末/UAT 初缺陷最多）→ UAT 收尾、版本与参数封板、演练投产。</li><li>名词：冒烟测试（短时基本功能检查，类比电路板通电）、UAT 用户接受度测试、验收测试（含交付物检查）、回归测试（改版本后复测 bug 验证正确性）、Bug（上线前缺陷、上线后故障，有分级与追责）。</li><li>测试分类：功能测试（模块/业务/场景/报文）、性能测试（大容量场景/端对端并发/加挡板/业务压力）、安全测试（报文加密/密码安全/防火墙穿透/通道传输）、其他（系统/硬件 POS 智能柜台/周边 ATM）；依据六类——业务规则、业务场景、记账规则、人行文件、需求文档、系统原型。</li><li>执行准则：依业务场景流程、数据可靠完整、结果存储与计算正确、证迹核对保留、覆盖不同机构/岗位/密码等权限；注意与预期结果不一致的问题、尽量交叉测试、批处理重点看数据状态/计算/迁移正确性。</li></ul>
+<blockquote><p>来源：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484774&amp;idx=1&amp;sn=94cf3c820142e6b0d5b96554fe77366b" target="_blank" rel="noopener noreferrer">核心系统项目过程步骤</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247483974&amp;idx=1&amp;sn=c1b2b96099d8060a9ad0c135bb2e1868" target="_blank" rel="noopener noreferrer">银行核心系统项目实施小结</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484363&amp;idx=1&amp;sn=2f73ed442287927d83aaeb03dcd25f8c" target="_blank" rel="noopener noreferrer">行走的银行核心系统建设教材《长安十二时辰》（上）</a>（「小代嘚吧嘚」，2018—2020，作者个人实施经验）。</p></blockquote>
+<p><strong>查阅顺序建议</strong>：搭测试体系先看"测试分层"与"组织流程"，具体执行任务链看"测试阶段的方法"；测分布式机制看"分布式机制专项"与"业务账务验证"；切换投产看"迁移切换测试"；稳态与故障态看"性能、容量与混沌"；工具清单见 <a href="resources.html">resources.md</a>，迁移方法论见 <a href="migration.html">migration.md</a>。</p>
+    </div>
+    <nav class="doc-pager" aria-label="上一篇与下一篇">
+      <a class="pager-card" href="security.html"><small>← 上一篇</small><strong>安全与合规</strong><span>security.md</span></a>
+      <a class="pager-card next" href="databases.html"><small>下一篇 →</small><strong>分布式数据库</strong><span>databases.md</span></a>
+    </nav>
+    <div class="article-foot">
+      <span>原创整理内容 CC BY-SA 4.0 · 第三方引用归原作者，仅做要点提炼与来源索引</span>
+      <span>testing.md · 2026-12-19</span>
+    </div>
+  </article>
+
+  <aside class="rail" aria-label="页内导航与关联">
+    <div class="rail-card">
+      <p class="rail-title">ON THIS PAGE</p>
+      <h3>本文目录</h3>
+      <ul class="toc" id="toc"></ul>
+    </div>
+    <div class="rail-card" id="relatedCard" hidden>
+      <p class="rail-title">RELATED CASES</p>
+      <h3>相关案例</h3>
+      <div class="rel" id="relatedCases"></div>
+    </div>
+    <div class="rail-card">
+      <p class="rail-title">SOURCE LEVELS</p>
+      <h3>证据级别</h3>
+      <div class="legend">
+        <div><span class="badge primary">一手</span><span>官网 / 年报 / 公告</span></div>
+        <div><span class="badge auth">权威二手</span><span>权威媒体 / 研究转述</span></div>
+        <div><span class="badge second">二手</span><span>一般媒体 / 第三方</span></div>
+        <div><span class="badge check">待核实</span><span><a href="verification.html">登记待核实清单</a></span></div>
+      </div>
+    </div>
+    <div class="rail-card rail-nav">
+      <a href="../index.html">← 返回知识门户</a>
+      <a href="../atlas.html">案例图谱 →</a>
+      <a href="../index.html?focus=search">全站搜索</a>
+    </div>
+    <a class="to-top" href="#top" data-to-top>↑ 返回顶部</a>
+  </aside>
+</div>
+
+<button class="to-top-float" type="button" id="toTopFloat" aria-label="返回顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/cases-data.js"></script>
+<script src="../assets/reader.js"></script>
+</body>
+</html>

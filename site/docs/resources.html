@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>学习资源 — 银行分布式核心系统资料集</title>
+<meta name="description" content="开源项目、社区、课程与书单。">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="page-reader" id="top">
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header light reader-header">
+  <div class="wrap-wide top-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">阅</span><span>银行分布式核心系统资料集<span class="brand-sub">DEEP READER · 文档阅读</span></span></a>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="nav-link" href="../index.html">知识门户</a>
+        <a class="nav-link" href="../atlas.html">案例图谱</a>
+        <a class="nav-link" href="../index.html#map">内容地图</a>
+        <a class="nav-link active" href="../docs/concepts.html">文档阅读</a>
+        <a class="nav-link" href="../docs/readme.html">仓库说明</a>
+    </nav>
+    <div class="tools" aria-label="阅读工具">
+      <button class="menu-btn" type="button" id="menuBtn" aria-label="打开文档目录" aria-expanded="false">目录</button>
+      <span class="label">字号</span>
+      <button type="button" id="fontDown" aria-label="缩小字号">A−</button>
+      <button type="button" id="fontUp" aria-label="放大字号">A+</button>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="打开导航" data-nav-toggle><span></span></button>
+  </div>
+</header>
+
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+<div class="reader-layout">
+  <aside class="sidebar" id="sidebar" aria-label="文档目录">
+    <div class="side-head">
+      <div><p class="side-cap">LIBRARY · 27 篇正文</p><h2>文档目录</h2></div>
+      <button class="side-toggle" type="button" id="toggleAll" aria-label="展开或收起全部分组">展开全部</button>
+    </div>
+    <details class="nav-group"><summary><span><span class="gnum">01</span>全局认知</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="timeline.html" data-doc="timeline"><span>发展时间线</span><span class="en">timeline.md</span></a><a class="side-doc" href="concepts.html" data-doc="concepts"><span>核心概念与工程判断</span><span class="en">concepts.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">02</span>方案与工程</span><span class="gcount">6</span></summary><div class="docs"><a class="side-doc" href="architecture.html" data-doc="architecture"><span>分布式架构</span><span class="en">architecture.md</span></a><a class="side-doc" href="application.html" data-doc="application"><span>应用架构：分布式应用方案</span><span class="en">application.md</span></a><a class="side-doc" href="migration.html" data-doc="migration"><span>迁移工程</span><span class="en">migration.md</span></a><a class="side-doc" href="delivery.html" data-doc="delivery"><span>建设交付实施</span><span class="en">delivery.md</span></a><a class="side-doc" href="security.html" data-doc="security"><span>安全与合规</span><span class="en">security.md</span></a><a class="side-doc" href="testing.html" data-doc="testing"><span>测试与质量保障</span><span class="en">testing.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">03</span>技术组件</span><span class="gcount">3</span></summary><div class="docs"><a class="side-doc" href="databases.html" data-doc="databases"><span>分布式数据库</span><span class="en">databases.md</span></a><a class="side-doc" href="middleware.html" data-doc="middleware"><span>中间件</span><span class="en">middleware.md</span></a><a class="side-doc" href="bigdata.html" data-doc="bigdata"><span>大数据平台</span><span class="en">bigdata.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">04</span>基础设施与运维</span><span class="gcount">4</span></summary><div class="docs"><a class="side-doc" href="infrastructure.html" data-doc="infrastructure"><span>基础设施</span><span class="en">infrastructure.md</span></a><a class="side-doc" href="operations.html" data-doc="operations"><span>稳态运维</span><span class="en">operations.md</span></a><a class="side-doc" href="ecc.html" data-doc="ecc"><span>运维应急体系</span><span class="en">ecc.md</span></a><a class="side-doc" href="xinchuang.html" data-doc="xinchuang"><span>金融信创生态全景</span><span class="en">xinchuang.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">05</span>业务专题教程</span><span class="gcount">7</span></summary><div class="docs"><a class="side-doc" href="modeling.html" data-doc="modeling"><span>业务建模与领域模型</span><span class="en">modeling.md</span></a><a class="side-doc" href="channels.html" data-doc="channels"><span>渠道与前置</span><span class="en">channels.md</span></a><a class="side-doc" href="accounting.html" data-doc="accounting"><span>账务处理与账户体系</span><span class="en">accounting.md</span></a><a class="side-doc" href="deposits.html" data-doc="deposits"><span>存款业务</span><span class="en">deposits.md</span></a><a class="side-doc" href="loans.html" data-doc="loans"><span>贷款业务</span><span class="en">loans.md</span></a><a class="side-doc" href="credit-card.html" data-doc="credit-card"><span>信用卡核心</span><span class="en">credit-card.md</span></a><a class="side-doc" href="payments-reporting.html" data-doc="payments-reporting"><span>支付清算与监管报送</span><span class="en">payments-reporting.md</span></a></div></details>
+<details class="nav-group" open><summary><span><span class="gnum">06</span>实践、市场与查阅</span><span class="gcount">5</span></summary><div class="docs"><a class="side-doc" href="cases.html" data-doc="cases"><span>银行实践案例</span><span class="en">cases.md</span></a><a class="side-doc" href="vendors.html" data-doc="vendors"><span>厂商与产品</span><span class="en">vendors.md</span></a><a class="side-doc" href="papers.html" data-doc="papers"><span>论文、白皮书与标准</span><span class="en">papers.md</span></a><a class="side-doc active" href="resources.html" data-doc="resources"><span>学习资源</span><span class="en">resources.md</span></a><a class="side-doc" href="verification.html" data-doc="verification"><span>待核实与跟踪清单</span><span class="en">verification.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">07</span>仓库说明</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="readme.html" data-doc="readme"><span>仓库说明与索引</span><span class="en">README.md</span></a><a class="side-doc" href="contributing.html" data-doc="contributing"><span>贡献与维护指南</span><span class="en">CONTRIBUTING.md</span></a></div></details>
+    <div class="side-note">
+      <strong>按案例查：</strong><a href="../atlas.html">打开案例图谱 →</a><br>
+      <strong>回首页：</strong><a href="../index.html#map">六组内容地图</a>
+    </div>
+  </aside>
+
+  <article class="reader" id="article" data-doc="resources">
+    <nav class="crumbs" aria-label="面包屑">
+      <a href="../index.html">首页</a><span>/</span><a href="../index.html#group-reference">实践、市场与查阅</a><span>/</span><span class="current">学习资源</span>
+    </nav>
+    <div class="doc-meta">
+      <span class="badge second">资料层</span>
+      <span>resources.md</span>
+      <span>241 行</span>
+      <span>约 15 分钟</span>
+      <span>资料快照 2026-12-19</span>
+      <a class="meta-link" href="https://github.com/qqeasonchen/distributed-core-banking/blob/main/resources.md" target="_blank" rel="noopener">在 GitHub 查看源文件 ↗</a>
+    </div>
+    <details class="mobile-toc" id="mobileToc">
+      <summary>本文目录</summary>
+      <div class="mobile-toc-body" id="mobileTocBody"></div>
+    </details>
+    <div class="md-body" id="mdBody">
+<h1 id="学习资源">学习资源<a class="h-anchor" href="#学习资源" aria-label="复制本节链接">#</a></h1>
+<h2 id="目录">目录<a class="h-anchor" href="#目录" aria-label="复制本节链接">#</a></h2>
+<ul><li><a href="#开源项目">开源项目</a></li><li><a href="#工程工具与职业成长">工程工具与职业成长</a></li><li><a href="#行业观察金融科技创新与互金风险">行业观察：金融科技创新与互金风险</a></li><li><a href="#案例披露渠道">案例披露渠道</a></li><li><a href="#按角色查阅资源">按角色查阅资源</a></li><li><a href="#社区">社区</a></li><li><a href="#认证与课程">认证与课程</a></li><li><a href="#推荐书单中文">推荐书单（中文）</a></li><li><a href="#主机时代技术栈与语言科普">主机时代技术栈与语言科普</a></li><li><a href="#架构专题资料">架构专题资料</a></li><li><a href="#迁移工程方法体系">迁移工程方法体系</a></li></ul>
+<h2 id="开源项目">开源项目<a class="h-anchor" href="#开源项目" aria-label="复制本节链接">#</a></h2>
+<h3 id="基础项目">基础项目<a class="h-anchor" href="#基础项目" aria-label="复制本节链接">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>项目</th><th>说明</th><th>链接</th></tr></thead><tbody><tr><td>OceanBase</td><td>蚂蚁原生分布式数据库</td><td><a href="https://github.com/oceanbase/oceanbase" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.oceanbase.com/community" target="_blank" rel="noopener noreferrer">社区</a></td></tr><tr><td>TiDB</td><td>PingCAP 分布式 HTAP 数据库</td><td><a href="https://github.com/pingcap/tidb" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://asktug.com" target="_blank" rel="noopener noreferrer">AskTUG 社区</a></td></tr><tr><td>openGauss</td><td>华为开源数据库</td><td><a href="https://gitee.com/opengauss" target="_blank" rel="noopener noreferrer">Gitee</a> · <a href="https://opengauss.org/zh/" target="_blank" rel="noopener noreferrer">官网</a></td></tr><tr><td>Seata</td><td>阿里分布式事务框架（v2.6.0，2026-01；AT/TCC/SAGA/XA 四模式）</td><td><a href="https://github.com/apache/incubator-seata" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://seata.io/" target="_blank" rel="noopener noreferrer">官网</a></td></tr><tr><td>SOFAStack</td><td>蚂蚁金融分布式中间件全家桶</td><td><a href="https://github.com/sofastack" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.sofastack.tech" target="_blank" rel="noopener noreferrer">官网</a></td></tr><tr><td>WeCube / WeBankPartners</td><td>微众银行开源运维与区块链生态</td><td><a href="https://github.com/WeBankPartners" target="_blank" rel="noopener noreferrer">GitHub</a></td></tr><tr><td>ShardingSphere</td><td>分布式数据库中间件生态（JDBC / Proxy / Sidecar 三种形态）</td><td><a href="https://github.com/apache/shardingsphere" target="_blank" rel="noopener noreferrer">GitHub</a></td></tr><tr><td>CockroachDB / YugabyteDB</td><td>国际分布式 SQL 参考</td><td><a href="https://github.com/cockroachdb/cockroach" target="_blank" rel="noopener noreferrer">crdb</a> · <a href="https://github.com/yugabyte/yugabyte-db" target="_blank" rel="noopener noreferrer">yugabyte</a></td></tr></tbody></table></div>
+<h3 id="金融核心中间件">金融核心中间件<a class="h-anchor" href="#金融核心中间件" aria-label="复制本节链接">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>项目</th><th>说明</th><th>链接</th></tr></thead><tbody><tr><td><strong>Apache EventMesh</strong></td><td>CloudEvents 原生事件网格，诞生于微众银行、首个进入 ASF 的中国金融项目，2023 毕业为 TLP；支持 A2A 协议与 OpenTelemetry 原生追踪</td><td><a href="https://eventmesh.apache.org/zh/" target="_blank" rel="noopener noreferrer">官网</a> · <a href="https://github.com/apache/eventmesh" target="_blank" rel="noopener noreferrer">GitHub</a></td></tr><tr><td><strong>Apache RocketMQ</strong></td><td>事务消息/顺序消息，金融支付异步化与最终一致的常用底座</td><td><a href="https://rocketmq.apache.org/" target="_blank" rel="noopener noreferrer">官网</a></td></tr><tr><td><strong>Apache Kafka</strong></td><td>高吞吐事件日志，Flink 对账/批流一体的事实标准数据源</td><td><a href="https://kafka.apache.org/" target="_blank" rel="noopener noreferrer">官网</a></td></tr><tr><td><strong>Apache Dubbo / Nacos / Sentinel</strong></td><td>RPC、服务发现+配置、流量控制与熔断降级（金融核心服务化常用组合）</td><td><a href="https://github.com/apache/dubbo" target="_blank" rel="noopener noreferrer">Dubbo</a> · <a href="https://nacos.io/" target="_blank" rel="noopener noreferrer">Nacos</a> · <a href="https://sentinelguard.io/" target="_blank" rel="noopener noreferrer">Sentinel</a></td></tr><tr><td><strong>Mycat2</strong></td><td>兼容 MySQL 协议的分布式数据库中间件</td><td><a href="https://github.com/MyCATApache/Mycat2" target="_blank" rel="noopener noreferrer">GitHub</a></td></tr><tr><td><strong>Apache Doris / StarRocks</strong></td><td>实时 OLAP，金融实时报表与对账；VBill 支付案例用 StarRocks 替代 Hive+Kudu+HBase，批处理扫描量 -73%</td><td><a href="https://doris.apache.org/" target="_blank" rel="noopener noreferrer">Doris</a> · <a href="https://www.starrocks.io/blog/vbill-payment-handling-billions-of-records-in-real-time-with-starrocks" target="_blank" rel="noopener noreferrer">StarRocks 案例</a></td></tr><tr><td><strong>Apache Flink</strong></td><td>流批统一引擎；AWS × Zeta 案例用 Flink+Kafka 实现 <strong>2.08 亿信用账户 40 分钟完成 EOD</strong></td><td><a href="https://flink.apache.org/" target="_blank" rel="noopener noreferrer">官网</a> · <a href="https://aws.amazon.com/solutions/case-studies/zeta-amazon-eks/" target="_blank" rel="noopener noreferrer">AWS 案例</a></td></tr><tr><td><strong>Canal</strong></td><td>MySQL binlog 订阅/CDC，数据迁移与准实时对账的关键组件</td><td><a href="https://github.com/alibaba/canal" target="_blank" rel="noopener noreferrer">GitHub</a></td></tr></tbody></table></div>
+<h3 id="银行核心开源实现与可观测性">银行核心开源实现与可观测性<a class="h-anchor" href="#银行核心开源实现与可观测性" aria-label="复制本节链接">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>项目</th><th>说明</th><th>链接</th></tr></thead><tbody><tr><td><strong>Apache Fineract</strong></td><td>云就绪核心银行平台，headless + Open API；面向普惠/未银行人群，<strong>Fineract-CN 微服务版已于 2023-05 归档</strong>；适合架构学习与 API 设计参考，不等同于大额支付核心生产实现</td><td><a href="http://fineract.apache.org/" target="_blank" rel="noopener noreferrer">官网</a> · <a href="https://github.com/apache/fineract" target="_blank" rel="noopener noreferrer">GitHub</a></td></tr><tr><td><strong>Mifos X</strong></td><td>基于 Fineract 的 Web/移动端参考分发版，400+ 机构、2000 万+ 客户</td><td><a href="https://mifos.org/" target="_blank" rel="noopener noreferrer">mifos.org</a></td></tr><tr><td><strong>OpenBankProject</strong></td><td>开放银行 API 平台，支持 XS2A/PSD2/Open Finance，AGPL-3.0</td><td><a href="https://github.com/OpenBankProject" target="_blank" rel="noopener noreferrer">GitHub</a></td></tr><tr><td><strong>Apache SkyWalking</strong></td><td>国产 APM，微服务/云原生全栈可观测，原生接入 OTLP</td><td><a href="https://skywalking.apache.org/" target="_blank" rel="noopener noreferrer">官网</a></td></tr><tr><td><strong>OpenTelemetry / Prometheus</strong></td><td>云原生遥测事实标准与时序监控标配</td><td><a href="https://opentelemetry.io/" target="_blank" rel="noopener noreferrer">OTel</a> · <a href="https://prometheus.io/" target="_blank" rel="noopener noreferrer">Prometheus</a></td></tr><tr><td><strong>AppActive</strong>（阿里）</td><td>多活容灾中间件，提供多活标准、实现与 Demo，覆盖单 AZ→多地域→多云；<strong>核心代码停留在 2021—2022，低活跃维护</strong></td><td><a href="https://github.com/alibaba/Appactive" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://doc.appactive.io/" target="_blank" rel="noopener noreferrer">文档</a></td></tr></tbody></table></div>
+<h3 id="金融开源项目起源时间线20142024">金融开源项目起源时间线（2014—2024）<a class="h-anchor" href="#金融开源项目起源时间线20142024" aria-label="复制本节链接">#</a></h3>
+<blockquote><p>选型时「项目活了多久」和「还在不在活跃维护」同样重要。以下标注诞生/毕业时间，⚠️ 标注低活跃项目。</p></blockquote>
+<div class="table-wrap"><table><thead><tr><th>时间</th><th>项目</th><th>起源/里程碑</th></tr></thead><tbody><tr><td>2015-09</td><td><strong>TiDB</strong></td><td>PingCAP 开源，一月 Star 超 2700；2018 TiKV 入 CNCF、2020 4.0 GA</td></tr><tr><td>2016</td><td><strong>Apache EventMesh 前身</strong></td><td>诞生于微众银行；2021 捐给 Apache，2023-05 毕业成为 ASF 顶级项目（TLP），<strong>首个进入 ASF 的中国金融项目</strong></td></tr><tr><td>2017</td><td><strong>Seata</strong></td><td>阿里开源分布式事务框架（原 Fescar），2019 进入 Apache 孵化器</td></tr><tr><td>2017-04</td><td><strong>FISCO BCOS</strong></td><td>微众银行等金链盟成员孵化的国产金融联盟链底层平台，2019 开源</td></tr><tr><td>2018-08</td><td><strong>TiKV / TiDB Operator</strong></td><td>进入 CNCF Sandbox</td></tr><tr><td>2019-08</td><td><strong>AskTUG</strong></td><td>TiDB 中文社区论坛上线</td></tr><tr><td>2020-06-30</td><td><strong>openGauss</strong></td><td>华为开源关系型数据库</td></tr><tr><td>2020-07</td><td><strong>Chaos Mesh</strong></td><td>PingCAP 开源云原生混沌工程平台，进入 CNCF 沙箱</td></tr><tr><td>2021-06-01</td><td><strong>OceanBase 社区版</strong></td><td>从 3.1.0 起开放源码</td></tr><tr><td>2021</td><td><strong>AppActive</strong></td><td>阿里多活容灾中间件开源 ⚠️ 核心代码停留在 2021—2022，低活跃维护</td></tr><tr><td>2023-05</td><td><strong>Apache Fineract-CN</strong></td><td>微服务版归档 ⚠️ 仅保留参考学习价值</td></tr></tbody></table></div>
+<blockquote><p><strong>判断</strong>：金融中间件开源有两条清晰脉络——<strong>2015—2017 数据库/事务层</strong>（TiDB、Seata、OceanBase），<strong>2020 后云原生/可观测/混沌层</strong>（Chaos Mesh、OpenTelemetry、EventMesh TLP）。老项目要核查维护活跃度，归档/低活跃项目（Fineract-CN、AppActive）只作架构学习，不进生产选型。</p></blockquote>
+<h2 id="工程工具与职业成长">工程工具与职业成长<a class="h-anchor" href="#工程工具与职业成长" aria-label="复制本节链接">#</a></h2>
+<blockquote><p>开源项目解决"用什么"，这一组解决"怎么构建"与"怎么入门成长"——工程工具（Maven）、学习路径与职业困惑，作为学习资源的补充。</p></blockquote>
+<h3 id="maven-入门坐标--依赖--仓库--生命周期--插件">Maven 入门：坐标 / 依赖 / 仓库 / 生命周期 / 插件<a class="h-anchor" href="#maven-入门坐标--依赖--仓库--生命周期--插件" aria-label="复制本节链接">#</a></h3>
+<blockquote><p>实操篇：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484723&amp;idx=1&amp;sn=9c040be9e475b8581a2447f607711b2f" target="_blank" rel="noopener noreferrer">其实很多人，对Maven理解的并不深（2020-01-14）</a></p></blockquote>
+<ul><li>Maven 不只是依赖管理工具：把项目开发管理抽象为 POM（pom.xml），跨平台、命令以插件形式集成因此核心很小（几兆）；原理是远程仓库+本地仓库+pom，同一版本 jar 只下载一次，引入 a 会自动带上其依赖 b/c，自动去重与解决冲突，并统一构建过程（银行核心按存款/贷款/公共分模块，每模块一个工程利于分工）。</li><li>安装配置：检查 JAVA_HOME、解压到非中文无空格路径、配 MAVEN_HOME/Path、mvn -v 验证；IDE 应配自装 Maven 与命令行同版本（避免 jar 下载不全、install 报错）；推荐用户级 ~/.m2/settings.xml 配 localRepository，避免影响其他用户且便于升级；mvn 执行链：PATH 找 mvn→查 settings.xml→本地仓库找插件否则中央仓库下载。</li><li>坐标五元素：groupId/artifactId/version 必填，packaging 默认 jar，classifier 需配合插件；是构件的"身份证"，使 Maven 能唯一定位并从本地/远程/中央仓库获取构件。</li><li>依赖：scope 分 compile（随项目发布）、test（如 junit）、provided（如 servlet-api，不随发布）、runtime（JDBC 驱动）、system、import；传递依赖 A→B→C；依赖调节三原则为 optional 不传递、最短路径优先、最先声明优先；exclusions 排除传递依赖（只写 groupId/artifactId 不写 version）。</li><li>仓库分本地仓库（~/.m2）与远程仓库（中央仓库+私服）；私服（Archiva/Artifactory/Nexus 最流行）缓解外网下载压力、加速构建、作缓存更安全，并便于共享自研或第三方 jar（如短信商 jar）。</li><li>五大核心概念：坐标、依赖、仓库、生命周期、插件；三套独立生命周期 clean/default/site，调用某阶段会顺序执行其前所有阶段（mvn install 会先编译测试打包）；default 含 validate→compile→test→package→install→deploy 等；生命周期抽象、行为由插件完成（类似模板方法），插件绑定分内置与自定义。</li></ul>
+<h3 id="银行核心系统学习思路角色困惑--转岗--核心系统树--成长阶段">银行核心系统学习思路：角色困惑 / 转岗 / 核心系统树 / 成长阶段<a class="h-anchor" href="#银行核心系统学习思路角色困惑--转岗--核心系统树--成长阶段" aria-label="复制本节链接">#</a></h3>
+<blockquote><p>实操篇：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484063&amp;idx=1&amp;sn=79cb75da83a7b167ea8b292eccca8b14" target="_blank" rel="noopener noreferrer">银行核心系统之学习思路（2018-11-06）</a></p></blockquote>
+<ul><li>银行各角色各有困惑（业务架构嫌需求慢、经理嫌沟通难、实施嫌范围外、维护嫌扩展差、测试嫌乱改代码），"都是围城"需相互理解；名词科普 DM/PM/TM/PL/SA/SE/PG/QA/STE 职责。</li><li>转岗功课：审视动机（不足一年敢试错，多年者结合趋势避免跳火坑）、定目标规划、关注时事与人行报告而非只看教材、与同行交流、关注银行科技子公司（兴业数金/招银云创/光大科技/建信金科/民生科技）、认清优劣、善用互联网；学好技能是为理解原理、提升沟通而非做码农。</li><li>把核心系统比作树：树根=技术架构与硬件（JVM/SOA/集中式/分布式，IBM 大机/AS400/X86）、树干=各业务模块（贷款/存款/中间业务/ECIF）、树枝=渠道（网银/ATM/POS/手机银行，高频存取转）、果实=报表系统、树心=ESB 与前置、花朵=监控平台、树皮=柜面。</li><li>初学阶段：技术从增删改查起步、看日志加 trace、记录并刨根问题；业务上结合功能书看代码，思考为何新增功能、分析字段用途与登记哪些表字段，不懂的术语靠加班百度扫盲。</li><li>成长阶段：从"怎么做"到"做不做、做多少"，学会砍需求；学银行会计（科目、复式借贷记账、表外、重空管理）、学存款高频交易（定活期开销户/存取/转账/冻结解冻，深挖只收不付/只付不收/预授权及撤销完成/超额冻结/法律冻结/轮候顺序）、学账户体系（大小总账、客户账号与内部户清算、过账迁移总分核对）、学批量（计提结息/假期/靠档计息/全额与超额累进/权责发生制/日终拆分/年终决算）。</li><li>价值阶段：培养沟通表达、了解支付清算、跳出局部从整体把握应用/数据/技术架构、多分享多交流。</li></ul>
+<h3 id="开发口头禅幽默清单无技术知识点">开发口头禅（幽默清单，无技术知识点）<a class="h-anchor" href="#开发口头禅幽默清单无技术知识点" aria-label="复制本节链接">#</a></h3>
+<blockquote><p>原文：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247483856&amp;idx=1&amp;sn=396a3650b179dc8f767f6f772f2cbf99" target="_blank" rel="noopener noreferrer">开发是不是这样对你说？（2018-03-04）</a>。<strong>如实标注：以幽默清单为主，无技术知识点</strong>，价值在反映测试/业务与开发间的沟通理解问题。</p></blockquote>
+<ul><li>盘点开发人员的 26 句经典口头禅（如"明明在我电脑上是可以的"、"快了，已完成 90%"、"只是改一行代码没影响"、"重启下看看"、"这不是 bug 是环境配置问题"、"下班前回你（因为我还没下班）"等），反映测试/业务与开发间的沟通理解问题。</li><li>提醒业务与测试人员不必委屈，开发也常因时间紧任务重而无助，强调相互理解与尊重以完成项目目标；内容以幽默清单为主，无技术知识点。</li></ul>
+<h2 id="行业观察金融科技创新与互金风险">行业观察：金融科技创新与互金风险<a class="h-anchor" href="#行业观察金融科技创新与互金风险" aria-label="复制本节链接">#</a></h2>
+<blockquote><p>这三篇是「小代嘚吧嘚」（代堂鸣）对企业金融科技战略、互联网产品方法与 P2P 行业风险的行业观察与反思，<strong>不是银行改造案例</strong>，故不收入 <a href="cases.html">cases.md</a>，作为延伸阅读放在这里。属作者个人视角，观点与判断供理解参考，落地以本行规范与监管要求为准。</p></blockquote>
+<h3 id="关于我行金融科技创新的观察与思考上2020-05-22">关于我行金融科技创新的观察与思考（上）（2020-05-22）<a class="h-anchor" href="#关于我行金融科技创新的观察与思考上2020-05-22" aria-label="复制本节链接">#</a></h3>
+<blockquote><p>原文：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484925&amp;idx=1&amp;sn=ca178ab0d0fac8453398fdeffd8c9eef" target="_blank" rel="noopener noreferrer">关于我行金融科技创新的观察与思考（上）（2020-05-22）</a></p></blockquote>
+<ul><li>区分"金融+互联网"（FinTech，传统机构互联网化）与"互联网+金融"（TechFin，阿里科技输出），本质都是业务与科技的辩证关系，应统筹考虑而非争论谁主导、谁拖后腿。</li><li>获客黏客留客三位一体：获客即游客→用户→客户（浙江农信把用户当准客户管理）；平安"网电移一体化"多渠道互动营销值得借鉴；须做好线上线下无缝协同、传统与新兴渠道合力、与第三方共建无边界服务大平台三件事。</li><li>互联网产品六字真言"刚需、高频、痛点"：银行支付非刚需非高频，需发掘挂号、住院、出行等刚需场景，并用走路返现、蚂蚁森林/庄园等奖励维持高频黏性；场景五原力为移动设备、社交媒体、大数据、传感器、定位系统。</li><li>定制化/个性化=从"预制产品销售"转向"服务定制"，后台需产品工厂、客户统一视图、产品定价、利率市场化、大数据画像支撑；波士顿咨询"撮合"即为客户推荐场景、为场景寻找客户。</li><li>具体创新举措：客户统一视图、客户关系管理（属其子集）、企业现金管理（现金池、跨境现金池、票据池、自动归集下划）、供应链金融、家庭现金管理、小微贷/消费贷、客户体验中心、综合签约、直销银行、社区银行、智能投顾。</li><li>非银的启示：蚂蚁采用分布式架构支持每秒十几万笔、成本远低于集中式且组件式敏捷迭代；余额宝/花呗/借呗是在基金/信用贷基础上引入保险"重混"封装（凯文·凯利：创新即重混）。</li><li>机构合作动态：四大行与 BATJ 结对（农-百度、建-阿里、中-腾讯、工-京东），中小行抱团；云服务三家打法不同——蚂蚁"拎包入驻"重型整合服务、京东把智能营销/风控/客服标准化为积木式单项服务、兴业数金；另有兴业托管与泛机构合作。</li><li>互联网经济三特征：连接（凯文·凯利《失控》）、平台化（张瑞敏"要么拥有平台，要么被平台拥有"；三个统一：统一账户/支付/积分，如平安一账通、万里通、支付宝）、大平台小前端（前端多点接触且可断点续办，后端大平台提供能力）。</li></ul>
+<h3 id="关于我行金融科技创新的观察与思考下2020-06-01">关于我行金融科技创新的观察与思考（下）（2020-06-01）<a class="h-anchor" href="#关于我行金融科技创新的观察与思考下2020-06-01" aria-label="复制本节链接">#</a></h3>
+<blockquote><p>原文：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484928&amp;idx=1&amp;sn=5bb4bfe8e623d3c9d268354c88b05ac9" target="_blank" rel="noopener noreferrer">关于我行金融科技创新的观察与思考（下）（2020-06-01）</a></p></blockquote>
+<ul><li>技术意义的平台化即 SOA 服务化：梳理业务流程→组件划分→建技术组件→组合为技术服务平台；建行已建一百多个技术平台（总账、产品定价、存款、贷款、理财、现金管理等）与第三方共同组成对客大平台，打破存款/贷款/理财各自维护客户信息的竖井式 IT 建设。</li><li>逻辑维度分层：建行按 7 层 12P 规划（含屏蔽渠道差异的渠道集成层，P6 主机、P7 C 语言、P8 Java 平台）；工行分 5 层（渠道接入、交互控制、业务处理、决策支持与管理、集成层）。</li><li>产品工厂按"产品条件→产品组件→产品"三级组装，如私活期含开户/存取/销户/挂失/冲正组件；定价涵盖产品层、客户层、账户层、定制、个性化、地区与渠道差异化等维度，建行将定价模块抽离为独立平台。</li><li>交易核算分离：交易程序不再兼顾会计核算以抢占业务先机，日终由会计引擎按流水拆分录、组传票、记科目日结单与总账（蚂蚁为日间准实时）；受制约的变通案例如某农信外围自行拆分录、交行贵金属系统实时送会计因子给资金系统再转总账。</li><li>客户统一视图：狭义涵盖本人资产负债、等级与画像，广义还含家庭、工作上下级、企业上下游与社交关系，是定制化/个性化服务与"撮合"（为服务找客户、为客户找场景）的基础。</li><li>家庭现金管理可作中小行切入点：把"随手记"式小账本嵌入现金/财富管理，结合家庭财务预算模板、家庭账单、代缴水电费自动记账，并叠加统一账户/支付/积分做成手机 APP；作者指出照抄随手记无人用，须绑定自家现金管理场景才有价值。</li><li>区块链本质是分布式账本达成"共识"；大数据宏观用于决策、微观用于客户画像与洞察（来源含自有数据、合作伙伴、采购数据、公安征信）；建议先聚焦客户统一视图、家庭现金管理一两件事，但需更高层级统筹与实施路线图。</li><li>合作策略归纳：行业联盟、泛机构合作、与微信/阿里/京东/兴业合作、高校共建实验室、公安征信等专业机构、投资收购；核心是"借力但不完全借力"，靠提升系统集成与统筹整合能力保持独立性（优步被微信断流、淘宝退运险为反面参照）。</li></ul>
+<h3 id="p2p爆雷我们都聊了些啥2018-07-21">P2P爆雷，我们都聊了些啥？（2018-07-21）<a class="h-anchor" href="#p2p爆雷我们都聊了些啥2018-07-21" aria-label="复制本节链接">#</a></h3>
+<blockquote><p>原文：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247483999&amp;idx=1&amp;sn=73ac65ea7a8cceaec9902eac56c26aea" target="_blank" rel="noopener noreferrer">P2P爆雷，我们都聊了些啥？（2018-07-21）</a></p></blockquote>
+<ul><li>背景是 P2P 行业出现失联跑路、自融、集资诈骗、逾期、挤兑、停业、清盘的惨烈洗牌。</li><li>互金相对银行优势：覆盖人群广、风险定价强、监管不对称、全国经营、网点少、产品系统灵活；审批快材料要求低、靠数据模型与风控模型支撑场景；以资金、数据、风控、流量、技术平台形成业务闭环。</li><li>确保贷款质量两思路：分摊风险（少实地考察、与资产端合作如给小贷供资，初期风控尽调后看运行数据而非逐个 case；做资金池错配或投高危行业易成庞氏骗局）；减少风险（采集联网核查/手机在线时长与通话联系人/芝麻分京东分/同盾评级/购物记录/学信网/公积金/社保等做评级且数据共享，风控由审核系统先判断自动通过→转人工→拒绝，政策可随数据分析动态调整）。</li><li>互金产品比银行复杂（如投资用加息券、P2P 债权转让）；互金可学银行大数据批量处理方法，银行可学互金架构设计，各自取长补短。</li></ul>
+<h2 id="案例披露渠道">案例披露渠道<a class="h-anchor" href="#案例披露渠道" aria-label="复制本节链接">#</a></h2>
+<ul><li>银行官网新闻 / 年报（如 psbc.com、citicbank.com、boc.cn）</li><li>《金融电子化》（<a href="https://www.icfcc.com/col73/21" target="_blank" rel="noopener noreferrer">icfcc.com</a>）：银行业信息化官方期刊，核心改造案例主阵地；《中国金融电脑》常有架构负责人署名长文</li><li>厂商官网与公众号（腾讯云数据库、OceanBase、华为 GaussDB、中兴通讯 GoldenDB、中电金信）</li><li>北京金融科技产业联盟、金融信创生态实验室等产业组织案例集</li></ul>
+<h2 id="按角色查阅资源">按角色查阅资源<a class="h-anchor" href="#按角色查阅资源" aria-label="复制本节链接">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>你的任务</th><th>直接可用的资源</th><th>用途</th></tr></thead><tbody><tr><td><strong>理解业务与痛点</strong></td><td><a href="concepts.html">核心概念与业务模块全景</a> + <a href="accounting.html">账务模块方案</a></td><td>先看业务模块与账户体系难在哪，再看热点账户、业会分离、日切等解法</td></tr><tr><td><strong>做架构设计</strong></td><td><a href="architecture.html">单元化与多活方案</a> + AppActive / Seata / ChaosBlade</td><td>抄可复用方案，关注跨机房调用比例、单元封闭、切流工艺</td></tr><tr><td><strong>做数据库选型</strong></td><td><a href="databases.html">数据库能力对比</a> 的选型关注点 + 墨天轮流行榜</td><td>核对一致性协议、兼容度、金融资质、稳定运行年限</td></tr><tr><td><strong>做迁移方案</strong></td><td><a href="migration.html">迁移工程方法</a> + 农行测试实践 + 回放比对工具</td><td>把回放比对、一致性核对、混沌演练、压测写成完整体系</td></tr><tr><td><strong>做立项/合规</strong></td><td><a href="papers.html">标准文号</a> 的 JR/T 0203/0204/0205 + 银监发〔2014〕39 号文</td><td>立项与验收材料引用依据</td></tr><tr><td><strong>找同业参照</strong></td><td><a href="cases.html">银行案例</a>：张家港（首例）、邮储（六大行代表）、四川农商（省级农信首例）</td><td>按同类银行规模找可对标路径</td></tr></tbody></table></div>
+<blockquote><p><strong>判断</strong>：先看业务痛点再看技术选型，顺序反了容易陷入"为新架构找场景"。资源按用途查，比按章节顺序读更省时间。</p></blockquote>
+<h2 id="社区">社区<a class="h-anchor" href="#社区" aria-label="复制本节链接">#</a></h2>
+<ul><li><a href="https://www.oceanbase.com/community" target="_blank" rel="noopener noreferrer">OceanBase 社区</a>：技术文章、课程与认证</li><li><a href="https://asktug.com" target="_blank" rel="noopener noreferrer">TiDB 社区</a>：AskTUG 中文问答社区</li><li><a href="https://www.dbaplus.cn" target="_blank" rel="noopener noreferrer">dbaplus 社群</a>：企业级 Data/AIOps 社群，14 万+ 订阅号</li><li><a href="https://www.modb.pro/" target="_blank" rel="noopener noreferrer">墨天轮</a>：中国数据库流行榜、国产库实操与信创案例</li><li>金融信创生态实验室、北京金融科技产业联盟：金融信创适配与试点活动</li><li><a href="https://www.infoq.cn" target="_blank" rel="noopener noreferrer">InfoQ 中国</a>：金融架构专题</li><li>公众号「老纪的技术唠嗑局」（OceanBase 开源负责人）：特性原理与运维实践，<a href="https://ask.oceanbase.com/t/topic/35619712/7" target="_blank" rel="noopener noreferrer">社区推荐帖</a></li></ul>
+<h2 id="认证与课程">认证与课程<a class="h-anchor" href="#认证与课程" aria-label="复制本节链接">#</a></h2>
+<ul><li>OceanBase 官方认证：<a href="https://www.oceanbase.com/training" target="_blank" rel="noopener noreferrer">OBCA / OBCP</a>；<a href="https://time.geekbang.org/opencourse/intro/100115401" target="_blank" rel="noopener noreferrer">OceanBase 基础课（免费公开课）</a></li><li>TiDB 认证：PCTA / PCTP（PingCAP 官网）</li><li>GaussDB 认证：华为 HCIA / HCIP Database</li><li>极客时间<a href="https://time.geekbang.org/column/intro/100057401" target="_blank" rel="noopener noreferrer">《分布式数据库 30 讲》</a>：讲师王磊（光大银行首席数据架构师），金融视角强</li><li>电科金仓 KCA/KCP/KCM 认证体系</li></ul>
+<h2 id="推荐书单中文">推荐书单（中文）<a class="h-anchor" href="#推荐书单中文" aria-label="复制本节链接">#</a></h2>
+<ul><li>《数据密集型应用系统设计》（DDIA）—— 分布式数据系统通识经典</li><li>《金融数据库转型实战：基于 OceanBase》（2025-01，电子工业出版社，太保科技数智研究院著，ISBN 9787121494741）—— 10 章涵盖选型标准、配置基线、核心攻坚、迁移案例、备份恢复</li><li>《分布式数据库系统原理》（各数据库官方文档是最好的教材）</li><li>OceanBase / TiDB 官方博客的架构系列文章</li></ul>
+<h2 id="主机时代技术栈与语言科普">主机时代技术栈与语言科普<a class="h-anchor" href="#主机时代技术栈与语言科普" aria-label="复制本节链接">#</a></h2>
+<blockquote><p>以下两篇为主体技术栈的历史科普，帮助理解"集中式单体为何稳定却封闭"与去 IOE 的由来。来源文章见各段标注。</p></blockquote>
+<h3 id="主机时代的技术栈zoscoboldb2-与-cics">主机时代的技术栈：z/OS、COBOL、DB2 与 CICS<a class="h-anchor" href="#主机时代的技术栈zoscoboldb2-与-cics" aria-label="复制本节链接">#</a></h3>
+<p>"全国大集中"阶段依托的是一套以大型机为核心的技术栈，理解它才能理解"集中式单体"为何稳定却封闭（来源：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484164&amp;idx=1&amp;sn=3ca38e06e7b2826e1f0ad37dbdf99f0a" target="_blank" rel="noopener noreferrer">银行核心系统之技术架构(一)</a>，「小代嘚吧嘚」，2019-01）。</p>
+<ul><li><strong>三个时代与主机特性</strong>：主机时代 → 集群时代 → 分布式时代；主机凭强计算能力、强 I/O 与稳定安全支撑银行核心，代表特性是 Parallel Sysplex（最多 32 个 LPAR 共享读写、并行计算与恢复、可不停机动态加入集群），促成集中式单体架构——单机 + 热备可故障自动切换；冷备则需切换外设通道并重启 OS 与应用才能接管。</li><li><strong>z/OS</strong>：IBM 大型机操作系统（由 OS/390 发展而来），适合大负荷、多并发、大 I/O；地址空间分私有区域（相互隔绝）与公共区域；物理存储分实存与外存 AUX，靠页面调度移动；操作员经控制台管理；TSO 是命令输入处理器（类似 DOS），支撑 ISPF 菜单与 RMF 性能分析。</li><li><strong>COBOL</strong>：语法接近英语、格式固定、结构严谨，银行 / 保险 / 金融领域常用，一个程序修修补补可用十几年；MOVE 赋值时数值靠左对齐、字符靠右对齐。</li><li><strong>DB2</strong>：关系型数据库、OS/390 下的数据库子系统，层次为表 → 表空间 → 数据库 → 存储组，支持分布式工作单元 DUOW（两阶段提交）；分区表空间中每分区对应一个数据集与一个表、每表空间最多 254 个分区、每分区 64GB，可单独或多区处理，REORG / COPY / RECOVER 可在表空间级执行；ROWID 唯一标识记录物理位置、每表一列，可用 GENERATE ALWAYS / BY DEFAULT 生成。</li><li><strong>CICS</strong>：IBM 事务处理平台中间件，提供联机事务处理与管理，构建表述 / 业务 / 数据逻辑三层；模块含系统管理模块、系统控制表、系统控制块；关键组件有 TCP 终端管理、TCT 终端控制表、PCP 程序管理、PCT 程序控制表、KCP 任务管理、TCA 任务控制区、FCP 文件管理、FCT 文件控制表、SCP 存储管理（静态 / 动态分配）。</li><li><strong>小结</strong>：主机集中式架构简化开发测试与灾备部署、开发人员只需关注业务，但成本高且封闭；随 Java 兴起与去 IOE，国内银行逐渐接受 Java 核心，采用集群化部署与服务化架构。</li></ul>
+<h3 id="cobol一门老大爷语言的兴衰">COBOL：一门"老大爷"语言的兴衰<a class="h-anchor" href="#cobol一门老大爷语言的兴衰" aria-label="复制本节链接">#</a></h3>
+<p>COBOL 是主机时代的核心语言，自身也走过一条从独霸到退居二线的曲线（来源：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247483977&amp;idx=1&amp;sn=bc49d92f5c34a2fdcb8c0342c34f285f" target="_blank" rel="noopener noreferrer">Cobol : 一个老大爷的自述</a>，「小代嘚吧嘚」，2018-07）：</p>
+<ul><li><strong>出身与体量</strong>：COBOL（面向商业通用语言）50 年代末诞生，专为银行金融会计的数据收集、存储、传送、分类、排序、计算、打印而设计，主打 IBM 大机 / 中型机；因语法接近英语，90% 的 ATM 事务由其编写，代码累计超 2000 亿行且每年约增 50 亿行。</li><li><strong>早期生态</strong>：与 Fortran、FLOW-MATIC（其祖先）以及 JCL、DB2、CICS 配合，征战主机时代。</li><li><strong>核心阶段演进</strong>：2008 年后进入核心第 4 阶段（以客户为中心）；因大型机维护费高与去 IOE，业内提出"瘦核心"，把核心部署到小型机 / 开放平台（AS400、HP9000、P570），出现 Java / C/C++ / .NET 等对手。</li><li><strong>语言对比</strong>：COBOL 结构僵硬但运行高效，Java 灵活但依赖机器集群且启动慢，C/C++ 秒级启动、更省机器、效率高；COBOL 面向过程，Java / C 面向对象；中行 2017—2018 历时 9 个月完成主机下移，建成基于 X86 的分布式非金融核心，实现削峰降本。</li><li><strong>现状</strong>：Java 占优、C/C++ 尚可、.NET 不温不火，Python / PHP 受程序员欢迎，COBOL 退居二线——"老兵不死，只是凋零"。</li></ul>
+<p><strong>银行体系与机构层级</strong>（新人基础知识）：银行分中央银行、政策性银行、国有大行、股份制、城商行、农村金融机构、村镇银行、民营银行及非银行金融机构；基本职能是信用中介与支付中介。分支机构不具法人资格、全行统一核算，层级为总行 → 一级分行 → 二级分行 → 支行 → 网点；核心系统中机构一般三到四级、各有全行唯一机构号，并区分独立核算与报账并表、实体与虚拟机构。来源：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484067&amp;idx=1&amp;sn=441a54041e78a3f125ec4eff32d43be6" target="_blank" rel="noopener noreferrer">银行业务基础知识 1</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484128&amp;idx=1&amp;sn=a6197b42e7b6991d2acac7ebdc4f7402" target="_blank" rel="noopener noreferrer">银行业务基础知识 2</a>（「小代嘚吧嘚」，2018）。</p>
+<h2 id="架构专题资料">架构专题资料<a class="h-anchor" href="#架构专题资料" aria-label="复制本节链接">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>主题</th><th>资料</th><th>说明</th></tr></thead><tbody><tr><td>单元化 / LDC</td><td><a href="https://github.com/alibaba/Appactive/tree/main/docs/cn" target="_blank" rel="noopener noreferrer">AppActive 官方文档</a> · <a href="https://www.alibabacloud.com/blog/599067" target="_blank" rel="noopener noreferrer">《应用多活技术白皮书》（阿里云，2022）</a></td><td>多活标准 + 实现 + Demo 的工程化参照</td></tr><tr><td>分布式事务</td><td><a href="https://seata.io/" target="_blank" rel="noopener noreferrer">Seata 官网</a> · <a href="https://kingson4wu.github.io/zh/posts/20250917-seata/" target="_blank" rel="noopener noreferrer">《Seata 与分布式事务的本质解析》（2025-09）</a></td><td>四模式对比；<strong>资金类业务必须走 TCC/SAGA 在业务层冻结+补偿</strong>，AT 仅限可控内部 CRUD</td></tr><tr><td>日终批处理改造</td><td><a href="https://aws.amazon.com/solutions/case-studies/zeta-amazon-eks/" target="_blank" rel="noopener noreferrer">AWS × Zeta EOD 案例</a> · <a href="https://www.starrocks.io/blog/vbill-payment-handling-billions-of-records-in-real-time-with-starrocks" target="_blank" rel="noopener noreferrer">VBill × StarRocks</a></td><td>流批一体 + 事件驱动持续对账替代 T+1 批量对账</td></tr><tr><td>核心系统上云</td><td><a href="https://www.cet.com.cn/wzsy/kjzx/10234306.shtml" target="_blank" rel="noopener noreferrer">腾讯云《商业银行核心系统分布式转型白皮书》（2025-07）</a> · <a href="https://support.huawei.cn/cn/blogs/2025/industries/finance/finance-core" target="_blank" rel="noopener noreferrer">华为分布式新核心解决方案 5.5</a></td><td>多地多活 + 单元化；某股份制银行 RPO=0、RTO&lt;60 秒</td></tr><tr><td>HTAP / Serverless</td><td><a href="https://cloud.baidu.com/article/5039420" target="_blank" rel="noopener noreferrer">TiDB Serverless 与 TiFlash</a> · 金仓 Serverless+HTAP</td><td>实时风控场景下 OLTP/OLAP 互不干扰</td></tr></tbody></table></div>
+<h2 id="迁移工程方法体系">迁移工程方法体系<a class="h-anchor" href="#迁移工程方法体系" aria-label="复制本节链接">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>环节</th><th>资料</th><th>要点</th></tr></thead><tbody><tr><td><strong>交易回放比对</strong></td><td><a href="https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655478962&amp;idx=3&amp;sn=ec2e54f14782262d8400c2433d2b3ec0" target="_blank" rel="noopener noreferrer">农行研发中心《分布式核心银行系统的测试研究与实践》（《金融电子化》2020-05）</a> · 神州信息 Sm@rtComplay · 华青融天 EZSonar</td><td>生产日志脱敏回放；网络流量录制 + 旁路 TAP 镜像；<strong>交易级 + 数据库级两层级比对</strong></td></tr><tr><td><strong>数据核对平台</strong></td><td><a href="https://www.besthub.dev/articles/how-to-secure-wallet-funds-at-billion-scale-through-reconciliation-balance-checks-channel-matching-and-auto-repair-80148a0bdc29" target="_blank" rel="noopener noreferrer">Wallet Reconciliation（2026-08）</a> · StarRocks 对账 3.0</td><td>采集/标准化/核对/差异中心/修复/治理六层架构；Flink SQL 分钟级差异检测</td></tr><tr><td><strong>混沌工程</strong></td><td><a href="https://chaosblade.io/" target="_blank" rel="noopener noreferrer">ChaosBlade</a> · 中电金信银行核心测试方案</td><td>网络延迟/服务宕机/CPU 抢占故障注入，爆炸半径与自动中止安全控制</td></tr><tr><td><strong>全链路压测</strong></td><td>农行分布式核心性能测试实践（同上农行链接） · <a href="https://www.dbaplus.cn" target="_blank" rel="noopener noreferrer">dbaplus</a></td><td>JMeter 单交易基准/负载/混合/稳定场景；类网关统一发压；80% 交易量在 20% 时间内完成推算 TPS</td></tr><tr><td><strong>信创适配测试</strong></td><td><a href="https://www.talkwithtrend.com/Question/475851" target="_blank" rel="noopener noreferrer">twt：信创数据库核心迁移性能瓶颈应对</a> · 《信创选型实战指南》</td><td>「主动施压、全链路透视、分层治理」；分片键前置设计；基准性能画像 + APM；脱敏回放 + 混沌演练</td></tr></tbody></table></div>
+<blockquote><p><strong>判断</strong>：单靠功能测试用例不足以覆盖分布式核心切换风险；应把<strong>交易回放比对、数据一致性核对、混沌演练、全链路压测</strong>作为一套完整方法体系写入迁移方案（见 <a href="migration.html">migration.md</a>）。</p></blockquote>
+    </div>
+    <nav class="doc-pager" aria-label="上一篇与下一篇">
+      <a class="pager-card" href="papers.html"><small>← 上一篇</small><strong>论文、白皮书与标准</strong><span>papers.md</span></a>
+      <a class="pager-card next" href="verification.html"><small>下一篇 →</small><strong>待核实与跟踪清单</strong><span>verification.md</span></a>
+    </nav>
+    <div class="article-foot">
+      <span>原创整理内容 CC BY-SA 4.0 · 第三方引用归原作者，仅做要点提炼与来源索引</span>
+      <span>resources.md · 2026-12-19</span>
+    </div>
+  </article>
+
+  <aside class="rail" aria-label="页内导航与关联">
+    <div class="rail-card">
+      <p class="rail-title">ON THIS PAGE</p>
+      <h3>本文目录</h3>
+      <ul class="toc" id="toc"></ul>
+    </div>
+    <div class="rail-card" id="relatedCard" hidden>
+      <p class="rail-title">RELATED CASES</p>
+      <h3>相关案例</h3>
+      <div class="rel" id="relatedCases"></div>
+    </div>
+    <div class="rail-card">
+      <p class="rail-title">SOURCE LEVELS</p>
+      <h3>证据级别</h3>
+      <div class="legend">
+        <div><span class="badge primary">一手</span><span>官网 / 年报 / 公告</span></div>
+        <div><span class="badge auth">权威二手</span><span>权威媒体 / 研究转述</span></div>
+        <div><span class="badge second">二手</span><span>一般媒体 / 第三方</span></div>
+        <div><span class="badge check">待核实</span><span><a href="verification.html">登记待核实清单</a></span></div>
+      </div>
+    </div>
+    <div class="rail-card rail-nav">
+      <a href="../index.html">← 返回知识门户</a>
+      <a href="../atlas.html">案例图谱 →</a>
+      <a href="../index.html?focus=search">全站搜索</a>
+    </div>
+    <a class="to-top" href="#top" data-to-top>↑ 返回顶部</a>
+  </aside>
+</div>
+
+<button class="to-top-float" type="button" id="toTopFloat" aria-label="返回顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/cases-data.js"></script>
+<script src="../assets/reader.js"></script>
+</body>
+</html>

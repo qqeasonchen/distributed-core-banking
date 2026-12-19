@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>迁移工程 — 银行分布式核心系统资料集</title>
+<meta name="description" content="不停机换引擎：双写、CDC、回放、灰度与完成判据。">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="page-reader" id="top">
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header light reader-header">
+  <div class="wrap-wide top-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">阅</span><span>银行分布式核心系统资料集<span class="brand-sub">DEEP READER · 文档阅读</span></span></a>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="nav-link" href="../index.html">知识门户</a>
+        <a class="nav-link" href="../atlas.html">案例图谱</a>
+        <a class="nav-link" href="../index.html#map">内容地图</a>
+        <a class="nav-link active" href="../docs/concepts.html">文档阅读</a>
+        <a class="nav-link" href="../docs/readme.html">仓库说明</a>
+    </nav>
+    <div class="tools" aria-label="阅读工具">
+      <button class="menu-btn" type="button" id="menuBtn" aria-label="打开文档目录" aria-expanded="false">目录</button>
+      <span class="label">字号</span>
+      <button type="button" id="fontDown" aria-label="缩小字号">A−</button>
+      <button type="button" id="fontUp" aria-label="放大字号">A+</button>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="打开导航" data-nav-toggle><span></span></button>
+  </div>
+</header>
+
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+<div class="reader-layout">
+  <aside class="sidebar" id="sidebar" aria-label="文档目录">
+    <div class="side-head">
+      <div><p class="side-cap">LIBRARY · 27 篇正文</p><h2>文档目录</h2></div>
+      <button class="side-toggle" type="button" id="toggleAll" aria-label="展开或收起全部分组">展开全部</button>
+    </div>
+    <details class="nav-group"><summary><span><span class="gnum">01</span>全局认知</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="timeline.html" data-doc="timeline"><span>发展时间线</span><span class="en">timeline.md</span></a><a class="side-doc" href="concepts.html" data-doc="concepts"><span>核心概念与工程判断</span><span class="en">concepts.md</span></a></div></details>
+<details class="nav-group" open><summary><span><span class="gnum">02</span>方案与工程</span><span class="gcount">6</span></summary><div class="docs"><a class="side-doc" href="architecture.html" data-doc="architecture"><span>分布式架构</span><span class="en">architecture.md</span></a><a class="side-doc" href="application.html" data-doc="application"><span>应用架构：分布式应用方案</span><span class="en">application.md</span></a><a class="side-doc active" href="migration.html" data-doc="migration"><span>迁移工程</span><span class="en">migration.md</span></a><a class="side-doc" href="delivery.html" data-doc="delivery"><span>建设交付实施</span><span class="en">delivery.md</span></a><a class="side-doc" href="security.html" data-doc="security"><span>安全与合规</span><span class="en">security.md</span></a><a class="side-doc" href="testing.html" data-doc="testing"><span>测试与质量保障</span><span class="en">testing.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">03</span>技术组件</span><span class="gcount">3</span></summary><div class="docs"><a class="side-doc" href="databases.html" data-doc="databases"><span>分布式数据库</span><span class="en">databases.md</span></a><a class="side-doc" href="middleware.html" data-doc="middleware"><span>中间件</span><span class="en">middleware.md</span></a><a class="side-doc" href="bigdata.html" data-doc="bigdata"><span>大数据平台</span><span class="en">bigdata.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">04</span>基础设施与运维</span><span class="gcount">4</span></summary><div class="docs"><a class="side-doc" href="infrastructure.html" data-doc="infrastructure"><span>基础设施</span><span class="en">infrastructure.md</span></a><a class="side-doc" href="operations.html" data-doc="operations"><span>稳态运维</span><span class="en">operations.md</span></a><a class="side-doc" href="ecc.html" data-doc="ecc"><span>运维应急体系</span><span class="en">ecc.md</span></a><a class="side-doc" href="xinchuang.html" data-doc="xinchuang"><span>金融信创生态全景</span><span class="en">xinchuang.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">05</span>业务专题教程</span><span class="gcount">7</span></summary><div class="docs"><a class="side-doc" href="modeling.html" data-doc="modeling"><span>业务建模与领域模型</span><span class="en">modeling.md</span></a><a class="side-doc" href="channels.html" data-doc="channels"><span>渠道与前置</span><span class="en">channels.md</span></a><a class="side-doc" href="accounting.html" data-doc="accounting"><span>账务处理与账户体系</span><span class="en">accounting.md</span></a><a class="side-doc" href="deposits.html" data-doc="deposits"><span>存款业务</span><span class="en">deposits.md</span></a><a class="side-doc" href="loans.html" data-doc="loans"><span>贷款业务</span><span class="en">loans.md</span></a><a class="side-doc" href="credit-card.html" data-doc="credit-card"><span>信用卡核心</span><span class="en">credit-card.md</span></a><a class="side-doc" href="payments-reporting.html" data-doc="payments-reporting"><span>支付清算与监管报送</span><span class="en">payments-reporting.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">06</span>实践、市场与查阅</span><span class="gcount">5</span></summary><div class="docs"><a class="side-doc" href="cases.html" data-doc="cases"><span>银行实践案例</span><span class="en">cases.md</span></a><a class="side-doc" href="vendors.html" data-doc="vendors"><span>厂商与产品</span><span class="en">vendors.md</span></a><a class="side-doc" href="papers.html" data-doc="papers"><span>论文、白皮书与标准</span><span class="en">papers.md</span></a><a class="side-doc" href="resources.html" data-doc="resources"><span>学习资源</span><span class="en">resources.md</span></a><a class="side-doc" href="verification.html" data-doc="verification"><span>待核实与跟踪清单</span><span class="en">verification.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">07</span>仓库说明</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="readme.html" data-doc="readme"><span>仓库说明与索引</span><span class="en">README.md</span></a><a class="side-doc" href="contributing.html" data-doc="contributing"><span>贡献与维护指南</span><span class="en">CONTRIBUTING.md</span></a></div></details>
+    <div class="side-note">
+      <strong>按案例查：</strong><a href="../atlas.html">打开案例图谱 →</a><br>
+      <strong>回首页：</strong><a href="../index.html#map">六组内容地图</a>
+    </div>
+  </aside>
+
+  <article class="reader" id="article" data-doc="migration">
+    <nav class="crumbs" aria-label="面包屑">
+      <a href="../index.html">首页</a><span>/</span><a href="../index.html#group-engineering">方案与工程</a><span>/</span><span class="current">迁移工程</span>
+    </nav>
+    <div class="doc-meta">
+      <span class="badge primary">知识层</span>
+      <span>migration.md</span>
+      <span>175 行</span>
+      <span>约 7 分钟</span>
+      <span>资料快照 2026-12-19</span>
+      <a class="meta-link" href="https://github.com/qqeasonchen/distributed-core-banking/blob/main/migration.md" target="_blank" rel="noopener">在 GitHub 查看源文件 ↗</a>
+    </div>
+    <details class="mobile-toc" id="mobileToc">
+      <summary>本文目录</summary>
+      <div class="mobile-toc-body" id="mobileTocBody"></div>
+    </details>
+    <div class="md-body" id="mdBody">
+<h1 id="迁移工程方法论">迁移工程方法论<a class="h-anchor" href="#迁移工程方法论" aria-label="复制本节链接">#</a></h1>
+<blockquote><p><strong>本文定位</strong>：讲清"怎么迁移"——系统替换与数据迁移的通用工程模式、原理与验证方法。 <strong>具体银行如何迁移</strong>（时间线、切换轮次、演练次数）见 <a href="cases.html">cases.md</a>； <strong>数据库产品特性</strong>见 <a href="databases.html">databases.md</a>；<strong>测试工具资源</strong>见 <a href="resources.html">resources.md</a>。 本文只讲可复用的工程模式，不复述案例、产品版本与具体数字。</p></blockquote>
+<h2 id="核心难题不停机换引擎">核心难题：不停机换引擎<a class="h-anchor" href="#核心难题不停机换引擎" aria-label="复制本节链接">#</a></h2>
+<p>核心系统改造最难的不是新技术，而是<strong>在不能停机的前提下更换整个账本</strong>——新旧两套系统必须长时间并存且账务一致。这本质是一个<strong>在线系统重构问题</strong>，软件工程已有成熟的方法论体系。</p>
+<h2 id="渐进式替换遗留系统平稳换新的基本模式">渐进式替换：遗留系统平稳换新的基本模式<a class="h-anchor" href="#渐进式替换遗留系统平稳换新的基本模式" aria-label="复制本节链接">#</a></h2>
+<p>由 Martin Fowler 于 2004 年提出（文献原称 Strangler Fig Application），是当前公认最稳妥的遗留系统替换模式。核心思想是：不做一次性推倒重写，而是在老系统外围逐步接管能力，一块一块替换，直到新系统完全承接、老系统平稳退场。</p>
+<h3 id="为什么推倒重写几乎总是失败">为什么"推倒重写"几乎总是失败<a class="h-anchor" href="#为什么推倒重写几乎总是失败" aria-label="复制本节链接">#</a></h3>
+<p>Joel Spolsky 在《Things You Should Never Do》(2000) 中称抛弃可运行代码库是"最糟糕的战略错误"。大爆炸重写失败的四个自我强化原因：</p>
+<ol><li><strong>目标在移动</strong>：重写期间老系统新增的每个功能，新系统上线前都得补上——规格永远不会冻结</li><li><strong>切换前零价值</strong>：长时间没有可见产出，预算与政治压力不断累积</li><li><strong>遗留行为无文档</strong>：多年 bug 修复已成为"承重墙"，照搬是浪费，漏掉就出故障</li><li><strong>范围蔓延</strong>：各方把重写当作补足所有历史欠账的机会</li></ol>
+<h3 id="渐进式替换的机制">渐进式替换的机制<a class="h-anchor" href="#渐进式替换的机制" aria-label="复制本节链接">#</a></h3>
+<pre class="code-block"><code>         ┌──────────── Facade（拦截点/路由层）────────────┐
+请求 ──► │  按能力/路由决定 → 老系统 or 新服务            │
+         └───────────────────────────────────────────────┘</code></pre>
+<ol><li><strong>拦截</strong>：在老系统前放置 facade（反向代理 / API 网关），起初所有流量路由到老系统，行为不变</li><li><strong>逐块替换</strong>：选一个边界清晰的能力（URL 前缀 / 队列 / 批处理作业），在新系统实现它连同其数据</li><li><strong>切换</strong>：先给少量用户路由到新代码，验证后逐步扩大</li><li><strong>删除</strong>：确认无调用后，删除该能力的老代码与老数据</li><li><strong>收尾</strong>：当所有能力都被替换，facade 路由全部指向新系统，可移除或保留为适配器</li></ol>
+<p><strong>Fowler 称之为"过渡架构"（transitional architecture）</strong>——facade、双库同步任务、适配器都是临时设施，风险降低与持续交付的价值超过其成本，但<strong>要在引入时就规划好如何拆除</strong>。</p>
+<h3 id="切片顺序的选择">切片顺序的选择<a class="h-anchor" href="#切片顺序的选择" aria-label="复制本节链接">#</a></h3>
+<p>按<strong>业务价值与技术风险</strong>排序，而非按代码便利度。常见反模式：</p>
+<ul><li>从 UI 层起步（触及面广、价值低）</li><li>无边界地扩大范围</li><li>拒绝触碰数据模型（数据才是难点）</li></ul>
+<p>典型稳妥顺序：只读查询 → 边缘功能 → 复杂核心。数据唯一所有者（one writer per table）是关键纪律——新旧双方同时写同一批记录必然产生分歧。</p>
+<p><strong>来自实践的切片序列</strong>：中信银行的迁移按风险递增逐步推进——冠字号系统 → 门户 → 同业 → 积分 → 信用卡核心 → 账务核心，从边缘到中枢，前后历时约六年（案例详情见 <a href="cases.html">cases.md</a>）。这印证了渐进式替换在金融核心的判断：<strong>切片顺序由风险而非代码便利度决定，越靠近账务的越后置</strong>。</p>
+<p>来源：<a href="https://martinfowler.com/bliki/StranglerFigApplication.html" target="_blank" rel="noopener noreferrer">Martin Fowler — StranglerFigApplication</a>、<a href="https://microservices.io/post/refactoring/2023/06/21/strangler-fig-application-pattern-incremental-modernization-to-services.md.html" target="_blank" rel="noopener noreferrer">microservices.io — Strangler Fig 模式</a>、中信凌云工程公开资料（见 cases.md）。</p>
+<h2 id="数据迁移从双写到-cdc">数据迁移：从双写到 CDC<a class="h-anchor" href="#数据迁移从双写到-cdc" aria-label="复制本节链接">#</a></h2>
+<p><strong>代码迁移可以渐进，数据迁移不能回避</strong>——这是渐进式替换中最难的部分。</p>
+<h3 id="双写陷阱dual-write-trap">双写陷阱（Dual-Write Trap）<a class="h-anchor" href="#双写陷阱dual-write-trap" aria-label="复制本节链接">#</a></h3>
+<p>朴素做法是在应用代码里同时写多处：</p>
+<pre class="code-block"><code>db.save(order)        // ① 成功
+kafka.publish(event)  // ② 失败 → 数据库与消息系统永久分歧
+cache.invalidate()    // ③ 失败 → 脏读</code></pre>
+<p>① 成功、② 崩溃在网络中断时，两个系统<strong>没有原生恢复机制</strong>。并发事务还会引入竞态。双写的原子性无法保证，这是分布式系统的基本限制。</p>
+<h3 id="cdc变更数据捕获让数据库日志成为事件源">CDC（变更数据捕获）：让数据库日志成为事件源<a class="h-anchor" href="#cdc变更数据捕获让数据库日志成为事件源" aria-label="复制本节链接">#</a></h3>
+<p>每个数据库的 ACID 持久化都依赖一份<strong>预写日志</strong>（Postgres WAL / MySQL binlog / Oracle redo log / MongoDB oplog）。CDC 直接读这份日志、把每次提交变成有序事件流，应用代码完全不改。</p>
+<div class="table-wrap"><table><thead><tr><th>方式</th><th>机制</th><th>评价</th></tr></thead><tbody><tr><td><strong>基于日志</strong>（Log-based）</td><td>tail 事务日志，解析行变更</td><td>最稳健：零应用侵入、捕获全部 DML 含硬删除、按提交序、可回放</td></tr><tr><td><strong>基于触发器</strong></td><td>触发器写历史表，再消费</td><td>通用但有写开销，事务内回滚的处理麻烦</td></tr><tr><td><strong>轮询</strong></td><td><code class="inline-code">SELECT ... WHERE updated_at &gt; last</code></td><td>仅适合 MVP：有延迟、漏中间态、漏删除、压库</td></tr></tbody></table></div>
+<p><strong>三种 CDC 抽象层次</strong>：</p>
+<ol><li><strong>数据库层</strong>：逻辑复制 + 复制槽（replication slot）把 WAL 暴露为可解码事件</li><li><strong>连接器层</strong>：Debezium 等注册为复制槽消费者，把行变更发布到 Kafka topic</li><li><strong>应用层</strong>：<strong>事务性发件箱（Transactional Outbox）</strong>——业务行与 outbox 事件在<strong>同一本地事务</strong>写入，Debezium 再读 outbox 表投递。适用于需要发出领域事件、而非流式同步所有行变更的场景</li></ol>
+<p><strong>生产注意事项</strong>：</p>
+<ul><li><strong>复制槽无人消费会导致 WAL 无法回收、磁盘写满</strong>——LSN lag 必须监控告警，CDC 是生产依赖</li><li>交付语义通常是 <strong>at-least-once</strong>；"exactly-once" = 幂等消费者 + offset 跟踪，不是某个开关</li><li>原始行变更 ≠ 领域事件：<code class="inline-code">qty 5→4</code> 不是 <code class="inline-code">InventoryReserved</code>，需要派生</li><li>消费者必须处理<strong>硬删除（tombstone）</strong>与<strong>主键变更</strong></li><li>单一事实来源：不要把 CDC 当作两个写入方之间的双向同步，那是在制造冲突机</li></ul>
+<p>来源：<a href="https://yutils.jdgrid.com/en/guides/how-change-data-capture-actually-works" target="_blank" rel="noopener noreferrer">How Change Data Capture Actually Works</a>、<a href="https://www.debezium.io/documentation/reference/stable/index.html" target="_blank" rel="noopener noreferrer">Debezium 官方文档</a>、<a href="https://www.systemdesign.academy/courses/advanced/lessons/stream-batch-processing/change-streams" target="_blank" rel="noopener noreferrer">Change Streams 三层抽象</a>。</p>
+<h3 id="一线数据迁移工程小结mapping-规则范围与质检">一线数据迁移工程小结：Mapping 规则、范围与质检<a class="h-anchor" href="#一线数据迁移工程小结mapping-规则范围与质检" aria-label="复制本节链接">#</a></h3>
+<blockquote><p>实操篇：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247483938&amp;idx=1&amp;sn=edcdc053625a85f51f151b2f0698e163" target="_blank" rel="noopener noreferrer">数据迁移小结（2018-04-11）</a>。上文 CDC 讲的是"如何捕获变更"，这里补充迁移项目本身的规则制定与验证要点——两库之间的字段迁移同样是可复用的工程模式。</p></blockquote>
+<ul><li>数据迁移是在不同存储类型/格式/系统间转换（从一库到另一库）：应用负责人提供新旧映射规则 Mapping（直接迁移/默认初始值/逻辑转换），迁移组按规则写代码。</li><li>迁移范围：明确必迁表与字段、不迁字段默认值、可不迁表及隐藏风险（如旧系统按半年出交易历史报表则半年以上历史也须迁）、新表必填字段旧表缺失及类型长度转换、总记录条数。</li><li>人工查验：表间关联、同字段不同状态变化（新旧业务差异导致标识状态差异）、转换正确性——直接迁移看长度精度、字段运算、参数转换（按 KEY 查参数表）、字符处理（类型不兼容时补录或按规则重生）。</li><li>质检 SQL：查有无字段漏迁、取值在值域内、数据条数与关键表有效/无效记录一致。</li><li>联机测试查数据错位与交易能否通过；批量测试查迁移数据批量是否报错及结果与预期是否一致。</li><li>重点在表与表之间的关系（一字段变化还有哪些表字段同步更新及时点）；若迁移规则本身错误，数据符合规则也是错的，可参考以往项目文档再考虑完整性。</li></ul>
+<h2 id="一致性验证如何证明两套账一致">一致性验证：如何证明两套账一致<a class="h-anchor" href="#一致性验证如何证明两套账一致" aria-label="复制本节链接">#</a></h2>
+<p>双轨运行不能只靠功能测试证明正确——需要专门的一致性验证方法。</p>
+<h3 id="交易回放比对">交易回放比对<a class="h-anchor" href="#交易回放比对" aria-label="复制本节链接">#</a></h3>
+<ul><li><strong>生产流量脱敏回放</strong>：录制生产请求，在影子环境重放</li><li><strong>网络流量录制 + 旁路镜像</strong>（TAP）：不侵入应用捕获真实交易</li><li><strong>两层级比对</strong>：交易级（业务结果）+ 数据库级（落库状态）都要比，只比对前者会漏掉"结果对但账错"</li></ul>
+<p><strong>来自实践的验证工艺</strong>：工行在核心下移中把生产流量注入仿真环境，对关键场景做 100% 仿真核对；中信用代码翻译与仿真比对工具让新老系统长时间同步运行、逐笔对账。这些实践提炼出的共性是——<strong>比对必须双层、必须规模化、必须在新老系统并行期持续进行</strong>，而不是上线前做一轮功能测试。</p>
+<h3 id="数据一致性校验算法">数据一致性校验算法<a class="h-anchor" href="#数据一致性校验算法" aria-label="复制本节链接">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>方法</th><th>原理</th><th>适用</th></tr></thead><tbody><tr><td><strong>全量逐笔核对</strong></td><td>按主键对齐，逐字段比对</td><td>小数据量、关键账务</td></tr><tr><td><strong>摘要 / 哈希比对</strong></td><td>分区计算哈希摘要，只比对摘要，差异时下钻</td><td>海量数据的快速筛查</td></tr><tr><td><strong>Merkle Tree</strong></td><td>分层哈希树，O(log n) 定位差异区间</td><td>分布式副本间差异定位</td></tr><tr><td><strong>恒等式校验</strong></td><td>利用借贷平衡、总分相等的数学不变量（见 concepts.md）</td><td>账务系统的整体正确性</td></tr><tr><td><strong>流式差异检测</strong></td><td>用流处理引擎按窗口聚合比对，分钟级发现差异</td><td>双轨期间的持续核对</td></tr></tbody></table></div>
+<h3 id="对抗性验证用故障注入实测正确性">对抗性验证：用故障注入实测正确性<a class="h-anchor" href="#对抗性验证用故障注入实测正确性" aria-label="复制本节链接">#</a></h3>
+<p>传统单元/集成测试<strong>无法发现</strong>分布式系统的脑裂、静默数据丢失——因为这些 bug 只在特定并发与故障交错下出现。核心迁移必须补上这一类对抗性验证。</p>
+<p><strong>做法</strong>：让一个测试框架持续对被测系统发并发操作并记录每个操作的结果，同时注入故障（网络分区、进程 kill、时钟偏移、包延迟），最后用检查器分析操作历史，判断是否存在一个合法执行能解释所有观测结果；若不存在，就输出<strong>最短的违规证据</strong>。这比读厂商的合规声明可靠得多。</p>
+<blockquote><p><strong>对金融核心的启示</strong>：厂商宣称的"ACID 合规"必须用故障注入实测。弱默认写关注（如 <code class="inline-code">w=1</code>）在主备切换时可能丢失全部未确认写入——这类问题只有对抗性测试能暴露。</p></blockquote>
+<p>工具分工：Jepsen 类框架验证<strong>运行中系统的正确性</strong>（istory + 一致性检查）；混沌工程工具（如 Chaos Mesh）侧重<strong>注入故障验证可用性</strong>；形式化工具（如 TLA+）验证<strong>设计规格</strong>而非运行中的软件。三者互补，核心系统的验证应各有覆盖。</p>
+<p>来源：<a href="https://jepsen.io/analyses" target="_blank" rel="noopener noreferrer">Jepsen 官网与分析报告</a>、<a href="https://github.com/jepsen-io/jepsen" target="_blank" rel="noopener noreferrer">jepsen-io/jepsen 框架</a>、<a href="https://www.scixa.com/article?lang=en&amp;slug=jepsen-linearizability-testing" target="_blank" rel="noopener noreferrer">Jepsen 方法论综述</a>、<a href="https://github.com/jepsen-io/cockroachdb" target="_blank" rel="noopener noreferrer">CockroachDB Jepsen 测试用例（bank/sets/register）</a>。</p>
+<blockquote><p><strong>分布式事务的去向</strong>：分布式事务的两条路线（引擎层托管 / 应用层协调）与按场景选模式属应用架构方法，见 <a href="application.html">application.md</a>「二、分布式事务：按场景选模式」；本文只保留迁移切换与一致性验证。</p></blockquote>
+<h2 id="切换与灰度控制爆炸半径">切换与灰度：控制爆炸半径<a class="h-anchor" href="#切换与灰度控制爆炸半径" aria-label="复制本节链接">#</a></h2>
+<h3 id="流量切换的技术手段">流量切换的技术手段<a class="h-anchor" href="#流量切换的技术手段" aria-label="复制本节链接">#</a></h3>
+<ul><li><strong>Facade 路由</strong>：按用户 / 业务 / 网点维度分流（渐进式替换的拦截点）</li><li><strong>影子流量 / 双发</strong>：交易同时打到新旧系统，只以新系统输出作比对，不影响生产</li><li><strong>灰度序列</strong>：内部用户 → 白名单 → 单区域 / 单业务线 → 全量</li><li><strong>每阶段可回退</strong>：切换开关必须能快速反向；回退粒度可分级（单交易 / 单批次 / 全流量）</li></ul>
+<blockquote><p><strong>混沌工程原则的去向</strong>：稳态指标、爆炸半径、自动中止与生产环境演练属测试阶段的故障态验证，见 <a href="testing.html">testing.md</a>「性能、容量与混沌：稳态与故障态都要验」；本文只保留 Jepsen 类的对抗性正确性验证。</p></blockquote>
+<blockquote><p><strong>建设交付的去向</strong>：新核心建设的全流程 WBS、五大建设模式、启动期工作与设计产物属项目交付治理，见 <a href="delivery.html">delivery.md</a>「核心系统建设交付实施」；本文只保留迁移工程本身。</p></blockquote>
+<h2 id="迁移完成的判据">迁移完成的判据<a class="h-anchor" href="#迁移完成的判据" aria-label="复制本节链接">#</a></h2>
+<p>"切换完成"不等于"迁移成功"。通用判据：</p>
+<div class="table-wrap"><table><thead><tr><th>判据</th><th>说明</th></tr></thead><tbody><tr><td>账务一致性</td><td>交易级 + 数据库级比对差异清零，数学恒等式成立</td></tr><tr><td>全量业务覆盖</td><td>尤其低频长尾业务（销户 / 挂失 / 司法冻结）易在切流后暴露</td></tr><tr><td>故障演练充分</td><td>切换与回切路径都经过对抗性验证</td></tr><tr><td>回退有效</td><td>分级回退开关可用，故障分钟级恢复</td></tr><tr><td>老系统真正下线</td><td><strong>单轨运行</strong>才是终点；长期双轨不是成功而是新债务——工行、四川农商联合银行都以大机正式下电作为改造收官的标志性动作</td></tr></tbody></table></div>
+<h2 id="方法与工程来源">方法与工程来源<a class="h-anchor" href="#方法与工程来源" aria-label="复制本节链接">#</a></h2>
+<ul><li><strong>渐进式替换</strong>：<a href="https://martinfowler.com/bliki/StranglerFigApplication.html" target="_blank" rel="noopener noreferrer">Martin Fowler — Strangler Fig Application</a>；Sam Newman, *Monolith to Microservices* (2019)</li><li><strong>CDC / Outbox</strong>：<a href="https://www.debezium.io/documentation/reference/stable/index.html" target="_blank" rel="noopener noreferrer">Debezium 官方文档</a>；LinkedIn Databus (2012) 是变更捕获的早期工业实践</li><li><strong>对抗性验证框架</strong>：<a href="https://jepsen.io/analyses" target="_blank" rel="noopener noreferrer">Jepsen 官网与分析报告</a>、<a href="https://github.com/jepsen-io/jepsen" target="_blank" rel="noopener noreferrer">jepsen-io/jepsen</a></li><li><strong>事务隔离与一致性判断</strong>：见 <a href="concepts.html">concepts.md</a></li><li><strong>单元化切换与容灾演练</strong>：见 <a href="architecture.html">architecture.md</a> 多活与容灾一节</li></ul>
+    </div>
+    <nav class="doc-pager" aria-label="上一篇与下一篇">
+      <a class="pager-card" href="application.html"><small>← 上一篇</small><strong>应用架构：分布式应用方案</strong><span>application.md</span></a>
+      <a class="pager-card next" href="delivery.html"><small>下一篇 →</small><strong>建设交付实施</strong><span>delivery.md</span></a>
+    </nav>
+    <div class="article-foot">
+      <span>原创整理内容 CC BY-SA 4.0 · 第三方引用归原作者，仅做要点提炼与来源索引</span>
+      <span>migration.md · 2026-12-19</span>
+    </div>
+  </article>
+
+  <aside class="rail" aria-label="页内导航与关联">
+    <div class="rail-card">
+      <p class="rail-title">ON THIS PAGE</p>
+      <h3>本文目录</h3>
+      <ul class="toc" id="toc"></ul>
+    </div>
+    <div class="rail-card" id="relatedCard" hidden>
+      <p class="rail-title">RELATED CASES</p>
+      <h3>相关案例</h3>
+      <div class="rel" id="relatedCases"></div>
+    </div>
+    <div class="rail-card">
+      <p class="rail-title">SOURCE LEVELS</p>
+      <h3>证据级别</h3>
+      <div class="legend">
+        <div><span class="badge primary">一手</span><span>官网 / 年报 / 公告</span></div>
+        <div><span class="badge auth">权威二手</span><span>权威媒体 / 研究转述</span></div>
+        <div><span class="badge second">二手</span><span>一般媒体 / 第三方</span></div>
+        <div><span class="badge check">待核实</span><span><a href="verification.html">登记待核实清单</a></span></div>
+      </div>
+    </div>
+    <div class="rail-card rail-nav">
+      <a href="../index.html">← 返回知识门户</a>
+      <a href="../atlas.html">案例图谱 →</a>
+      <a href="../index.html?focus=search">全站搜索</a>
+    </div>
+    <a class="to-top" href="#top" data-to-top>↑ 返回顶部</a>
+  </aside>
+</div>
+
+<button class="to-top-float" type="button" id="toTopFloat" aria-label="返回顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/cases-data.js"></script>
+<script src="../assets/reader.js"></script>
+</body>
+</html>

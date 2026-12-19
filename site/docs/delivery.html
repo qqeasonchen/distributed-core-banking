@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>建设交付实施 — 银行分布式核心系统资料集</title>
+<meta name="description" content="WBS、五大建设模式、投入基线、五年 TCO 与组织保障。">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="page-reader" id="top">
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header light reader-header">
+  <div class="wrap-wide top-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">阅</span><span>银行分布式核心系统资料集<span class="brand-sub">DEEP READER · 文档阅读</span></span></a>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="nav-link" href="../index.html">知识门户</a>
+        <a class="nav-link" href="../atlas.html">案例图谱</a>
+        <a class="nav-link" href="../index.html#map">内容地图</a>
+        <a class="nav-link active" href="../docs/concepts.html">文档阅读</a>
+        <a class="nav-link" href="../docs/readme.html">仓库说明</a>
+    </nav>
+    <div class="tools" aria-label="阅读工具">
+      <button class="menu-btn" type="button" id="menuBtn" aria-label="打开文档目录" aria-expanded="false">目录</button>
+      <span class="label">字号</span>
+      <button type="button" id="fontDown" aria-label="缩小字号">A−</button>
+      <button type="button" id="fontUp" aria-label="放大字号">A+</button>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="打开导航" data-nav-toggle><span></span></button>
+  </div>
+</header>
+
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+<div class="reader-layout">
+  <aside class="sidebar" id="sidebar" aria-label="文档目录">
+    <div class="side-head">
+      <div><p class="side-cap">LIBRARY · 27 篇正文</p><h2>文档目录</h2></div>
+      <button class="side-toggle" type="button" id="toggleAll" aria-label="展开或收起全部分组">展开全部</button>
+    </div>
+    <details class="nav-group"><summary><span><span class="gnum">01</span>全局认知</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="timeline.html" data-doc="timeline"><span>发展时间线</span><span class="en">timeline.md</span></a><a class="side-doc" href="concepts.html" data-doc="concepts"><span>核心概念与工程判断</span><span class="en">concepts.md</span></a></div></details>
+<details class="nav-group" open><summary><span><span class="gnum">02</span>方案与工程</span><span class="gcount">6</span></summary><div class="docs"><a class="side-doc" href="architecture.html" data-doc="architecture"><span>分布式架构</span><span class="en">architecture.md</span></a><a class="side-doc" href="application.html" data-doc="application"><span>应用架构：分布式应用方案</span><span class="en">application.md</span></a><a class="side-doc" href="migration.html" data-doc="migration"><span>迁移工程</span><span class="en">migration.md</span></a><a class="side-doc active" href="delivery.html" data-doc="delivery"><span>建设交付实施</span><span class="en">delivery.md</span></a><a class="side-doc" href="security.html" data-doc="security"><span>安全与合规</span><span class="en">security.md</span></a><a class="side-doc" href="testing.html" data-doc="testing"><span>测试与质量保障</span><span class="en">testing.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">03</span>技术组件</span><span class="gcount">3</span></summary><div class="docs"><a class="side-doc" href="databases.html" data-doc="databases"><span>分布式数据库</span><span class="en">databases.md</span></a><a class="side-doc" href="middleware.html" data-doc="middleware"><span>中间件</span><span class="en">middleware.md</span></a><a class="side-doc" href="bigdata.html" data-doc="bigdata"><span>大数据平台</span><span class="en">bigdata.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">04</span>基础设施与运维</span><span class="gcount">4</span></summary><div class="docs"><a class="side-doc" href="infrastructure.html" data-doc="infrastructure"><span>基础设施</span><span class="en">infrastructure.md</span></a><a class="side-doc" href="operations.html" data-doc="operations"><span>稳态运维</span><span class="en">operations.md</span></a><a class="side-doc" href="ecc.html" data-doc="ecc"><span>运维应急体系</span><span class="en">ecc.md</span></a><a class="side-doc" href="xinchuang.html" data-doc="xinchuang"><span>金融信创生态全景</span><span class="en">xinchuang.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">05</span>业务专题教程</span><span class="gcount">7</span></summary><div class="docs"><a class="side-doc" href="modeling.html" data-doc="modeling"><span>业务建模与领域模型</span><span class="en">modeling.md</span></a><a class="side-doc" href="channels.html" data-doc="channels"><span>渠道与前置</span><span class="en">channels.md</span></a><a class="side-doc" href="accounting.html" data-doc="accounting"><span>账务处理与账户体系</span><span class="en">accounting.md</span></a><a class="side-doc" href="deposits.html" data-doc="deposits"><span>存款业务</span><span class="en">deposits.md</span></a><a class="side-doc" href="loans.html" data-doc="loans"><span>贷款业务</span><span class="en">loans.md</span></a><a class="side-doc" href="credit-card.html" data-doc="credit-card"><span>信用卡核心</span><span class="en">credit-card.md</span></a><a class="side-doc" href="payments-reporting.html" data-doc="payments-reporting"><span>支付清算与监管报送</span><span class="en">payments-reporting.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">06</span>实践、市场与查阅</span><span class="gcount">5</span></summary><div class="docs"><a class="side-doc" href="cases.html" data-doc="cases"><span>银行实践案例</span><span class="en">cases.md</span></a><a class="side-doc" href="vendors.html" data-doc="vendors"><span>厂商与产品</span><span class="en">vendors.md</span></a><a class="side-doc" href="papers.html" data-doc="papers"><span>论文、白皮书与标准</span><span class="en">papers.md</span></a><a class="side-doc" href="resources.html" data-doc="resources"><span>学习资源</span><span class="en">resources.md</span></a><a class="side-doc" href="verification.html" data-doc="verification"><span>待核实与跟踪清单</span><span class="en">verification.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">07</span>仓库说明</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="readme.html" data-doc="readme"><span>仓库说明与索引</span><span class="en">README.md</span></a><a class="side-doc" href="contributing.html" data-doc="contributing"><span>贡献与维护指南</span><span class="en">CONTRIBUTING.md</span></a></div></details>
+    <div class="side-note">
+      <strong>按案例查：</strong><a href="../atlas.html">打开案例图谱 →</a><br>
+      <strong>回首页：</strong><a href="../index.html#map">六组内容地图</a>
+    </div>
+  </aside>
+
+  <article class="reader" id="article" data-doc="delivery">
+    <nav class="crumbs" aria-label="面包屑">
+      <a href="../index.html">首页</a><span>/</span><a href="../index.html#group-engineering">方案与工程</a><span>/</span><span class="current">建设交付实施</span>
+    </nav>
+    <div class="doc-meta">
+      <span class="badge primary">知识层</span>
+      <span>delivery.md</span>
+      <span>141 行</span>
+      <span>约 9 分钟</span>
+      <span>资料快照 2026-12-19</span>
+      <a class="meta-link" href="https://github.com/qqeasonchen/distributed-core-banking/blob/main/delivery.md" target="_blank" rel="noopener">在 GitHub 查看源文件 ↗</a>
+    </div>
+    <details class="mobile-toc" id="mobileToc">
+      <summary>本文目录</summary>
+      <div class="mobile-toc-body" id="mobileTocBody"></div>
+    </details>
+    <div class="md-body" id="mdBody">
+<h1 id="核心系统建设交付实施">核心系统建设交付实施<a class="h-anchor" href="#核心系统建设交付实施" aria-label="复制本节链接">#</a></h1>
+<blockquote><p><strong>本文定位</strong>：讲清"怎么组织交付"——项目治理主线（WBS）、建设模式选型、启动期工作、设计产物，以及立项与持续运营要算清的投入、组织与成本。 技术切换路径、数据迁移与验证方法见 <a href="migration.html">migration.md</a>；测试执行管理见 <a href="testing.html">testing.md</a>；应用侧边界见 <a href="application.html">application.md</a>；单元切分与流量封闭见 <a href="architecture.html">architecture.md</a>。 内容来自一线实施经验整理，属作者个人视角，具体做法以本行规范与项目实际为准。</p></blockquote>
+<h2 id="全流程-wbs从总体架构到上线投产">全流程 WBS：从总体架构到上线投产<a class="h-anchor" href="#全流程-wbs从总体架构到上线投产" aria-label="复制本节链接">#</a></h2>
+<p>改造不仅是技术切换，更是项目治理过程。从一线实施经验可归纳出一条完整主线，可作为工作分解结构（WBS）的骨架：</p>
+<div class="table-wrap"><table><thead><tr><th>阶段</th><th>主要工作</th></tr></thead><tbody><tr><td>系统总体架构</td><td>外部整体架构与边界原则、物理部署、内部层次、专题讨论</td></tr><tr><td>需求分析</td><td>现有系统功能场景与取舍、新增功能目标与同业做法、差异需求排序</td></tr><tr><td>系统设计</td><td>总体设计、模块概要、交易接口、模块接口、组件、表结构与表结构迁移设计</td></tr><tr><td>开发</td><td>建表、模块 / 组件 / 交易接口开发、配置参数、前端定制、QC 与缺陷工具</td></tr><tr><td>测试</td><td>内部联调 → SIT → UAT → 迁移测试 → 冒烟 / 回归 / 非功能性测试 → 参数核对封板演练</td></tr><tr><td>上线投产</td><td>到场人员与时间计划、版本部署、业务报表核对、绿灯测试、问题登记、经验文档更新</td></tr></tbody></table></div>
+<h2 id="五大建设模式更换核心的五种路径">五大建设模式：更换核心的五种路径<a class="h-anchor" href="#五大建设模式更换核心的五种路径" aria-label="复制本节链接">#</a></h2>
+<p>更换核心的动因可归为功能、风险、运维、成本、收益、组织六类；落地有五种建设模式，自主程度递增：</p>
+<div class="table-wrap"><table><thead><tr><th>模式</th><th>做法</th><th>利弊</th></tr></thead><tbody><tr><td>外购 / 外包产品</td><td>采购成熟产品</td><td>上线快；差异化维护成本高、系统间整合难</td></tr><tr><td>项目研发外包</td><td>外购产品 + 改造实施</td><td>可获自主 / 共有知识产权；质量受制服务商、周期长</td></tr><tr><td>自主研发</td><td>银行自研</td><td>全生命周期成本常低于外购、可控；需大行级科技能力</td></tr><tr><td>主导研发</td><td>银行定架构标准、采购人力</td><td>快速进入实施、自主掌控；管理难度高、人员流动大</td></tr><tr><td>应用系统托管</td><td>多法人共享核心</td><td>均摊成本服务中小行（如山东城商行联盟、兴业银银平台）</td></tr></tbody></table></div>
+<blockquote><p>产品自底向上分基础设施、技术平台、应用模块三部分——越基础越通用，越靠近应用越要定制。这解释了为何"买一套产品就能上核心"在各个银行落地形态差异巨大。</p></blockquote>
+<p><strong>分布式与微服务的应用侧拆解</strong>（数据库演进四模式、应用部署三模式、SAGA/TCC 编排、不过度分布式的判断）属应用架构方法，见 <a href="application.html">application.md</a> 的"分布式与微服务的应用边界"一节；单元切分与流量封闭见 <a href="architecture.html">architecture.md</a>。</p>
+<h2 id="设计阶段的关键产物">设计阶段的关键产物<a class="h-anchor" href="#设计阶段的关键产物" aria-label="复制本节链接">#</a></h2>
+<p>银行号 / 客户号 / 账号 / 合约号编码规则、程序命名规范、环境与业务 / 技术参数、联机处理方案、批处理调出与记账规则、备份恢复与灾备机制、数据迁移方案（Data Mapping、新旧代码映射、补录文本）。</p>
+<h2 id="项目启动期三件事">项目启动期三件事<a class="h-anchor" href="#项目启动期三件事" aria-label="复制本节链接">#</a></h2>
+<p>以"高阶需求 → 选型 → 差异分析"为序：</p>
+<ol><li><strong>高阶需求</strong>是项目第一步，产出 SOW（Statement Of Work），明确业务流程、生产周期、性能要求，并梳理产品分类（币种范围、存取限制、定价、计息、销户控制）与功能清单；</li><li><strong>系统选型</strong>要结合规模选成熟方案，经同业调研、厂商交流、POC、招投标，并评估本地实施团队能力、源码开放度、维护成本、系统松耦合程度——研发能力强的行自主开发，能力待提升的与第三方合作；</li><li><strong>差异分析</strong>是客户化工作的基础，厂商先做产品培训，行方逐字段核对界面与流程、检查功能是否符合业务与监管要求，把疑问记录在案确认后再回复。</li></ol>
+<p>作者学习方法可供新人参考：逐表标注字段释义、看 ER 图与账户状态、结合业务场景流程图理解。</p>
+<h2 id="投入组织与成本立项与持续运营要算清的两本账">投入、组织与成本：立项与持续运营要算清的两本账<a class="h-anchor" href="#投入组织与成本立项与持续运营要算清的两本账" aria-label="复制本节链接">#</a></h2>
+<blockquote><p>建设期的中标价、厂商报价只是冰山一角；决定成败的是「科技投入强度 × 组织动员能力 × 五年 TCO」。行业基线取自 2025 年年报，项目级例证来自 <a href="cases.html">cases.md</a> 的公开披露，运维侧的成本视角见 <a href="operations.html">operations.md</a>。</p></blockquote>
+<h3 id="行业基线谁在投投多少多少人">行业基线：谁在投、投多少、多少人<a class="h-anchor" href="#行业基线谁在投投多少多少人" aria-label="复制本节链接">#</a></h3>
+<p><strong>六大行 2025 年报口径</strong>（2026 年 3—4 月披露）：</p>
+<div class="table-wrap"><table><thead><tr><th>银行</th><th>2025 科技投入</th><th>同比</th><th>占营收</th><th>科技人员（2025 末）</th><th>占员工</th></tr></thead><tbody><tr><td>工商银行</td><td>285.88 亿元</td><td>+0.25%</td><td>3.41%</td><td>4.02 万人</td><td>9.80%</td></tr><tr><td>建设银行</td><td>267.22 亿元</td><td>+9.37%</td><td>3.51%</td><td>30,085 人（数字金融类）</td><td>7.95%</td></tr><tr><td>农业银行</td><td>256.47 亿元</td><td>+2.71%</td><td>3.54%</td><td>28,411 人</td><td>6.20%</td></tr><tr><td>中国银行</td><td>250.01 亿元（境内监管口径）</td><td>+5.01%</td><td>3.80%</td><td>19,987 人</td><td>6.37%</td></tr><tr><td>交通银行</td><td>123.42 亿元</td><td>+6.81%</td><td>5.78%</td><td>9,782 人</td><td>9.99%</td></tr><tr><td>邮储银行</td><td>117.91 亿元</td><td>−4.11%</td><td>3.31%</td><td>7,414 人</td><td>3.77%</td></tr><tr><td><strong>六大行合计</strong></td><td><strong>1300.91 亿元</strong></td><td><strong>+3.69%</strong></td><td>—</td><td><strong>135,879 人</strong></td><td>—</td></tr></tbody></table></div>
+<p><strong>股份制银行样本（2025 年报 / 业绩会，含 2024—2026 公开口径）</strong>：</p>
+<ul><li><strong>招商银行</strong>：信息科技投入 129.01 亿元、占营收 4.31%；研发人员 11,051 人、占集团 9.09%。</li><li><strong>中信银行</strong>：信息科技投入 96.41 亿元、占营收 4.54%；科技人员 5,807 人、占 8.79%。</li><li><strong>兴业银行</strong>：2024 年科技投入 83.77 亿元、科技人员 7,840 人；「十四五」期间年度科技投入从 40 多亿元增至近 80 亿元，科技队伍从 2,000 多人增至 8,000 人以上（年报口径）；新核心在老核心持续运行下并行建设。</li><li><strong>华夏银行</strong>：2025 年信息科技投入 39.43 亿元、占营收 4.29%；建成「一云双栈、一云多芯」云平台，信息系统上云率超 97%。</li><li><strong>光大银行</strong>：2025 年科技投入占营业收入超过 5%（业绩会口径，未披露金额）；全栈云自 2020 年启动、算力设备 7,000 余台、支撑 260 余套应用系统投产运行（2026-05 公开报道，二手，待核实）。</li></ul>
+<blockquote><p><strong>口径提示</strong>：投入名目有「金融科技投入」「信息科技资金投入」「境内监管口径」之分；2025 年建行改按「数字金融类人员」、中行改按「科技与数字化运行管理员工」披露，跨行、跨年不能直接同比。共同趋势是增速从扩张期回落到个位数（合计 +3.69%），投入重心转向 AI 与质量效益。</p></blockquote>
+<h3 id="项目级周期人力与公开金额">项目级：周期、人力与公开金额<a class="h-anchor" href="#项目级周期人力与公开金额" aria-label="复制本节链接">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>项目</th><th>公开可见的投入规模</th><th>口径</th></tr></thead><tbody><tr><td>恒丰银行「恒心系统」</td><td>2 年、2500 余人</td><td>全行一次性整体切换</td></tr><tr><td>广发银行新一代分布式核心</td><td>28 个月、全行 4000 多人次、约 500 万行代码、58 万+ 测试案例</td><td>核心整体重建</td></tr><tr><td>民生银行信用卡新核心</td><td>千余人、百余系统协同</td><td>单业务领域（信用卡）</td></tr><tr><td>光大银行信用卡新核心</td><td>近千人、三年、近 70 个关联系统、800 万+ 行代码、22 万测试案例</td><td>单业务领域（信用卡）</td></tr><tr><td>兴业银行对公贷款模块</td><td>实施 20 个月 + 并行验证 2 个月 + 跟踪 6 个月，团队 50 人+</td><td>单个业务模块供应商征集口径</td></tr></tbody></table></div>
+<p><strong>公开可见的采购 / 中标金额样例</strong>（注意：只是单模块、单产品许可或配套服务，<strong>不是项目总投入</strong>）：</p>
+<ul><li><strong>核心与信创项目</strong>：光大银行支付及中间业务 2498 万元（2023-05，中电金信）；江西农商行新一代核心 3390 万元（2026-01，长亮科技）；海南农商行 2188 万元（2026-02，神州数码融信）；内蒙古农商行 2200 万元（中电金信）+ 统一柜面 990 万元（赞同科技）；重庆三峡银行新一代核心年度信创项目 893.5 万元（2026-10，长亮科技）。</li><li><strong>数据库许可与维保</strong>：建设银行 GaussDB 软件 3 年 9300.5 万元（2026-08，单一来源）；进出口银行 GoldenDB 企业版 15 套 519.07 万元（2024-06）、90 节点 + 3 年维保 304.2 万元（2025-07）；工商银行 2027 年分析型分布式数据库升级保护 2272 万元（2026-12）；江南农商行 GaussDB 许可及技术服务 173.8 万元（2026-12）。</li><li><strong>单模块竞争性磋商</strong>：北京银行分布式核心业务系统（贷款）预算 150 万元（限价 148 万元）、（引擎）限价 50 万元（2026-12）。</li></ul>
+<h3 id="成本结构省在哪涨在哪">成本结构：省在哪、涨在哪<a class="h-anchor" href="#成本结构省在哪涨在哪" aria-label="复制本节链接">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>成本 / 收益项</th><th>变化方向</th><th>公开例证</th></tr></thead><tbody><tr><td>硬件、机房、软件许可</td><td>降</td><td>中行基础设施 CPU 核数 −30%、内存 −35%、磁盘 −50%；苏州农商行 10 台物理服务器、100% 上云；农行 IaaS 云化率 99%、容器云 92%、14 万容器；光大全栈云 7,000 余台设备支撑 260 余套系统；华夏上云率 97%+</td></tr><tr><td>平台研发与运维人力</td><td>常升</td><td>分布式化新增平台研发、SRE、云原生工具链；某股份行转型前三年运维人力成本年均 +18%（行业分析口径，待核实，见 <a href="verification.html">verification.md</a>）</td></tr><tr><td>并行期与迁移验证</td><td>一次性、易被低估</td><td>光大信用卡核心 6 个月新老双轨；兴业老核心持续运行下并行建设新核心；广发 7 轮投产演练、华夏 21 轮生产环境全量回放</td></tr><tr><td>效率与成本收益</td><td>降本增效</td><td>平安银行笔均交易成本 −68%、单账户并发 300→1200 TPS、日终 40→20 分钟；中行大小额支付响应 500→60ms、吞吐 +4 倍；民生银行 2018 年核心成本降至原 1/10、年省近亿元；微众账户 IT 运维成本一度降至 3.6 元/账户（同业约 10%）、智能运维 1.9 元/账户/年</td></tr></tbody></table></div>
+<p><strong>TCO 总账模板（默认按五年，短期决策可拉三年）</strong>（立项评审时按同一口径填满）：</p>
+<div class="table-wrap"><table><thead><tr><th>科目</th><th>建设期（一次性）</th><th>运营期（每年）</th><th>备注</th></tr></thead><tbody><tr><td>硬件与云资源</td><td></td><td></td><td>信创替换、扩容、容灾、算力</td></tr><tr><td>软件许可与维保</td><td></td><td></td><td>数据库、中间件、操作系统、核心产品</td></tr><tr><td>实施、集成与迁移</td><td></td><td></td><td>厂商实施、数据迁移、回放校验、演练</td></tr><tr><td>自有与外包人力</td><td></td><td></td><td>PMO、架构、开发、测试、SRE / 运维</td></tr><tr><td>并行期成本</td><td></td><td></td><td>新老双轨、双份维保、过渡团队</td></tr><tr><td>收益（减项）</td><td></td><td></td><td>硬件 / 许可 / 机房节省、批量与联机提效、故障损失下降、交付速度、供应链安全</td></tr></tbody></table></div>
+<blockquote><p><strong>拉 3 年还是 5 年</strong>：短周期决策（如单模块替换、数据库信创）至少拉 <strong>3 年</strong>，把建设期与首个完整运营年包含进去；核心整体换代因并行期长、平台与 SRE 队伍需长期养、软硬件按 5 年折旧，建议按 <strong>5 年</strong>拉齐，并单独列出 1—2 年并行期成本。无论 3 年还是 5 年，建设期与运营期必须用同一口径（是否含人力、折旧、内部人工与云资源）填满，不允许运营期留空。</p></blockquote>
+<p><strong>四条算账判据</strong>：</p>
+<ol><li><strong>不把单模块 / 许可中标价当项目总价</strong>：公开可见的 150 万元、893.5 万元、3390 万元等常是单个模块、年度信创项目或软件许可；核心整体换代的真实投入远高于此，绝大多数不公开。</li><li><strong>不只算硬件省的钱</strong>：硬件、许可、机房下降的同时，平台研发、SRE、工具链与并行期投入会上升；运维成本「不降反升」是常态，必须在立项时向管理层讲清楚。</li><li><strong>不把厂商预期当已实现收益</strong>：如富融银行「非人力 IT 成本 2027 年较 2024 年降 53%」「新产品开发 6 个月→3 个月」是受访者预期值，不能当已实现结果引用。</li><li><strong>口径统一再比较</strong>：同一份总账内统一是否含人力、折旧、内部人工与云资源；跨行对比只用年报同名口径（投入 / 营收、人员占比）并注明口径差异。</li></ol>
+<h3 id="组织把投入转化成交付能力">组织：把投入转化成交付能力<a class="h-anchor" href="#组织把投入转化成交付能力" aria-label="复制本节链接">#</a></h3>
+<ul><li><strong>一号工程与高层挂帅</strong>：恒丰「恒心系统」、兴业分布式核心均为行内「一号工程」；进出口银行 2019-05 成立 IT 指挥部；工行把全行战略分解为 63 个业务领域、5200+ 任务组件，以「六步实施工艺」推进。没有跨部门的一号位与常设 PMO，项目群很难穿过六到十年级别的并行期。</li><li><strong>业务与科技联合交付</strong>：民生银行信用卡新核心采用联合架构治理、混合敏捷交付，千余人协同百余系统；广发银行 4000 多人次参与、10 轮集成测试 + 9 轮业务验收 + 7 轮投产演练；中信「银河项目」以企业级业务建模驱动全工具化研发。组织形态决定需求口径能否在开发前收敛。</li><li><strong>独立测试与验收防线</strong>：工行关键场景 100% 仿真核对、三级应急回切；华夏银行 21 轮生产环境全量回放、360 度报文 / 文件 / 数据库核对；贵州农商联合银行分 20 余批次完成 50 余类软硬件适配测试。测试资源必须按项目群规模前置配置，而不是上线前临时抽调。</li><li><strong>架构治理与标准化</strong>：工行沉淀 40+ 标准化设计方案、累计 700+ 发明专利授权；华夏建成「磐石」分布式平台、「鲁班」AI 原生研发平台、「仓颉」大模型知识平台。标准化程度决定后续系统能否复用，而不是每个模块重新造轮子。</li><li><strong>运维接续与组织演进</strong>：上线只是起点，运维组织要按「自动化 → 平台化 → 智能化」三阶段演进，并预置链路指挥官、技术侦探等新角色（见 <a href="operations.html">operations.md</a>）。</li><li><strong>供应商管理、知识转移与组织变革</strong>：在合同与验收清单里写清源码 / 知识产权归属、驻场人力与退出过渡、SLA 与验收标准、知识转移节点（文档、培训、联合值守），避免被单一厂商锁定——分模块多厂商、核心平台自研是常见组合；组织侧从「运维值守」转向平台 / 产品团队，补齐架构治理、SRE 与数据迁移专职角色，并把业务部门纳入验收与培训考核。中小行可用「主导研发 + 关键模块驻场 + 行方骨干全程参与」完成能力沉淀；变革管理不到位，就会出现「系统是新的、用法是旧的」。</li><li><strong>组织形态匹配规模</strong>：六大行合计 13.59 万科技人员，才能走「全栈自研 + 全栈信创」；中小行更适合主导研发、外购 + 差异化或省级农信 / 城商行联盟托管（见上文「五大建设模式」）。江苏农商联合银行由省行统筹分批错峰切换、贵州农商联合银行推动法人回迁（贵阳农商行回迁年省科技预算近 2 亿元），都是把分散投入收拢为规模效应的组织样本。</li></ul>
+<p>来源：<a href="https://www.financialnews.com.cn/2026-04/15/content_447225.html" target="_blank" rel="noopener noreferrer">金融时报 / 中国金融新闻网《科技员工突破 13 万人 "数字员工"规模化落地显成效》（2026-04-15）</a>（权威二手，梳理 2025 年报）· <a href="https://www.cnfin.com/hg-lb/detail/20260403/4395402_1.html" target="_blank" rel="noopener noreferrer">新华财经《从年报看银行业数字化转型：科技投入加大 AI 布局提速》（2026-04-03）</a>（权威二手）· <a href="https://goodsfu.10jqka.com.cn/20260526/c676985829.shtml" target="_blank" rel="noopener noreferrer">同花顺转载《银行科技｜光大银行：数字化转型纵深实践》（2026-05-26）</a>（二手转载，全栈云规模与获奖口径）· 兴业 / 华夏数字见 <a href="cases.html">cases.md</a> 两家专节所引年报；项目级数字与采购金额见 <a href="cases.html">cases.md</a> 对应小节及原始公告；成本账视角见 <a href="operations.html">operations.md</a>。</p>
+<h2 id="边界与交叉引用">边界与交叉引用<a class="h-anchor" href="#边界与交叉引用" aria-label="复制本节链接">#</a></h2>
+<p><strong>测试阶段的方法</strong>（任务链、冒烟 / UAT / 回归与测试分类）属测试执行管理，见 <a href="testing.html">testing.md</a>「测试阶段的方法：任务链、冒烟 / UAT / 回归与测试分类」；迁移切换路径与数据一致性验证见 <a href="migration.html">migration.md</a>。</p>
+<h2 id="来源">来源<a class="h-anchor" href="#来源" aria-label="复制本节链接">#</a></h2>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484774&amp;idx=1&amp;sn=94cf3c820142e6b0d5b96554fe77366b" target="_blank" rel="noopener noreferrer">核心系统项目过程步骤</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247483974&amp;idx=1&amp;sn=c1b2b96099d8060a9ad0c135bb2e1868" target="_blank" rel="noopener noreferrer">银行核心系统项目实施小结</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484363&amp;idx=1&amp;sn=2f73ed442287927d83aaeb03dcd25f8c" target="_blank" rel="noopener noreferrer">行走的银行核心系统建设教材《长安十二时辰》（上）</a>（「小代嘚吧嘚」，2018—2020，作者个人实施经验）。</p>
+    </div>
+    <nav class="doc-pager" aria-label="上一篇与下一篇">
+      <a class="pager-card" href="migration.html"><small>← 上一篇</small><strong>迁移工程</strong><span>migration.md</span></a>
+      <a class="pager-card next" href="security.html"><small>下一篇 →</small><strong>安全与合规</strong><span>security.md</span></a>
+    </nav>
+    <div class="article-foot">
+      <span>原创整理内容 CC BY-SA 4.0 · 第三方引用归原作者，仅做要点提炼与来源索引</span>
+      <span>delivery.md · 2026-12-19</span>
+    </div>
+  </article>
+
+  <aside class="rail" aria-label="页内导航与关联">
+    <div class="rail-card">
+      <p class="rail-title">ON THIS PAGE</p>
+      <h3>本文目录</h3>
+      <ul class="toc" id="toc"></ul>
+    </div>
+    <div class="rail-card" id="relatedCard" hidden>
+      <p class="rail-title">RELATED CASES</p>
+      <h3>相关案例</h3>
+      <div class="rel" id="relatedCases"></div>
+    </div>
+    <div class="rail-card">
+      <p class="rail-title">SOURCE LEVELS</p>
+      <h3>证据级别</h3>
+      <div class="legend">
+        <div><span class="badge primary">一手</span><span>官网 / 年报 / 公告</span></div>
+        <div><span class="badge auth">权威二手</span><span>权威媒体 / 研究转述</span></div>
+        <div><span class="badge second">二手</span><span>一般媒体 / 第三方</span></div>
+        <div><span class="badge check">待核实</span><span><a href="verification.html">登记待核实清单</a></span></div>
+      </div>
+    </div>
+    <div class="rail-card rail-nav">
+      <a href="../index.html">← 返回知识门户</a>
+      <a href="../atlas.html">案例图谱 →</a>
+      <a href="../index.html?focus=search">全站搜索</a>
+    </div>
+    <a class="to-top" href="#top" data-to-top>↑ 返回顶部</a>
+  </aside>
+</div>
+
+<button class="to-top-float" type="button" id="toTopFloat" aria-label="返回顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/cases-data.js"></script>
+<script src="../assets/reader.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>业务建模与领域模型 — 银行分布式核心系统资料集</title>
+<meta name="description" content="邮储三模型、中信模型驱动、DDD 与 BIAN。">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="page-reader" id="top">
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header light reader-header">
+  <div class="wrap-wide top-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">阅</span><span>银行分布式核心系统资料集<span class="brand-sub">DEEP READER · 文档阅读</span></span></a>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="nav-link" href="../index.html">知识门户</a>
+        <a class="nav-link" href="../atlas.html">案例图谱</a>
+        <a class="nav-link" href="../index.html#map">内容地图</a>
+        <a class="nav-link active" href="../docs/concepts.html">文档阅读</a>
+        <a class="nav-link" href="../docs/readme.html">仓库说明</a>
+    </nav>
+    <div class="tools" aria-label="阅读工具">
+      <button class="menu-btn" type="button" id="menuBtn" aria-label="打开文档目录" aria-expanded="false">目录</button>
+      <span class="label">字号</span>
+      <button type="button" id="fontDown" aria-label="缩小字号">A−</button>
+      <button type="button" id="fontUp" aria-label="放大字号">A+</button>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="打开导航" data-nav-toggle><span></span></button>
+  </div>
+</header>
+
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+<div class="reader-layout">
+  <aside class="sidebar" id="sidebar" aria-label="文档目录">
+    <div class="side-head">
+      <div><p class="side-cap">LIBRARY · 27 篇正文</p><h2>文档目录</h2></div>
+      <button class="side-toggle" type="button" id="toggleAll" aria-label="展开或收起全部分组">展开全部</button>
+    </div>
+    <details class="nav-group"><summary><span><span class="gnum">01</span>全局认知</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="timeline.html" data-doc="timeline"><span>发展时间线</span><span class="en">timeline.md</span></a><a class="side-doc" href="concepts.html" data-doc="concepts"><span>核心概念与工程判断</span><span class="en">concepts.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">02</span>方案与工程</span><span class="gcount">6</span></summary><div class="docs"><a class="side-doc" href="architecture.html" data-doc="architecture"><span>分布式架构</span><span class="en">architecture.md</span></a><a class="side-doc" href="application.html" data-doc="application"><span>应用架构：分布式应用方案</span><span class="en">application.md</span></a><a class="side-doc" href="migration.html" data-doc="migration"><span>迁移工程</span><span class="en">migration.md</span></a><a class="side-doc" href="delivery.html" data-doc="delivery"><span>建设交付实施</span><span class="en">delivery.md</span></a><a class="side-doc" href="security.html" data-doc="security"><span>安全与合规</span><span class="en">security.md</span></a><a class="side-doc" href="testing.html" data-doc="testing"><span>测试与质量保障</span><span class="en">testing.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">03</span>技术组件</span><span class="gcount">3</span></summary><div class="docs"><a class="side-doc" href="databases.html" data-doc="databases"><span>分布式数据库</span><span class="en">databases.md</span></a><a class="side-doc" href="middleware.html" data-doc="middleware"><span>中间件</span><span class="en">middleware.md</span></a><a class="side-doc" href="bigdata.html" data-doc="bigdata"><span>大数据平台</span><span class="en">bigdata.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">04</span>基础设施与运维</span><span class="gcount">4</span></summary><div class="docs"><a class="side-doc" href="infrastructure.html" data-doc="infrastructure"><span>基础设施</span><span class="en">infrastructure.md</span></a><a class="side-doc" href="operations.html" data-doc="operations"><span>稳态运维</span><span class="en">operations.md</span></a><a class="side-doc" href="ecc.html" data-doc="ecc"><span>运维应急体系</span><span class="en">ecc.md</span></a><a class="side-doc" href="xinchuang.html" data-doc="xinchuang"><span>金融信创生态全景</span><span class="en">xinchuang.md</span></a></div></details>
+<details class="nav-group" open><summary><span><span class="gnum">05</span>业务专题教程</span><span class="gcount">7</span></summary><div class="docs"><a class="side-doc active" href="modeling.html" data-doc="modeling"><span>业务建模与领域模型</span><span class="en">modeling.md</span></a><a class="side-doc" href="channels.html" data-doc="channels"><span>渠道与前置</span><span class="en">channels.md</span></a><a class="side-doc" href="accounting.html" data-doc="accounting"><span>账务处理与账户体系</span><span class="en">accounting.md</span></a><a class="side-doc" href="deposits.html" data-doc="deposits"><span>存款业务</span><span class="en">deposits.md</span></a><a class="side-doc" href="loans.html" data-doc="loans"><span>贷款业务</span><span class="en">loans.md</span></a><a class="side-doc" href="credit-card.html" data-doc="credit-card"><span>信用卡核心</span><span class="en">credit-card.md</span></a><a class="side-doc" href="payments-reporting.html" data-doc="payments-reporting"><span>支付清算与监管报送</span><span class="en">payments-reporting.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">06</span>实践、市场与查阅</span><span class="gcount">5</span></summary><div class="docs"><a class="side-doc" href="cases.html" data-doc="cases"><span>银行实践案例</span><span class="en">cases.md</span></a><a class="side-doc" href="vendors.html" data-doc="vendors"><span>厂商与产品</span><span class="en">vendors.md</span></a><a class="side-doc" href="papers.html" data-doc="papers"><span>论文、白皮书与标准</span><span class="en">papers.md</span></a><a class="side-doc" href="resources.html" data-doc="resources"><span>学习资源</span><span class="en">resources.md</span></a><a class="side-doc" href="verification.html" data-doc="verification"><span>待核实与跟踪清单</span><span class="en">verification.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">07</span>仓库说明</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="readme.html" data-doc="readme"><span>仓库说明与索引</span><span class="en">README.md</span></a><a class="side-doc" href="contributing.html" data-doc="contributing"><span>贡献与维护指南</span><span class="en">CONTRIBUTING.md</span></a></div></details>
+    <div class="side-note">
+      <strong>按案例查：</strong><a href="../atlas.html">打开案例图谱 →</a><br>
+      <strong>回首页：</strong><a href="../index.html#map">六组内容地图</a>
+    </div>
+  </aside>
+
+  <article class="reader" id="article" data-doc="modeling">
+    <nav class="crumbs" aria-label="面包屑">
+      <a href="../index.html">首页</a><span>/</span><a href="../index.html#group-business">业务专题教程</a><span>/</span><span class="current">业务建模与领域模型</span>
+    </nav>
+    <div class="doc-meta">
+      <span class="badge primary">知识层</span>
+      <span>modeling.md</span>
+      <span>99 行</span>
+      <span>约 9 分钟</span>
+      <span>资料快照 2026-12-19</span>
+      <a class="meta-link" href="https://github.com/qqeasonchen/distributed-core-banking/blob/main/modeling.md" target="_blank" rel="noopener">在 GitHub 查看源文件 ↗</a>
+    </div>
+    <details class="mobile-toc" id="mobileToc">
+      <summary>本文目录</summary>
+      <div class="mobile-toc-body" id="mobileTocBody"></div>
+    </details>
+    <div class="md-body" id="mdBody">
+<h1 id="业务建模与领域模型">业务建模与领域模型<a class="h-anchor" href="#业务建模与领域模型" aria-label="复制本节链接">#</a></h1>
+<p>分布式核心改造失败的原因，很多不在技术侧，而在业务侧：<strong>领域边界没拆清楚就上微服务</strong>，等于把部门竖井和混乱的调用关系原样固化成分布式网络——服务数量翻了几倍，需求响应时间反而更慢。企业级业务建模要解决的正是这层问题，它是"业务架构 → IT 架构"之间的桥梁：用结构化语言把战略拆成能力、把能力拆成流程与组件、把业务信息抽象成实体，再让模型直接驱动应用设计与代码实现。</p>
+<p>本文按"案例在前、方案在后"整理银行核心的业务建模体系：<strong>邮储（企业级三模型五层级）→ 中信银河（模型驱动研发工艺）→ 四川银行/四川农商（精简版建模）→ DDD 限界上下文 → BIAN 参考架构 → 落地判据与误区</strong>。每节以真实项目或权威披露为据，提炼可复用判据。案例的完整时间线与来源档案见 <a href="cases.html">cases.md</a>；模型落到产品工厂、业会分离、账户体系的具体做法见 <a href="accounting.html">accounting.md</a>；Core Banking 的职能范围见 <a href="concepts.html">concepts.md</a>，本文不复述这些主题。</p>
+<blockquote><p><strong>来源标注约定</strong>同 <a href="cases.html">cases.md</a>：银行/监管机构官方披露与署名文章为一手，权威媒体、厂商方法论文章为权威二手。文中指标为项目披露口径，落地以本行规范为准。</p></blockquote>
+<h2 id="一邮储银行企业级业务建模驱动的瘦核心">一、邮储银行：企业级业务建模驱动的"瘦核心"<a class="h-anchor" href="#一邮储银行企业级业务建模驱动的瘦核心" aria-label="复制本节链接">#</a></h2>
+<p><strong>案例实践（一手 · 银行署名文章）</strong>。邮储银行新一代个人、公司业务核心，是大型银行中<strong>率先同时采用企业级业务建模和分布式微服务架构</strong>的核心系统。做法是用流程模型、产品模型、实体模型三大业务模型构成业务需求，指导系统应用分析与设计。个人核心覆盖个人存款与账户、个人支付结算 2 大业务领域的全量建模，按"解耦—重构—复用"思路组装出近 <strong>5000 个可灵活装配的"积木式零件"</strong>；成效上，465 支柜面交易整合为 336 支，其中 68 支高频交易整合为 9 支组合交易，联机服务从约 2000 支降至约 1100 支（-42%），产品模型不仅覆盖老核心 600 多个产品，还支持快速创新。公司核心完成对公存款及账户、对公支付结算、现金管理 3 大领域建模，形成 130 个活动、400 余个四级任务、4000 余个五级步骤，20 余个基础产品、200 余个实体与 3000 余个实体属性；客户临柜时长缩短 50% 以上，实现 1 天内产品装配上线、7 种产品一键签约。该项目以第一名获 2022 年度人民银行金融科技发展奖一等奖，邮储连续三年获该奖一等奖。（来源：<a href="http://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655565694&amp;idx=3&amp;sn=0e46ba3eb1c60628a5158d0210a08e58&amp;chksm=bc5891cb4beee2ef30576c1f1897b2497d522c7ac8414e1a17494c9f502bd761704ac4e5638a#rd" target="_blank" rel="noopener noreferrer">《金融电子化》· 企业级业务建模在银行核心系统建设中的应用</a>，任力强，2024-10 上半月刊；<a href="https://k.sina.cn/article_7072825535_1a592c0bf001018k54.html" target="_blank" rel="noopener noreferrer">新浪转载</a>；<a href="https://www.psbc.com/cn/gyyc/ycfm/ycdt/202511/t20251127_380341.html" target="_blank" rel="noopener noreferrer">邮储官网：一等奖三连冠</a>）</p>
+<p><strong>方案要点</strong>：</p>
+<ul><li><strong>三模型五层级是主干</strong>。三大模型均自上而下分为五层，要素相互对应、相互关联，保证从流程、产品、数据三个视角观察同一业务运营体系时结论一致——这是"一体化"的技术含义，不是三套各写各的文档。 | 模型 | 一级 | 二级 | 三级 | 四级 | 五级 | |---|---|---|---|---|---| | 流程模型 | 业务领域 | 价值流 | 活动 | 任务 | 步骤 | | 产品模型 | 产品线 | 产品组 | 基础产品 | 产品组件 / 可售产品 | 产品条件 | | 实体/数据模型 | 业务对象 | 业务实体 | 实体属性 | 属性域 | 属性域实例 |</li><li><strong>流程模型的一到三级回答"企业做什么"，三到五级回答"怎么做"</strong>。前者面向端到端客户价值流，后者细到步骤与业务规则——分界线落在三级活动，这是建模深度的调节旋钮。</li><li><strong>产品模型用"基础产品 + 产品组件 + 产品条件"组装</strong>。产品分类与全行产品目录对齐，组件化结构支撑参数配置而非逐个写代码；这正是 <a href="accounting.html">accounting.md</a>「产品工厂与参数化」的模型层输入。邮储口径的可售产品层级与厂商口径的"产品组件/产品条件"层级略有差异，属实施裁剪，不影响方法内核。</li><li><strong>实体模型六步构建</strong>：识别候选实体 → 绘制高阶实体关系图 → 识别业务对象 → 识别实体属性 → 定义域与域实例 → 形成实体关系图。邮储称"实体模型"，厂商方法论多称"数据模型"，两者指同一层。</li><li><strong>模型要沉淀成资产库而非一次性交付物</strong>。邮储把从业务模型到应用组件设计、再到集成开发的全流程贯通，形成语义高度一致的企业级业务架构与 IT 架构资产库——这是"业务模型能持续用"的关键，否则建模成果会在项目结束后失效。</li></ul>
+<h2 id="二中信银行银河项目模型驱动的全工具化研发">二、中信银行银河项目：模型驱动的全工具化研发<a class="h-anchor" href="#二中信银行银河项目模型驱动的全工具化研发" aria-label="复制本节链接">#</a></h2>
+<p><strong>案例实践（一手/权威二手）</strong>。中信银行"银河项目"2025 年投产，覆盖 22 个总行部门及全部境内外分行、子公司，梳理数千项业务痛点，构建流程、实体、产品三类模型，界定 <strong>30 个业务领域、15000 余项五级流程步骤、1300 余项实体、近 300 个可售产品</strong>，构建统一客户视图、标准团队服务、统一授信管理等六大核心能力。真正的差异点在于<strong>首创模型驱动的全工具化研发工艺</strong>：把架构建模工具与低代码可视化编程工具深度整合，用工具约束确保需求、设计、代码三者一致；用可视化模型设计语言完成开发，把应用开发与技术平台解耦——解决的是"模型建完仍走回传统研发老路、久而久之脱离模型"这一行业通病。（来源：<a href="https://gx.people.com.cn/BIG5/n2/2026/0921/c179469-41703353.html" target="_blank" rel="noopener noreferrer">人民网广西：中信银行亮相第 23 届东博会金融展</a>，2026-09；<a href="https://m.toutiao.com/article/7602536878213988864" target="_blank" rel="noopener noreferrer">数字金融创新盘点：中信银行银河项目实践</a>）</p>
+<p><strong>方案要点</strong>：</p>
+<ul><li><strong>判断建模是否落地，看工具链而非文档厚度</strong>。若建模工具与开发工具割裂，模型就只是需求的另一种排版；只有让代码从模型生成或受模型约束，模型才成为真正的架构管控对象。</li><li><strong>应用开发与底层平台解耦</strong>：业务逻辑用模型语言表达，平台升级不迁移业务资产——这在信创替换、技术栈快速迭代的背景下尤其重要，是"一次建模、多次换底座"的前提。</li><li><strong>业技融合靠组织机制兜底</strong>：业务与 IT 共同参与战略解析、需求细化、业务建模全过程，并在"横"（领域）与"竖"（层级）交错执行中按需调整分工。银河项目建立了专业化融合团队与协同管理机制（来源同上）。</li></ul>
+<h2 id="三中小银行的精简版建模四川银行与四川农商">三、中小银行的精简版建模：四川银行与四川农商<a class="h-anchor" href="#三中小银行的精简版建模四川银行与四川农商" aria-label="复制本节链接">#</a></h2>
+<p><strong>案例实践（一手 · 银行官网）</strong>。四川银行由两家城商行合并组建，2022 年启动新一代信息科技工程。它没有照搬国有大行的全量建模，而是<strong>借鉴成熟方法论做精简版建模方案</strong>：按业务领域（71 个）→ 业务组件（116 个）→ 应用组件（292 个）→ 物理系统（197 个）的演化逻辑，沉淀 18 个企业级能力中心；引入企业级架构方法论覆盖业务、应用、技术、数据、安全五层，14 大项目群近 200 套系统，2025-05 完成 134 个系统一次性集中投产"零差错"。（来源：<a href="https://www.scbank.cn/cn/col59/6049787.html" target="_blank" rel="noopener noreferrer">四川银行官网：银行 IT 体系企业级重构</a>；<a href="https://view.inews.qq.com/k/20260508A07DIX00" target="_blank" rel="noopener noreferrer">四川银行新一代工程实践</a>）</p>
+<p><strong>案例实践（一手 · 厂商披露）</strong>。四川农商联合银行新一代分布式核心，采用"企业架构指导 + 业务建模驱动应用设计和微服务开发"，构建流程、数据、产品三大模型，用结构化语言刻画业务本质，并通过工具链做从需求到开发到部署的全过程管理，实现业务架构与技术架构深度融合。（来源：<a href="https://www.gientech.com/detail/1672.html" target="_blank" rel="noopener noreferrer">中电金信官网</a>）</p>
+<p><strong>方案要点</strong>：</p>
+<ul><li><strong>建模范围与深度按行情裁剪，不要"一刀切"</strong>。厂商方法论给出了定制矩阵：横轴为建模领域范围（T 型策略 / 领域先行），纵轴为建模层级（全量级 / 轻量级）；领域越大、层级越深，复杂度与投入越高。中小银行的现实选择多是"领域先行 + 轻量级"，先做关键领域再扩面（来源：<a href="https://www.gientech.com/product/New-Enterprise-Architecture.html" target="_blank" rel="noopener noreferrer">中电金信：业务建模驱动的企业架构转型解决方案</a>，厂商一手）。</li><li><strong>能力建模是"战略 → 能力 → 流程 → 系统"的传导机制</strong>，不是能力清单。六步：战略解析 → 痛点分析 → 聚类业务主题 → 细化业务需求 → 对接业务建模（落到流程模型三级活动、四级任务）→ 确定实施范围。没有这一步，建模容易变成对现状的拍照存档（来源同上）。</li><li><strong>落地成果要能对齐到物理系统</strong>："业务领域 → 业务组件 → 应用组件 → 物理系统"的映射链，是判断建模是否真正指导了 IT 设计的硬指标。</li></ul>
+<h2 id="四ddd从限界上下文到服务拆分">四、DDD：从限界上下文到服务拆分<a class="h-anchor" href="#四ddd从限界上下文到服务拆分" aria-label="复制本节链接">#</a></h2>
+<p><strong>案例实践（权威二手）</strong>。四川银行新一代全栈信创核心系统群的微服务拆分<strong>遵循 DDD 的限界上下文原则</strong>：业务维度水平拆为存款、客户、产品、合约、机构、借记卡、现金与重要物品等服务；技术层级在各领域内垂直拆为联机服务与批量服务；应用架构按"敏前台、厚中台"把存款、借记卡等划入产品服务层，把客户、产品、合约、机构等划入中台能力中心；数据层按客户号 16 取模水平分为 16 个分片库。（来源：<a href="https://www.fintechinchina.com/viewpoints/9555" target="_blank" rel="noopener noreferrer">四川银行：新一代全栈信创核心系统群</a>；<a href="https://c.m.163.com/news/a/L42DJ3OE0552P1Q4.html" target="_blank" rel="noopener noreferrer">网易转载</a>）</p>
+<p><strong>案例实践（权威二手）</strong>。广西农商联合银行基于 DDD 构建分布式微服务与中台化架构，业务服务层按公共运营、对私存款、对公存款、贷款中心、内部账中心、IC 卡中心划为 6 个独立微服务，<strong>各微服务独享数据库</strong>实现业务域隔离，并遵循业会分离把会计核算从核心剥离。（来源：<a href="https://www.fintechinchina.com/cases/9870" target="_blank" rel="noopener noreferrer">金科创新社：广西农商联合银行实践</a>）</p>
+<p><strong>方案要点</strong>：</p>
+<ul><li><strong>用事件风暴找边界，不要从数据库表反推服务</strong>。业务专家列领域事件（客户开户完成、产品上线、额度扣减），技术人员把事件归入聚合，再按聚合关系划分限界上下文——每个上下文是一个候选中台服务。判断两个上下文是否合并的简单判据：<strong>能否用一个明确的领域事件完成通信</strong>；若需频繁同步多个状态，说明聚合边界切错了。</li><li><strong>菱形对称架构是银行 DDD 落地的实用分层</strong>：北向网关（远程服务 + 应用服务，负责契约转换、防领域模型泄露）→ 领域层（实体/值对象/聚合/资源库 + 领域服务）→ 南向网关（端口与适配器，封装外部资源访问）。依赖方向从外向内，保障领域模型稳定。（来源：<a href="https://blog.itpub.net/31547898/viewspace-2995301/" target="_blank" rel="noopener noreferrer">大型商业银行主机架构转型 DDD 实践</a>）</li><li><strong>内核拆分做复用</strong>：限界上下文之间的通用功能（权限检查、状态检查、渠道日志等）封装为构件复用，把"会同时修改、为相同目的修改"的类放在一起，避免重复建设。</li><li><strong>DDD 与业会分离的边界要守住</strong>：中台负责业务流程、交易受理、业务台账；账务（总账、分户账、计息、批处理）留在核心账务系统。中台若顺手把余额表搬过去，就形成双写一致性与资损风险（见 <a href="accounting.html">accounting.md</a>「交易与核算耦合：业会分离」）。</li></ul>
+<h2 id="五bian银行业参考架构的行业标尺">五、BIAN：银行业参考架构的行业标尺<a class="h-anchor" href="#五bian银行业参考架构的行业标尺" aria-label="复制本节链接">#</a></h2>
+<p><strong>背景（一手 · 标准译著）</strong>。BIAN（Banking Industry Architecture Network）是由全球领先银行、技术提供商、顾问与学者组成的非营利组织，定义用于标准化核心银行架构的参考框架。其元模型基于 ISO 20022，完整资产包括服务全景视图（Service Landscape）、业务能力模型、服务域定义、服务操作定义、业务场景定义、语义 API、业务对象模型等；版本从 v4.0（2015）演进到 v11.0（2022）。2024-09 清华大学出版社出版中译本《银行业架构网络 BIAN：全球数字化时代金融服务业框架》。（来源：<a href="https://www.tup.tsinghua.edu.cn/upload/books/yz/104287-01.pdf" target="_blank" rel="noopener noreferrer">清华大学出版社样章 PDF</a>；<a href="https://m.wqxuetang.com/book/3254787" target="_blank" rel="noopener noreferrer">中译本介绍</a>；<a href="https://xuliangjun.blog.csdn.net/article/details/143854965" target="_blank" rel="noopener noreferrer">BIAN 参考架构介绍</a>）</p>
+<p><strong>BIAN 与 DDD 的分工（权威二手 · 译者序）</strong>：BIAN 基于"资产 × 功能模式"把银行有形/无形资产分解到一定粒度，得到能创造价值的服务域；DDD 则从聚合/实体出发结合领域事件划分限界上下文，更适合解决方案（群）架构设计。两者殊途同归——BIAN 服务域与 IBM 业务组件不少重合，但 BIAN 基于统一标准界定，<strong>粒度更一致、更细，更体现 DDD 理念与 MECE 原则</strong>。译者特别指出：银行业已有数十年业务模型积累（如 IBM FSDM 金融服务数据模型的九大概念），不必像探索新世界一样用 DDD 重新识别实体与聚合，可复用成熟数据模型做限界上下文界定。（来源：<a href="https://cloud.tencent.com.cn/developer/article/2526427" target="_blank" rel="noopener noreferrer">《BIAN》译者序</a>）</p>
+<p><strong>方案要点</strong>：</p>
+<ul><li><strong>把 BIAN 当"标尺"，不当"模板"</strong>：用服务全景视图与业务能力模型对标本行能力覆盖度、发现缺口，用服务域/服务操作规范 API 形态，再结合本行实际裁剪落地——直接照搬标准模型会导致与存量系统大规模错位。</li><li><strong>三种方法互补而非互斥</strong>：企业级业务建模解决"战略到业务架构"的传导，DDD 解决"业务到微服务边界"的划分，BIAN 提供"业务能力与接口"的行业基准。选型看本行短板，不必三套全上。</li></ul>
+<h2 id="六落地判据与常见误区">六、落地判据与常见误区<a class="h-anchor" href="#六落地判据与常见误区" aria-label="复制本节链接">#</a></h2>
+<p><strong>判断建模是否有效，看五条硬指标</strong>：</p>
+<ol><li><strong>范围裁剪</strong>：是否按本行规模选择了领域先行 / T 型策略、全量级 / 轻量级，而不是全行一刀切。</li><li><strong>映射完整</strong>：业务领域 → 业务组件 → 应用组件 → 物理系统的映射链是否打通，能否定位每个模型元素落到哪个系统。</li><li><strong>资产可复用</strong>：是否形成企业级架构资产库与统一业务术语，模型能否被后续项目复用，而非项目结束即归档。</li><li><strong>工具约束</strong>：模型是否约束了需求、设计、代码的一致性，是否用可视化语言把应用开发与技术平台解耦。</li><li><strong>业技融合</strong>：业务与 IT 是否共同参与建模全过程，是否有常态化的架构管控与绩效机制。</li></ol>
+<p><strong>常见误区</strong>：</p>
+<ul><li><strong>把建模等同于画流程图</strong>：只产出流程视图，没有产品模型、实体模型与五层级结构，无法指导应用设计。</li><li><strong>建完即弃</strong>：建模成果与研发流程割裂，项目一结束就回归传统需求文档模式——银河项目把这点列为要解决的核心痛点。</li><li><strong>用 DDD 从零重新发现实体</strong>：忽略银行业已有的成熟业务/数据模型，重复造轮子且粒度不一致。</li><li><strong>服务边界照组织架构或数据库表划分</strong>：前者固化部门墙，后者固化数据结构，都不是业务能力边界。</li><li><strong>中台越界碰账务</strong>：把余额、明细、计息搬到中台形成双写，破坏账务不变量（见 <a href="accounting.html">accounting.md</a>）。</li></ul>
+<h2 id="来源与方法索引">来源与方法索引<a class="h-anchor" href="#来源与方法索引" aria-label="复制本节链接">#</a></h2>
+<ul><li>企业级建模：邮储《金融电子化》署名文章（一手）、中电金信解决方案与方法论白皮书（厂商一手）</li><li>模型驱动研发：中信银行银河项目披露（一手/权威二手）</li><li>DDD 落地：四川银行、广西农商核心系统案例（权威二手），大行主机转型 DDD 实践（技术文章）</li><li>BIAN：清华大学出版社中译本与译者序（一手标准文献）</li><li>标准与评估口径：信通院《银行核心系统现代化建设水平度量模型》见 <a href="papers.html">papers.md</a>「行业标准 / 监管文件」；该模型对业务架构与架构成熟度的评估要求，可作为建模成果的外部检验参照</li><li>案例时间线与更多银行实践见 <a href="cases.html">cases.md</a>；开源建模/低代码工具与书单见 <a href="resources.html">resources.md</a></li></ul>
+    </div>
+    <nav class="doc-pager" aria-label="上一篇与下一篇">
+      <a class="pager-card" href="xinchuang.html"><small>← 上一篇</small><strong>金融信创生态全景</strong><span>xinchuang.md</span></a>
+      <a class="pager-card next" href="channels.html"><small>下一篇 →</small><strong>渠道与前置</strong><span>channels.md</span></a>
+    </nav>
+    <div class="article-foot">
+      <span>原创整理内容 CC BY-SA 4.0 · 第三方引用归原作者，仅做要点提炼与来源索引</span>
+      <span>modeling.md · 2026-12-19</span>
+    </div>
+  </article>
+
+  <aside class="rail" aria-label="页内导航与关联">
+    <div class="rail-card">
+      <p class="rail-title">ON THIS PAGE</p>
+      <h3>本文目录</h3>
+      <ul class="toc" id="toc"></ul>
+    </div>
+    <div class="rail-card" id="relatedCard" hidden>
+      <p class="rail-title">RELATED CASES</p>
+      <h3>相关案例</h3>
+      <div class="rel" id="relatedCases"></div>
+    </div>
+    <div class="rail-card">
+      <p class="rail-title">SOURCE LEVELS</p>
+      <h3>证据级别</h3>
+      <div class="legend">
+        <div><span class="badge primary">一手</span><span>官网 / 年报 / 公告</span></div>
+        <div><span class="badge auth">权威二手</span><span>权威媒体 / 研究转述</span></div>
+        <div><span class="badge second">二手</span><span>一般媒体 / 第三方</span></div>
+        <div><span class="badge check">待核实</span><span><a href="verification.html">登记待核实清单</a></span></div>
+      </div>
+    </div>
+    <div class="rail-card rail-nav">
+      <a href="../index.html">← 返回知识门户</a>
+      <a href="../atlas.html">案例图谱 →</a>
+      <a href="../index.html?focus=search">全站搜索</a>
+    </div>
+    <a class="to-top" href="#top" data-to-top>↑ 返回顶部</a>
+  </aside>
+</div>
+
+<button class="to-top-float" type="button" id="toTopFloat" aria-label="返回顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/cases-data.js"></script>
+<script src="../assets/reader.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>案例图谱 — 银行分布式核心系统资料集</title>
+<meta name="description" content="把 41 条机构索引与 3 个国际单列案例放回同一条时间轴，按时期、类型、状态筛选，查看路线、指标、数据库与证据级别。">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="page-atlas" id="top">
+
+<div class="top">
+  <div class="wrap">
+    <header class="site-header dark">
+      <a class="brand" href="index.html"><span class="brand-mark">图</span><span>银行分布式核心系统资料集<span class="brand-sub">CASE ATLAS · 案例图谱</span></span></a>
+      <nav class="site-nav" aria-label="主导航">
+        <a class="nav-link" href="index.html">知识门户</a>
+        <a class="nav-link active" href="atlas.html">案例图谱</a>
+        <a class="nav-link" href="index.html#map">内容地图</a>
+        <a class="nav-link" href="docs/concepts.html">文档阅读</a>
+        <a class="nav-link" href="docs/readme.html">仓库说明</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="打开导航" data-nav-toggle><span></span></button>
+    </header>
+    <div class="hero atlas-hero">
+      <div>
+        <p class="kicker">CASE ATLAS · 2014—2026</p>
+        <h1>案例图谱</h1>
+        <p class="lead">把 41 条机构索引与 3 个国际单列案例放回同一条时间轴。按类型、时期、状态筛选，点开即可看见路线、指标、原文摘录与证据级别。</p>
+      </div>
+      <div class="hero-stats">
+        <div class="hs"><strong>44</strong><span>案例节点</span></div>
+        <div class="hs"><strong>41</strong><span>机构索引条目</span></div>
+        <div class="hs"><strong>2014—2026</strong><span>时间跨度</span></div>
+      </div>
+    </div>
+    <div class="timeline" id="timeline" role="tablist" aria-label="按时期筛选">
+      <button class="tl-btn active" data-period="all" role="tab" aria-selected="true"><span class="range">ALL</span><span class="name">全部时期</span><span class="count" data-count="all"></span></button>
+      <button class="tl-btn" data-period="early" role="tab" aria-selected="false"><span class="range">2014—2018</span><span class="name">政策驱动 + 起步</span><span class="count" data-count="early"></span></button>
+      <button class="tl-btn" data-period="breakthrough" role="tab" aria-selected="false"><span class="range">2019—2021</span><span class="name">核心首例突破</span><span class="count" data-count="breakthrough"></span></button>
+      <button class="tl-btn" data-period="scale" role="tab" aria-selected="false"><span class="range">2022—2024</span><span class="name">规模化推广</span><span class="count" data-count="scale"></span></button>
+      <button class="tl-btn" data-period="finale" role="tab" aria-selected="false"><span class="range">2025—2026</span><span class="name">主机收官 + 在建</span><span class="count" data-count="finale"></span></button>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="controls">
+    <div class="control-row">
+      <div class="chips" id="typeChips" aria-label="按机构类型筛选"></div>
+      <label class="search">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+        <input id="caseSearch" type="search" placeholder="搜索机构、数据库、关键词…" aria-label="搜索案例" autocomplete="off">
+      </label>
+    </div>
+    <div class="status-row">
+      <div class="stage-row">
+        <div class="seg" id="stageSeg" aria-label="按状态筛选">
+          <button class="active" data-stage="all">全部状态</button>
+          <button data-stage="live">已投产</button>
+          <button data-stage="pending">在建 / 观察</button>
+        </div>
+        <button class="reset-inline" type="button" id="clearFilters" hidden>清除全部筛选</button>
+      </div>
+      <span class="result-meta" id="resultMeta" aria-live="polite"></span>
+    </div>
+  </section>
+
+  <div class="atlas-grid">
+    <div class="list-pane">
+      <div class="cards" id="caseCards"></div>
+    </div>
+    <aside class="detail-pane" aria-live="polite">
+      <div class="detail-inner" id="detail"></div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>案例数据摘自 <a href="docs/cases.html">cases.md</a>（截至 2026-12-19）。精选条目附结构化指标，其余条目展示索引要点与原文摘录；完整来源链接见原文档。</span>
+    <span><a href="index.html">知识门户</a> · <a href="docs/verification.html">待核实清单（16 条）</a></span>
+  </div>
+</footer>
+
+<script src="assets/cases-data.js"></script>
+<script src="assets/atlas.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>信用卡核心 — 银行分布式核心系统资料集</title>
+<meta name="description" content="卡账客建模、额度树、单元化与六家股份行对比。">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="page-reader" id="top">
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header light reader-header">
+  <div class="wrap-wide top-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">阅</span><span>银行分布式核心系统资料集<span class="brand-sub">DEEP READER · 文档阅读</span></span></a>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="nav-link" href="../index.html">知识门户</a>
+        <a class="nav-link" href="../atlas.html">案例图谱</a>
+        <a class="nav-link" href="../index.html#map">内容地图</a>
+        <a class="nav-link active" href="../docs/concepts.html">文档阅读</a>
+        <a class="nav-link" href="../docs/readme.html">仓库说明</a>
+    </nav>
+    <div class="tools" aria-label="阅读工具">
+      <button class="menu-btn" type="button" id="menuBtn" aria-label="打开文档目录" aria-expanded="false">目录</button>
+      <span class="label">字号</span>
+      <button type="button" id="fontDown" aria-label="缩小字号">A−</button>
+      <button type="button" id="fontUp" aria-label="放大字号">A+</button>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="打开导航" data-nav-toggle><span></span></button>
+  </div>
+</header>
+
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+<div class="reader-layout">
+  <aside class="sidebar" id="sidebar" aria-label="文档目录">
+    <div class="side-head">
+      <div><p class="side-cap">LIBRARY · 27 篇正文</p><h2>文档目录</h2></div>
+      <button class="side-toggle" type="button" id="toggleAll" aria-label="展开或收起全部分组">展开全部</button>
+    </div>
+    <details class="nav-group"><summary><span><span class="gnum">01</span>全局认知</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="timeline.html" data-doc="timeline"><span>发展时间线</span><span class="en">timeline.md</span></a><a class="side-doc" href="concepts.html" data-doc="concepts"><span>核心概念与工程判断</span><span class="en">concepts.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">02</span>方案与工程</span><span class="gcount">6</span></summary><div class="docs"><a class="side-doc" href="architecture.html" data-doc="architecture"><span>分布式架构</span><span class="en">architecture.md</span></a><a class="side-doc" href="application.html" data-doc="application"><span>应用架构：分布式应用方案</span><span class="en">application.md</span></a><a class="side-doc" href="migration.html" data-doc="migration"><span>迁移工程</span><span class="en">migration.md</span></a><a class="side-doc" href="delivery.html" data-doc="delivery"><span>建设交付实施</span><span class="en">delivery.md</span></a><a class="side-doc" href="security.html" data-doc="security"><span>安全与合规</span><span class="en">security.md</span></a><a class="side-doc" href="testing.html" data-doc="testing"><span>测试与质量保障</span><span class="en">testing.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">03</span>技术组件</span><span class="gcount">3</span></summary><div class="docs"><a class="side-doc" href="databases.html" data-doc="databases"><span>分布式数据库</span><span class="en">databases.md</span></a><a class="side-doc" href="middleware.html" data-doc="middleware"><span>中间件</span><span class="en">middleware.md</span></a><a class="side-doc" href="bigdata.html" data-doc="bigdata"><span>大数据平台</span><span class="en">bigdata.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">04</span>基础设施与运维</span><span class="gcount">4</span></summary><div class="docs"><a class="side-doc" href="infrastructure.html" data-doc="infrastructure"><span>基础设施</span><span class="en">infrastructure.md</span></a><a class="side-doc" href="operations.html" data-doc="operations"><span>稳态运维</span><span class="en">operations.md</span></a><a class="side-doc" href="ecc.html" data-doc="ecc"><span>运维应急体系</span><span class="en">ecc.md</span></a><a class="side-doc" href="xinchuang.html" data-doc="xinchuang"><span>金融信创生态全景</span><span class="en">xinchuang.md</span></a></div></details>
+<details class="nav-group" open><summary><span><span class="gnum">05</span>业务专题教程</span><span class="gcount">7</span></summary><div class="docs"><a class="side-doc" href="modeling.html" data-doc="modeling"><span>业务建模与领域模型</span><span class="en">modeling.md</span></a><a class="side-doc" href="channels.html" data-doc="channels"><span>渠道与前置</span><span class="en">channels.md</span></a><a class="side-doc" href="accounting.html" data-doc="accounting"><span>账务处理与账户体系</span><span class="en">accounting.md</span></a><a class="side-doc" href="deposits.html" data-doc="deposits"><span>存款业务</span><span class="en">deposits.md</span></a><a class="side-doc" href="loans.html" data-doc="loans"><span>贷款业务</span><span class="en">loans.md</span></a><a class="side-doc active" href="credit-card.html" data-doc="credit-card"><span>信用卡核心</span><span class="en">credit-card.md</span></a><a class="side-doc" href="payments-reporting.html" data-doc="payments-reporting"><span>支付清算与监管报送</span><span class="en">payments-reporting.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">06</span>实践、市场与查阅</span><span class="gcount">5</span></summary><div class="docs"><a class="side-doc" href="cases.html" data-doc="cases"><span>银行实践案例</span><span class="en">cases.md</span></a><a class="side-doc" href="vendors.html" data-doc="vendors"><span>厂商与产品</span><span class="en">vendors.md</span></a><a class="side-doc" href="papers.html" data-doc="papers"><span>论文、白皮书与标准</span><span class="en">papers.md</span></a><a class="side-doc" href="resources.html" data-doc="resources"><span>学习资源</span><span class="en">resources.md</span></a><a class="side-doc" href="verification.html" data-doc="verification"><span>待核实与跟踪清单</span><span class="en">verification.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">07</span>仓库说明</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="readme.html" data-doc="readme"><span>仓库说明与索引</span><span class="en">README.md</span></a><a class="side-doc" href="contributing.html" data-doc="contributing"><span>贡献与维护指南</span><span class="en">CONTRIBUTING.md</span></a></div></details>
+    <div class="side-note">
+      <strong>按案例查：</strong><a href="../atlas.html">打开案例图谱 →</a><br>
+      <strong>回首页：</strong><a href="../index.html#map">六组内容地图</a>
+    </div>
+  </aside>
+
+  <article class="reader" id="article" data-doc="credit-card">
+    <nav class="crumbs" aria-label="面包屑">
+      <a href="../index.html">首页</a><span>/</span><a href="../index.html#group-business">业务专题教程</a><span>/</span><span class="current">信用卡核心</span>
+    </nav>
+    <div class="doc-meta">
+      <span class="badge primary">知识层</span>
+      <span>credit-card.md</span>
+      <span>85 行</span>
+      <span>约 6 分钟</span>
+      <span>资料快照 2026-12-19</span>
+      <a class="meta-link" href="https://github.com/qqeasonchen/distributed-core-banking/blob/main/credit-card.md" target="_blank" rel="noopener">在 GitHub 查看源文件 ↗</a>
+    </div>
+    <details class="mobile-toc" id="mobileToc">
+      <summary>本文目录</summary>
+      <div class="mobile-toc-body" id="mobileTocBody"></div>
+    </details>
+    <div class="md-body" id="mdBody">
+<h1 id="信用卡核心业务机制系统架构与银行路径">信用卡核心：业务机制、系统架构与银行路径<a class="h-anchor" href="#信用卡核心业务机制系统架构与银行路径" aria-label="复制本节链接">#</a></h1>
+<blockquote><p><strong>本文定位</strong>：信用卡核心是核心系统中相对独立的一条产品线——它不经营存款，而围绕「授信—发卡—用卡—授权—记账—账单—还款—分期」运转。本文以六家股份制银行的公开实践为证据，先给横向对比，再提炼业务机制与架构判据；完整案例档案（数字、时间线、全部来源）见 <a href="cases.html">cases.md</a>，本文不复述全部档案。</p>
+<p><strong>交叉阅读</strong>：账户体系与账务底座见 <a href="accounting.html">accounting.md</a>；消费分期与贷款账务见 <a href="loans.html">loans.md</a>；分布式数据库选型见 <a href="databases.html">databases.md</a>；单元化与多活设计见 <a href="architecture.html">architecture.md</a>；一致性、补偿与事务模式见 <a href="application.html">application.md</a>。</p>
+<p><strong>来源约定</strong>同 <a href="cases.html">cases.md</a>：银行 / 厂商官方稿件、年报、署名文章为一手；权威媒体、行业案例库转述为权威二手 / 二手。项目数据为行方披露口径，落地以本行规范与监管要求为准。</p></blockquote>
+<h2 id="一信用卡核心与存款--借记卡核心的差异">一、信用卡核心与存款 / 借记卡核心的差异<a class="h-anchor" href="#一信用卡核心与存款--借记卡核心的差异" aria-label="复制本节链接">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>维度</th><th>存款 / 借记卡核心</th><th>信用卡核心</th></tr></thead><tbody><tr><td>资金基础</td><td>客户存入的存款余额</td><td>银行授予的信用额度，先消费后还款</td></tr><tr><td>客户与账户</td><td>客户—账户—卡（凭证）</td><td>「卡—账—客」多边关系，卡、账户、客户可分离</td></tr><tr><td>额度模型</td><td>一般无授信额度</td><td>客户级授信 + 卡片级 + 场景 / 专项 / 临时额度</td></tr><tr><td>时间模型</td><td>7×24 记账、日切、结息</td><td>7×24 授权与入账 + 账单日 / 还款日 / 免息期 / 循环利息</td></tr><tr><td>典型业务</td><td>存取款、转账、代收付、结息</td><td>发卡、授权、消费 / 取现、分期、账单、还款、利息费用、催收、争议</td></tr><tr><td>实时性要求</td><td>联机记账 + 日终批量</td><td>授权毫秒级决策，联机与批量解耦</td></tr></tbody></table></div>
+<p><strong>功能域</strong>：信用卡核心通常覆盖发卡与卡管理、额度管理、授权、交易与账务、账单与分期、客户与卡账关系、争议与差错、利息费用、积分权益、催收核销、报表与监管报送；获客、征信、反欺诈、客服、营销等外围系统通常不在核心内，但会通过接口参与授权与交易链路。</p>
+<h2 id="二六家股份行的路径横向对比">二、六家股份行的路径横向对比<a class="h-anchor" href="#二六家股份行的路径横向对比" aria-label="复制本节链接">#</a></h2>
+<blockquote><p>各行的完整案例（建设周期、关联系统数、测试与演练、来源链接）见 <a href="cases.html">cases.md</a>「股份制银行：整体切换与分层推进（2021—2026）」。本节只保留对架构判断有用的信息。</p></blockquote>
+<div class="table-wrap"><table><thead><tr><th>银行</th><th>投产节点（口径）</th><th>路径与范围</th><th>数据库 / 底座</th><th>关键业务与架构设计</th></tr></thead><tbody><tr><td>中信银行</td><td>2019-10-26 StarCard 投产</td><td>信用卡中心独立的新一代云架构核心；与总行账务核心（2020-05-03）分两条线</td><td>GoldenDB + HBase / ES / Hive 近线集群</td><td>额度树、交易级账户、统一参数管理；单元化 + 灰度发布用于授权模块；1.1 亿账户、授权峰值 4500 TPS、平均响应 36ms、成功率 99.999%</td></tr><tr><td>平安银行</td><td>2020-10-31 A+ 投产</td><td>原 IBM 大型机 Vplus → PC 服务器分布式；DSU 单元化</td><td>TDSQL</td><td>按客户 200 万 / 单元、投产 60 个单元；客户号 / 账号 / 卡号生成唯一客户 ID 做 hash 分片，GNS 存分片、DLS 路由；单元内发卡、用卡、授权、批量自包含；交易级账户、立体化额度、多租户；5 小时 45 分交易不中断切换</td></tr><tr><td>浦发银行</td><td>2024-09 一次性切换</td><td>信用卡核心：主机下移、分布式架构、云原生部署、全栈自主可控四项一次完成</td><td>GoldenDB；两地四中心、容器云</td><td>「事件 + 活动 + 场景」业务架构、九大服务中心、开放式信用卡账户架构、原子级余额管理、额度树、实时统控；86% 需求零代码上线；获 2024 年度金融科技发展奖一等奖</td></tr><tr><td>广发银行</td><td>2024-01-05／06（项目口径 01-05，行方稿件多写 01-06）；2023-03 技术投产</td><td>分布式平台 + GoldenDB；先银行核心（2023-05-03）、后信用卡核心</td><td>GoldenDB；三地两中心</td><td>按发卡、额度、分期、授权、账务、公共 6 大板块重构；单元化故障隔离；1.2 亿+ 信用卡客户、&gt;1 万 TPS 金融交易、&gt;1.5 万 TPS 非金融交易；7×24 实时入账</td></tr><tr><td>民生银行</td><td>2024-05-18</td><td>信用卡新核心，单元化分布式；基于「Tesla」框架拆分业务领域</td><td>自主可控服务器、操作系统与数据库</td><td>交易级子账户、卡账客架构、立体化额度管控、组件化授权全校验；10 万笔/秒、每日数十亿笔；不停机迁移切换</td></tr><tr><td>光大银行</td><td>2024 年全量单轨（分阶段投产）</td><td>原 IBM 主机 + Vision PLUS → 分布式开放平台</td><td>自研 EverDB + GoldenDB</td><td>发卡用卡、核心账务、授权额度等 56 个功能重构；近 70 个关联系统同步；6 个月新老双轨；近千人、三年、两阶段；2026-09 启动 2027—2029 再升级资源池</td></tr></tbody></table></div>
+<p><strong>先分清口径</strong>：股份行的「信用卡核心」和「全行新一代核心」多数是两条工程线。中信 StarCard（2019）与总行账务核心（2020）分开；光大信用卡新核心（2024 全量）与新一代核心业务系统、新柜面（在建）分开；浦发信用卡分布式核心（2024-09）与零售分布式核心（2025-05）也是两条线。读到「某行新核心投产」时，先确认指的是哪条线、覆盖哪些业务。</p>
+<h2 id="三从案例提炼的六条判据">三、从案例提炼的六条判据<a class="h-anchor" href="#三从案例提炼的六条判据" aria-label="复制本节链接">#</a></h2>
+<h3 id="判据一按卡账客建模而不是按卡号建账户">判据一：按「卡—账—客」建模，而不是按卡号建账户<a class="h-anchor" href="#判据一按卡账客建模而不是按卡号建账户" aria-label="复制本节链接">#</a></h3>
+<ul><li><strong>案例证据</strong>：民生「卡账客」架构让卡片与账户多边关联、一卡多功能；浦发采用开放式信用卡账户架构与原子级余额管理，并支持跨卡种保号换卡、附卡与主卡产品解耦；中信、平安均落地交易级账户。</li><li><strong>方案含义</strong>：卡是介质，账户是账务容器，客户是授信与关系主体，三者解耦后，换卡、补卡、附卡、多卡共享额度、销卡不销户等业务才不必围绕卡号硬编码。</li></ul>
+<h3 id="判据二额度是客户级与场景级的额度树">判据二：额度是客户级与场景级的「额度树」<a class="h-anchor" href="#判据二额度是客户级与场景级的额度树" aria-label="复制本节链接">#</a></h3>
+<ul><li><strong>案例证据</strong>：中信基于客户统一授信构建额度树；浦发以额度树实现「额度专景专用」（商户分期场景额度、境外消费专用额度等）并做实时提额；平安做立体化额度管控，授信管控从账户级提升到客户级多层级。</li><li><strong>方案含义</strong>：额度不能只是卡片上的一个数字；核心要给出客户—账户—卡片—场景多级额度结构，并让授权在毫秒级完成统一校验与占用 / 释放。</li></ul>
+<h3 id="判据三单元化是信用卡核心的默认架构">判据三：单元化是信用卡核心的默认架构<a class="h-anchor" href="#判据三单元化是信用卡核心的默认架构" aria-label="复制本节链接">#</a></h3>
+<ul><li><strong>案例证据</strong>：平安按客户维度切分单元（每 200 万客户一个分片，含应用与数据库；投产 60 个单元），单元内自包含发卡、用卡、授权与批量，故障隔离；广发采用单元化故障隔离；浦发采用单元化架构 + 两地四中心；中信将单元化与灰度发布结合，用于授权模块新策略上线与调额、风控模拟。</li><li><strong>方案含义</strong>：单元化同时解决扩展性（按客户水平扩容）、故障隔离（单元内自包含、单元间不互相拖垮）与灰度发布（按单元 / 渠道放量）。具体分片键、单元数量与路由设计见 <a href="architecture.html">architecture.md</a>。</li></ul>
+<h3 id="判据四联机与批量解耦授权与账务解耦">判据四：联机与批量解耦，授权与账务解耦<a class="h-anchor" href="#判据四联机与批量解耦授权与账务解耦" aria-label="复制本节链接">#</a></h3>
+<ul><li><strong>案例证据</strong>：平安 A+ 明确实现联机与批量解耦、交易与账务彻底解耦（数据层隔离），并以可视化分布式调度平台编排 10 万+ 核心账务作业；光大对 56 个功能做重构，把发卡用卡、核心账务、授权额度分别重建；广发按 6 大业务板块拆分。</li><li><strong>方案含义</strong>：授权要求毫秒级、可降级、可限流，账务要求准确、可审计，批量要求吞吐与可重跑；三者耦合在一个进程或一套表里，任何一侧的峰值都会拖垮另一侧。这正是 <a href="accounting.html">accounting.md</a>「业会分离」与 <a href="application.html">application.md</a>「按场景选事务模式」在信用卡业务上的落点。</li></ul>
+<h3 id="判据五产品敏捷靠参数化与组件化不靠改代码">判据五：产品敏捷靠参数化与组件化，不靠改代码<a class="h-anchor" href="#判据五产品敏捷靠参数化与组件化不靠改代码" aria-label="复制本节链接">#</a></h3>
+<ul><li><strong>案例证据</strong>：浦发新核心实现 86% 需求「零代码」上线（可视化参数配置 + 预制组件）；中信搭建统一参数管理平台，基本实现按周「零感知」产品发布；光大把功能重构为可配置组件；广发按板块解耦。</li><li><strong>方案含义</strong>：信用卡的产品更新（权益、分期、额度策略、活动规则）频率远高于存款 / 贷款；如果每次变化都要改核心代码，版本节奏与投产风险都会失控。参数化的边界与模型输入见 <a href="accounting.html">accounting.md</a>「产品工厂与参数化」与 <a href="modeling.html">modeling.md</a>。</li></ul>
+<h3 id="判据六切换工艺决定风险大小而不是一次性-vs-分批本身">判据六：切换工艺决定风险大小，而不是「一次性 vs 分批」本身<a class="h-anchor" href="#判据六切换工艺决定风险大小而不是一次性-vs-分批本身" aria-label="复制本节链接">#</a></h3>
+<ul><li><strong>案例证据</strong>：平安用网关接管技术在 5 小时 45 分内完成交易不中断切换（部分查询与分期业务受影响）；光大用 6 个月新老双轨；民生强调不停机迁移；浦发一次性完成四项架构转型；中信按周零感知发布、分阶段推进。这些路线的共同点是：充分的测试与演练、可回退、逐层放量。</li><li><strong>方案含义</strong>：切换方式要与业务连续性目标匹配；一次性切换并非不可行，但必须用多轮演练、流量回放、双轨比对、网关接管 / 灰度切流和回退预案把风险拆开。完整切换方法见 <a href="migration.html">migration.md</a>，回放与演练见 <a href="testing.html">testing.md</a>。</li></ul>
+<p><strong>补充判断</strong>：信用卡核心不是「一投了之」。光大在 2024 年全量切换后，2026-09 又启动 2027—2029 的信用卡核心领域开发资源池，属于已投产系统的下一轮升级——这与全行核心「投产后继续演进」的规律一致。</p>
+<h2 id="四常见误读">四、常见误读<a class="h-anchor" href="#四常见误读" aria-label="复制本节链接">#</a></h2>
+<ul><li><strong>把「信用卡核心」当成「信用卡全部系统」</strong>：核心只覆盖发卡、额度、授权、账务、账单等交易与账务主干；获客、征信、反欺诈、客服、营销、催收等多为外围或独立系统。</li><li><strong>把「账户数」当成「发卡量」</strong>：公开披露的「承载 1.1 亿账户」「1.2 亿信用卡客户」与「累计发卡量」不是同一口径；设计支撑能力也不等于当前实际规模。</li><li><strong>把「某行新一代核心」都理解为信用卡核心</strong>：多数股份行的信用卡核心与全行核心分线建设，必须按具体工程确认范围（见上文口径提示）。</li><li><strong>把厂商「首个 / 首家」表述直接当行业结论</strong>：这类表述常带厂商口径，引用时需注明。</li></ul>
+<h2 id="五来源">五、来源<a class="h-anchor" href="#五来源" aria-label="复制本节链接">#</a></h2>
+<ul><li>中信银行：<a href="https://www.citicbank.com/about/companynews/banknew/message/201911/t20191113_82668.html" target="_blank" rel="noopener noreferrer">StarCard 上线稿件（2019-11-13）</a>（一手）· <a href="https://www.cioage.com/article/632865.html" target="_blank" rel="noopener noreferrer">StarCard 上线一周年</a> · <a href="https://www.ccidnet.com/2020/0828/10540868.shtml" target="_blank" rel="noopener noreferrer">赛迪网（2020-08-28）</a>（二手）。</li><li>平安银行：<a href="https://bank.pingan.com/about/news/1604971712871.shtml" target="_blank" rel="noopener noreferrer">A+ 新核心上线（2020-10-31）</a>（一手）· <a href="https://www.financialnews.com.cn/yh/sd/202112/t20211230_236535.html" target="_blank" rel="noopener noreferrer">金融新闻网（2021-12-30）</a> · <a href="https://fintechinchina.com/cases/4235" target="_blank" rel="noopener noreferrer">金科创新社·A+ 自主化建设</a> · <a href="https://modb.pro/db/135536" target="_blank" rel="noopener noreferrer">墨天轮·单元化运维实践</a>（二手 / 项目分享）。</li><li>浦发银行：<a href="https://www.163.com/dy/article/JLF5K1JC05520IZ3.html" target="_blank" rel="noopener noreferrer">陈海宁《主机上云｜自主可控的信用卡分布式架构核心系统建设实践》</a>（一手署名）· <a href="https://www.163.com/dy/article/KF9I69QH05568W0A.html" target="_blank" rel="noopener noreferrer">浦发获 2024 年度金融科技发展奖一等奖</a> · <a href="https://www.163.com/dy/article/KFU5DG0G05568W0A.html" target="_blank" rel="noopener noreferrer">浦发信用卡场景化能力报道</a>（二手）。</li><li>广发银行：<a href="https://www.cgbchina.com.cn/Info/26853861" target="_blank" rel="noopener noreferrer">广发银行官网（2023-06-21）</a> · <a href="https://www.news.cn/money/20240124/15fbc3ae4e664acb864b6041c11f1f44/c.html" target="_blank" rel="noopener noreferrer">新华网（2024-01-24）</a>（一手 / 权威二手）。</li><li>民生银行：<a href="https://www.financialnews.com.cn/2024-05/18/content_292869.html" target="_blank" rel="noopener noreferrer">中国金融新闻网（2024-05-18）</a> · <a href="https://rss.jingjiribao.cn/static/detail.jsp?id=524785" target="_blank" rel="noopener noreferrer">经济日报（2024-05）</a> · <a href="https://finance.sina.com.cn/stock/relnews/hk/2025-04-23/doc-ineucyiq6735265.shtml" target="_blank" rel="noopener noreferrer">《金融科技驱动下的信用卡核心系统建设》（2025-04-23）</a>。</li><li>光大银行：<a href="https://cj.sina.com.cn/articles/view/7072825535/1a592c0bf001019g6i" target="_blank" rel="noopener noreferrer">杨兵兵《新一代信用卡综合业务管理系统强基筑心之旅》</a>（一手）· <a href="https://www.fintechinchina.com/solutions/8234" target="_blank" rel="noopener noreferrer">金科创新社·史晨阳（2024）</a>。</li></ul>
+    </div>
+    <nav class="doc-pager" aria-label="上一篇与下一篇">
+      <a class="pager-card" href="loans.html"><small>← 上一篇</small><strong>贷款业务</strong><span>loans.md</span></a>
+      <a class="pager-card next" href="payments-reporting.html"><small>下一篇 →</small><strong>支付清算与监管报送</strong><span>payments-reporting.md</span></a>
+    </nav>
+    <div class="article-foot">
+      <span>原创整理内容 CC BY-SA 4.0 · 第三方引用归原作者，仅做要点提炼与来源索引</span>
+      <span>credit-card.md · 2026-12-19</span>
+    </div>
+  </article>
+
+  <aside class="rail" aria-label="页内导航与关联">
+    <div class="rail-card">
+      <p class="rail-title">ON THIS PAGE</p>
+      <h3>本文目录</h3>
+      <ul class="toc" id="toc"></ul>
+    </div>
+    <div class="rail-card" id="relatedCard" hidden>
+      <p class="rail-title">RELATED CASES</p>
+      <h3>相关案例</h3>
+      <div class="rel" id="relatedCases"></div>
+    </div>
+    <div class="rail-card">
+      <p class="rail-title">SOURCE LEVELS</p>
+      <h3>证据级别</h3>
+      <div class="legend">
+        <div><span class="badge primary">一手</span><span>官网 / 年报 / 公告</span></div>
+        <div><span class="badge auth">权威二手</span><span>权威媒体 / 研究转述</span></div>
+        <div><span class="badge second">二手</span><span>一般媒体 / 第三方</span></div>
+        <div><span class="badge check">待核实</span><span><a href="verification.html">登记待核实清单</a></span></div>
+      </div>
+    </div>
+    <div class="rail-card rail-nav">
+      <a href="../index.html">← 返回知识门户</a>
+      <a href="../atlas.html">案例图谱 →</a>
+      <a href="../index.html?focus=search">全站搜索</a>
+    </div>
+    <a class="to-top" href="#top" data-to-top>↑ 返回顶部</a>
+  </aside>
+</div>
+
+<button class="to-top-float" type="button" id="toTopFloat" aria-label="返回顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/cases-data.js"></script>
+<script src="../assets/reader.js"></script>
+</body>
+</html>

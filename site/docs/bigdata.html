@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大数据平台 — 银行分布式核心系统资料集</title>
+<meta name="description" content="金融级数据平台自建、Linkis 与生产 / 探索双集群。">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="page-reader" id="top">
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header light reader-header">
+  <div class="wrap-wide top-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">阅</span><span>银行分布式核心系统资料集<span class="brand-sub">DEEP READER · 文档阅读</span></span></a>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="nav-link" href="../index.html">知识门户</a>
+        <a class="nav-link" href="../atlas.html">案例图谱</a>
+        <a class="nav-link" href="../index.html#map">内容地图</a>
+        <a class="nav-link active" href="../docs/concepts.html">文档阅读</a>
+        <a class="nav-link" href="../docs/readme.html">仓库说明</a>
+    </nav>
+    <div class="tools" aria-label="阅读工具">
+      <button class="menu-btn" type="button" id="menuBtn" aria-label="打开文档目录" aria-expanded="false">目录</button>
+      <span class="label">字号</span>
+      <button type="button" id="fontDown" aria-label="缩小字号">A−</button>
+      <button type="button" id="fontUp" aria-label="放大字号">A+</button>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="打开导航" data-nav-toggle><span></span></button>
+  </div>
+</header>
+
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+<div class="reader-layout">
+  <aside class="sidebar" id="sidebar" aria-label="文档目录">
+    <div class="side-head">
+      <div><p class="side-cap">LIBRARY · 27 篇正文</p><h2>文档目录</h2></div>
+      <button class="side-toggle" type="button" id="toggleAll" aria-label="展开或收起全部分组">展开全部</button>
+    </div>
+    <details class="nav-group"><summary><span><span class="gnum">01</span>全局认知</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="timeline.html" data-doc="timeline"><span>发展时间线</span><span class="en">timeline.md</span></a><a class="side-doc" href="concepts.html" data-doc="concepts"><span>核心概念与工程判断</span><span class="en">concepts.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">02</span>方案与工程</span><span class="gcount">6</span></summary><div class="docs"><a class="side-doc" href="architecture.html" data-doc="architecture"><span>分布式架构</span><span class="en">architecture.md</span></a><a class="side-doc" href="application.html" data-doc="application"><span>应用架构：分布式应用方案</span><span class="en">application.md</span></a><a class="side-doc" href="migration.html" data-doc="migration"><span>迁移工程</span><span class="en">migration.md</span></a><a class="side-doc" href="delivery.html" data-doc="delivery"><span>建设交付实施</span><span class="en">delivery.md</span></a><a class="side-doc" href="security.html" data-doc="security"><span>安全与合规</span><span class="en">security.md</span></a><a class="side-doc" href="testing.html" data-doc="testing"><span>测试与质量保障</span><span class="en">testing.md</span></a></div></details>
+<details class="nav-group" open><summary><span><span class="gnum">03</span>技术组件</span><span class="gcount">3</span></summary><div class="docs"><a class="side-doc" href="databases.html" data-doc="databases"><span>分布式数据库</span><span class="en">databases.md</span></a><a class="side-doc" href="middleware.html" data-doc="middleware"><span>中间件</span><span class="en">middleware.md</span></a><a class="side-doc active" href="bigdata.html" data-doc="bigdata"><span>大数据平台</span><span class="en">bigdata.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">04</span>基础设施与运维</span><span class="gcount">4</span></summary><div class="docs"><a class="side-doc" href="infrastructure.html" data-doc="infrastructure"><span>基础设施</span><span class="en">infrastructure.md</span></a><a class="side-doc" href="operations.html" data-doc="operations"><span>稳态运维</span><span class="en">operations.md</span></a><a class="side-doc" href="ecc.html" data-doc="ecc"><span>运维应急体系</span><span class="en">ecc.md</span></a><a class="side-doc" href="xinchuang.html" data-doc="xinchuang"><span>金融信创生态全景</span><span class="en">xinchuang.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">05</span>业务专题教程</span><span class="gcount">7</span></summary><div class="docs"><a class="side-doc" href="modeling.html" data-doc="modeling"><span>业务建模与领域模型</span><span class="en">modeling.md</span></a><a class="side-doc" href="channels.html" data-doc="channels"><span>渠道与前置</span><span class="en">channels.md</span></a><a class="side-doc" href="accounting.html" data-doc="accounting"><span>账务处理与账户体系</span><span class="en">accounting.md</span></a><a class="side-doc" href="deposits.html" data-doc="deposits"><span>存款业务</span><span class="en">deposits.md</span></a><a class="side-doc" href="loans.html" data-doc="loans"><span>贷款业务</span><span class="en">loans.md</span></a><a class="side-doc" href="credit-card.html" data-doc="credit-card"><span>信用卡核心</span><span class="en">credit-card.md</span></a><a class="side-doc" href="payments-reporting.html" data-doc="payments-reporting"><span>支付清算与监管报送</span><span class="en">payments-reporting.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">06</span>实践、市场与查阅</span><span class="gcount">5</span></summary><div class="docs"><a class="side-doc" href="cases.html" data-doc="cases"><span>银行实践案例</span><span class="en">cases.md</span></a><a class="side-doc" href="vendors.html" data-doc="vendors"><span>厂商与产品</span><span class="en">vendors.md</span></a><a class="side-doc" href="papers.html" data-doc="papers"><span>论文、白皮书与标准</span><span class="en">papers.md</span></a><a class="side-doc" href="resources.html" data-doc="resources"><span>学习资源</span><span class="en">resources.md</span></a><a class="side-doc" href="verification.html" data-doc="verification"><span>待核实与跟踪清单</span><span class="en">verification.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">07</span>仓库说明</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="readme.html" data-doc="readme"><span>仓库说明与索引</span><span class="en">README.md</span></a><a class="side-doc" href="contributing.html" data-doc="contributing"><span>贡献与维护指南</span><span class="en">CONTRIBUTING.md</span></a></div></details>
+    <div class="side-note">
+      <strong>按案例查：</strong><a href="../atlas.html">打开案例图谱 →</a><br>
+      <strong>回首页：</strong><a href="../index.html#map">六组内容地图</a>
+    </div>
+  </aside>
+
+  <article class="reader" id="article" data-doc="bigdata">
+    <nav class="crumbs" aria-label="面包屑">
+      <a href="../index.html">首页</a><span>/</span><a href="../index.html#group-components">技术组件</a><span>/</span><span class="current">大数据平台</span>
+    </nav>
+    <div class="doc-meta">
+      <span class="badge second">资料层</span>
+      <span>bigdata.md</span>
+      <span>85 行</span>
+      <span>约 7 分钟</span>
+      <span>资料快照 2026-12-19</span>
+      <a class="meta-link" href="https://github.com/qqeasonchen/distributed-core-banking/blob/main/bigdata.md" target="_blank" rel="noopener">在 GitHub 查看源文件 ↗</a>
+    </div>
+    <details class="mobile-toc" id="mobileToc">
+      <summary>本文目录</summary>
+      <div class="mobile-toc-body" id="mobileTocBody"></div>
+    </details>
+    <div class="md-body" id="mdBody">
+<h1 id="大数据平台big-data">大数据平台（Big Data）<a class="h-anchor" href="#大数据平台big-data" aria-label="复制本节链接">#</a></h1>
+<p>银行分布式核心系统的<strong>分析侧底座</strong>：把分散在各分片、各业务系统的数据汇总起来，支撑全量报表、风控、反欺诈、画像、监管报送与批量核算。交易核心解决"每一笔账号准确"，大数据平台解决"全量数据如何入、如何算、如何出"。微众银行在这一层的技术体系是 <strong>BDP（Big Data Platform）/ WeDataSphere</strong>，与交易侧的分布式核心并行演进、同样坚持自主可控。本文两篇均为微众银行基础科技团队的一手署名文章，来源标注约定同 <a href="cases.html">cases.md</a>。监管报送体系与数据治理的专题整理见 <a href="payments-reporting.html">payments-reporting.md</a>。</p>
+<blockquote><p>名称辨析：architecture.md 中"DMZ / ECN / BDP 等外联区域也按 DCN 管理"里的 BDP 指外联区域之一；本文的 BDP 是大数据平台（Big Data Platform）的系统名称，二者同名不同指。Linkis 的开源共建背景见 <a href="architecture.html">architecture.md</a>，开源项目索引见 <a href="resources.html">resources.md</a>，批量核算迁到 TiDB 后结果仍送大数据平台见 <a href="databases.html">databases.md</a>。本文聚焦大数据平台自身的建设逻辑，不复述上层架构与数据库选型。</p></blockquote>
+<h2 id="为什么必须自建金融级大数据平台的起点2018">为什么必须自建：金融级大数据平台的起点（2018）<a class="h-anchor" href="#为什么必须自建金融级大数据平台的起点2018" aria-label="复制本节链接">#</a></h2>
+<p><strong>案例实践</strong>。传统银行基于 TeraData、GreenPlum、SAS 等平台做数据仓库与分析型应用，但 License 昂贵、无法面对海量数据，且商业软件各自封闭形成数据孤岛，平台间要靠导入导出打通。微众作为全线业务依赖线上渠道的互联网银行——数据主导的风控策略、客户画像、泛智能客服、区块链全量存储节点都建立在数据之上——要求平台必须：支持海量数据、一站式的数据存储与用户体验、符合金融级可靠性与安全性、自主可控、低成本。</p>
+<p>由此必须先解决四个核心问题：</p>
+<div class="table-wrap"><table><thead><tr><th>核心问题</th><th>为什么难</th></tr></thead><tbody><tr><td>全量核心清单报表的统计</td><td>分布式核心里单个数据库只有部分客户数据，且没有中间件能拆分 SQL 一次性汇总；监管报送、会计日报、头寸管理、转移定价都要在平台层完成</td></tr><tr><td>数据存储的统一</td><td>多平台各自留一份客户信息造成冗余，反复 ETL 既占存储又易致数据不一致；还要同时解决权限控制、主备与异地灾备、探索与生产数据隔离</td></tr><tr><td>计算运行与资源调度统一</td><td>开源生态碎片化，各组件只解决存储计算本身，权限、跨组件调度、自定义变量函数、运行上下文、部署方式彼此独立；不统一入口就会集群争抢、各团队重复造轮子</td></tr><tr><td>管理与运维统一</td><td>平台不只跑数据仓库，还承载大量生产批量业务、系统耦合复杂；原生的命令行运维监控满足不了银行高可用要求，需要与 ITIL 集成的统一运维平台</td></tr></tbody></table></div>
+<p><strong>认知框架</strong>。微众把大数据抽象成"入—算—出"：数据怎么传进来与存储、怎么计算处理、怎么输出应用展示——逻辑与传统数据平台一致，只是数据规模与复杂度变了。Google 的 GFS / MapReduce / Bigtable 三篇论文确立了分布式并行计算存储的技术基石：用海量普通 PC 服务器协同完成单机无法承载的任务。大数据的 4V——Volume（大量）、Velocity（高速）、Variety（多样）、Veracity（真实性）——处理能力越强，越可能获得第五个 V：Value。传统"关系型数据库 + 小型机 + SAN"面对高速增长的数据扩展瓶颈明显；按数据量、CPU 核数收费的商业数据集市方案等于让用户先把大数据变成小数据再算，解决不了互联网时代的场景。</p>
+<p><strong>工程要点</strong>：开源组件"什么都有"不等于拿来即用——每个组件在安全、易用、可靠、可管理上都有缺陷，版本本身还有大量 Bug。平台团队的价值正在于：在开源组件上做加法、修复与集成，把大数据平台做成金融级（高可用、权限分离、数据安全、业务场景支持），把原本跑在小型机上的金融数据应用迁到自主平台。</p>
+<p>来源：<a href="https://mp.weixin.qq.com/s/XjZfyjgrRujWN4bpAh-Sxw" target="_blank" rel="noopener noreferrer">基础科技大揭密（一）：大数据平台</a>（微信公众号 TCTP，2018-05，作者 sargentdi，一手）。</p>
+<h2 id="wedatasphere-套件统一入口与一站式开发2020">WeDataSphere 套件：统一入口与一站式开发（2020）<a class="h-anchor" href="#wedatasphere-套件统一入口与一站式开发2020" aria-label="复制本节链接">#</a></h2>
+<p><strong>案例实践</strong>。开业后六年反复迭代，微众形成大数据生态套件平台 <strong>WeDataSphere</strong>，所有计算与存储引擎统一、上层应用开发工具全部自研。整个体系先在 2018 年的分享中呈现为 BDP 的"基础平台 + 功能平台"两层架构，后续逐步沉淀为可输出的套件。</p>
+<p><strong>基础平台与功能平台的分层</strong>：</p>
+<div class="table-wrap"><table><thead><tr><th>层次</th><th>构成</th><th>定位</th></tr></thead><tbody><tr><td>基础平台</td><td>数据接入、数据分发、计算、存储四层</td><td>关注底层数据传输、计算、存储能力；基于 Apache 开源组件，在开源版本上小范围做加法与 Bug 修复，保持对社区版本升级的透明兼容</td></tr><tr><td>功能平台</td><td>平台工具、数据工具、应用工具三层</td><td>以自研为主结合开源实践，满足用户功能需求：类 SAS 图形化 IDE 解决 SAS 在数据量大、依赖硬件上的瓶颈；自研批量脱敏保护分析环境数据；WeDataMap 解决数据地图与血缘关系（数据治理核心一环）；跨集群准实时 Transport 支持多集群备份与同步</td></tr></tbody></table></div>
+<p><strong>统一计算入口 Linkis</strong>。众多计算客户端面前，微众自研大数据领域计算平台中间件 Linkis，隔离底层存储计算引擎与应用客户端，统一解决权限管控、多租户隔离、多引擎支持、计算资源弹性扩缩容，并打通不同客户端间的数据交互与批量依赖。缺少这一中间层，工具与基础引擎之间会形成网状结构，接入越多越难运维治理，也无法复用开发成果。这与服务侧用 Proxy/Sidecar 收敛非功能逻辑是同一类解题思路（见 <a href="middleware.html">middleware.md</a>）。</p>
+<p><strong>一站式数据开发工具 DataSphereStudio</strong>。典型数据流：Exchangis 抽取原始数据入平台 → Maskis 按金融要求脱敏（探索平台脱敏、生产平台不脱敏）→ Scriptis 做数据应用开发与部署 → Prophecis 调用机器学习算法 → Qualitis 做数据质量校验 → Visualis 生成图表展示；跨工具与计算组件的调度由 Schedulis 统一完成，任务可监控、可视化。平台对每个组件提供 API，便于在此基础上构建垂直应用（如用户行为可视化工具 WeBoard、数据中台应用）；一个平台同时支撑生产型与探索型应用。</p>
+<p><strong>双集群与运维</strong>：生产集群 <strong>BDP</strong> 承载所有生产离线与实时业务，探索分析集群 <strong>BDAP</strong> 承载手工分析脚本与灵活调整，两集群间用自研 Transportis 同步数据，生产集群的异地灾备集群也经 Transportis 做异地增量同步，保证数据存储统一一致。运维管理集成在 Managis，统一纳管底层、工具与自研组件，汇总监控、集成集群部署扩缩容与自动化故障处置，并对高危运维操作做管控——面对几千台服务器，集成化、自动化的统一运维是必需，管控高危操作也是降低科技操作风险的重要手段。</p>
+<p><strong>业务覆盖与规模</strong>：已完全支撑生产型数据应用（离线风控分析、实时反欺诈、交易查询、运营查询、批量对账、监管报送）与数据仓库类应用（经营分析、客户画像、模型训练）；兼容风险人员熟悉的 SAS 使用习惯、自研 QuickML 切换其场景并提供更丰富算法，彻底摆脱对国外商业数据处理平台的依赖，分析建模能力较原商业平台高出上百倍。整套平台支撑每日 60T 数据增长、40 万数据任务处理。从 2019 年起将成熟组件开源——Linkis、DataSphereStudio、Qualitis、Scriptis、Visualis、Exchangis——试用企业超 400 家、投产 20 余家，覆盖互联网、金融、通信等行业。</p>
+<p>来源：<a href="https://mp.weixin.qq.com/s/xHJOyDbv7uFlZnxjWZ64ZQ" target="_blank" rel="noopener noreferrer">微众银行的大数据平台建设方案</a>（微信公众号 TCTP，2020-09，作者道乘和风，一手）。</p>
+<h2 id="数据脱敏分类分级与脱敏方法2019">数据脱敏：分类分级与脱敏方法（2019）<a class="h-anchor" href="#数据脱敏分类分级与脱敏方法2019" aria-label="复制本节链接">#</a></h2>
+<blockquote><p>WeDataSphere 一节提到自研 Maskis 做批量脱敏（探索平台脱敏、生产平台不脱敏），本节展开脱敏的方法论——分类分级、保特征要求与常见脱敏手段，是数据治理在"数据使用"环节的核心一环。</p></blockquote>
+<p>来源：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484257&amp;idx=1&amp;sn=b3cd47d85447629fc896420b5ef72555" target="_blank" rel="noopener noreferrer">银行核心系统之数据脱敏（2019-04-30）</a></p>
+<ul><li>数据脱敏（Data Masking/漂白/去隐私化/变形）按规则变形敏感信息，在开发测试等非生产与外包环境安全使用真实数据集；好处是增加可管理性、泄露可追溯、风险可控；背景是 2009《商业银行信息科技风险管理指引》与 2017《网络安全法》。</li><li>四类典型场景：权限控制（按角色查询征信/营销名单/反洗钱）、数据传播（给外包与合作机构）、流程管理（生产查询提取）、数据使用（研发测试；密码等业务连续性数据由测试/业务组提供白名单不脱敏）。</li><li>脱敏后须保四点特征：保持原有数据特征（身份证 17 位本体码+1 校验码，脱敏后仍须符合校验规则）、数据间一致性（出生年月与身份证内出生日期一致，ECIF/ODS/CRM 与核心一致）、业务规则关联性（主外键关联，证件号脱敏后同步刷新账号证件号对账表）、多次脱敏一致性。</li><li>现状调研：仅 44% 中小城商行有脱敏制度、25% 分类分级、12% 操作流程、8% 流程化自动化可监控审计；76% 靠手工脱敏、16% 手工造数、仅 8% 用专业工具。</li><li>实施六步：组织架构（决策/管理/执行/审计四类）、分类分级（机密/内部/公开，业务/系统运行支撑/网络配置管理数据）、数据申请使用策略、授权审批策略、高效脱敏策略、脱敏后装载使用（到期销毁）。</li><li>常见方法：替换（X/0/哈，易破解）、重排（易破解）、加密、截断（保模糊但不友好）、掩码（如 0****5，保长度与可辨识）、造数（随机生成符合校验规则的身份证；港澳证件须先按香港规则校验再按澳门）、日期偏移取整（降精度）；转换程序用数据字典搜表清单，新增表字段无需改程序，外围表与 ODS 历史数据也要脱敏。</li></ul>
+<h2 id="报表效率优化birt-与存储过程2018">报表效率优化：birt 与存储过程（2018）<a class="h-anchor" href="#报表效率优化birt-与存储过程2018" aria-label="复制本节链接">#</a></h2>
+<blockquote><p>大数据平台的价值最终要通过报表/查询"出"给用户；本节聚焦报表层的性能优化——把逻辑从 birt 移到存储过程、避免逐行函数调用与滥用 distinct，是分析侧落地时的高频问题。</p></blockquote>
+<p>来源：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247483942&amp;idx=1&amp;sn=2e3614556de4a6aac2e794d09d21af3b" target="_blank" rel="noopener noreferrer">报表效率问题优化（2018-04-18）</a></p>
+<ul><li>业务逻辑不要在 birt 中直接处理，应写入存储过程、处理结果落数据库表，birt 只负责从表查询。</li><li>存储过程中尽量别用公共自定义函数（如取会计日），否则几十万数据每条都调用一次导致性能骤降，应在过程内定义变量调用一次。</li><li>关联条件别用 substr/left/right 等函数（每条记录都截取一次、效率低）。</li><li>少用 distinct，去重用分组或开窗等替代。</li><li>逻辑过于复杂时可在存储过程中定义临时表分阶段加工。</li></ul>
+<h2 id="外部案例信用卡准实时数仓光大银行">外部案例：信用卡准实时数仓（光大银行）<a class="h-anchor" href="#外部案例信用卡准实时数仓光大银行" aria-label="复制本节链接">#</a></h2>
+<blockquote><p>本节由 <a href="cases.html">cases.md</a> 迁入——数仓与湖仓一体属分析侧平台，不是核心改造案例。原条目无一手来源链接，此处保留事实并标注待核实。</p></blockquote>
+<ul><li>光大银行信用卡中心建设<strong>准实时数仓</strong>，采用 Flink + Paimon 湖仓一体架构（来源缺原始链接，待核实）。</li><li>通用参考：Flink / 湖仓一体的 EOD 与批处理改造案例见 <a href="resources.html">resources.md</a>「架构专题资料 / 日终批处理改造」。</li></ul>
+<h2 id="提炼可复用的工程判断">提炼：可复用的工程判断<a class="h-anchor" href="#提炼可复用的工程判断" aria-label="复制本节链接">#</a></h2>
+<ul><li><strong>分布式核心必须配套全量汇总层</strong>：数据分片后单库只有局部客户数据，全量报表与监管报送无法靠核心自身完成；大数据平台不是"可选的分析系统"，而是分布式核心的必备配套。</li><li><strong>"四个统一"是平台化的主线</strong>：存储统一、计算入口统一、调度统一、运维统一——少一层统一就多一层数据孤岛或网状依赖。统一入口的中间件（Linkis）是把平台从"组件堆砌"变成"可用产品"的关键。</li><li><strong>生产与探索分离、但数据底层统一</strong>：两个集群各司其职，靠同步与异地增量保证一致性；脱敏策略按环境区别对待（探索脱敏、生产不脱敏），兼顾数据价值与安全。</li><li><strong>金融级是工程增量，不是开源默认值</strong>：权限、多租户、数据安全、ITIL 运维、高危操作管控，都是原生开源组件不提供、金融机构必须自建的部分——这正是自建平台团队的存在理由。</li><li><strong>自主可控的可行路径</strong>：依托开源社区、在开源版本上做小范围加法与 Bug 修复、保持对社区升级的透明兼容，同时掌握核心源码——既替换 SAS/TeraData 的 License 与规模上限，又不脱离社区演进。</li></ul>
+    </div>
+    <nav class="doc-pager" aria-label="上一篇与下一篇">
+      <a class="pager-card" href="middleware.html"><small>← 上一篇</small><strong>中间件</strong><span>middleware.md</span></a>
+      <a class="pager-card next" href="infrastructure.html"><small>下一篇 →</small><strong>基础设施</strong><span>infrastructure.md</span></a>
+    </nav>
+    <div class="article-foot">
+      <span>原创整理内容 CC BY-SA 4.0 · 第三方引用归原作者，仅做要点提炼与来源索引</span>
+      <span>bigdata.md · 2026-12-19</span>
+    </div>
+  </article>
+
+  <aside class="rail" aria-label="页内导航与关联">
+    <div class="rail-card">
+      <p class="rail-title">ON THIS PAGE</p>
+      <h3>本文目录</h3>
+      <ul class="toc" id="toc"></ul>
+    </div>
+    <div class="rail-card" id="relatedCard" hidden>
+      <p class="rail-title">RELATED CASES</p>
+      <h3>相关案例</h3>
+      <div class="rel" id="relatedCases"></div>
+    </div>
+    <div class="rail-card">
+      <p class="rail-title">SOURCE LEVELS</p>
+      <h3>证据级别</h3>
+      <div class="legend">
+        <div><span class="badge primary">一手</span><span>官网 / 年报 / 公告</span></div>
+        <div><span class="badge auth">权威二手</span><span>权威媒体 / 研究转述</span></div>
+        <div><span class="badge second">二手</span><span>一般媒体 / 第三方</span></div>
+        <div><span class="badge check">待核实</span><span><a href="verification.html">登记待核实清单</a></span></div>
+      </div>
+    </div>
+    <div class="rail-card rail-nav">
+      <a href="../index.html">← 返回知识门户</a>
+      <a href="../atlas.html">案例图谱 →</a>
+      <a href="../index.html?focus=search">全站搜索</a>
+    </div>
+    <a class="to-top" href="#top" data-to-top>↑ 返回顶部</a>
+  </aside>
+</div>
+
+<button class="to-top-float" type="button" id="toTopFloat" aria-label="返回顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/cases-data.js"></script>
+<script src="../assets/reader.js"></script>
+</body>
+</html>

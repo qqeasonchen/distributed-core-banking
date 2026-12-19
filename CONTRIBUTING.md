@@ -70,9 +70,18 @@ python3 scripts/check_docs.py
 
 外链可用性另用非阻断脚本定期检查（`scripts/check_external.py`，GitHub Actions 每周一定时或手动运行）：`python3 scripts/check_external.py`；默认只报告不阻断，`--strict` 时失败返回非零。403 / 429 多为站点反爬，需人工抽查而非直接判死链。
 
+**同步重新生成网站**（改动任何根目录 Markdown、README、CONTRIBUTING 之后）：
+
+```bash
+python3 scripts/build_site.py
+```
+
+该脚本用全部文档重新生成 `site/`（知识门户、案例图谱、29 个文档阅读页、搜索索引与案例数据），GitHub Pages 直接发布 `site/`。`site/` 是生成产物，不要手工编辑其中的 HTML/JS/CSS；只改 `scripts/build_site.py` 与 `site/assets/` 里的源样式与脚本，再重新构建并连同 `site/` 一起提交。
+
 提交清单：
 
 - [ ] `python3 scripts/check_docs.py` 通过
+- [ ] 改动过文档内容时已运行 `python3 scripts/build_site.py` 并提交更新后的 `site/`
 - [ ] README 索引已同步（新增 / 重命名文件、条目描述与章节一致）
 - [ ] 交叉引用指向正确的文档与小节
 - [ ] 新增待核实项已登记 [verification.md](verification.md)

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>贡献与维护指南 — 银行分布式核心系统资料集</title>
+<meta name="description" content="文档边界、来源分级、案例条目模板、提交前校验与版权约定。">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="page-reader" id="top">
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header light reader-header">
+  <div class="wrap-wide top-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">阅</span><span>银行分布式核心系统资料集<span class="brand-sub">DEEP READER · 文档阅读</span></span></a>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="nav-link" href="../index.html">知识门户</a>
+        <a class="nav-link" href="../atlas.html">案例图谱</a>
+        <a class="nav-link" href="../index.html#map">内容地图</a>
+        <a class="nav-link active" href="../docs/concepts.html">文档阅读</a>
+        <a class="nav-link" href="../docs/readme.html">仓库说明</a>
+    </nav>
+    <div class="tools" aria-label="阅读工具">
+      <button class="menu-btn" type="button" id="menuBtn" aria-label="打开文档目录" aria-expanded="false">目录</button>
+      <span class="label">字号</span>
+      <button type="button" id="fontDown" aria-label="缩小字号">A−</button>
+      <button type="button" id="fontUp" aria-label="放大字号">A+</button>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="打开导航" data-nav-toggle><span></span></button>
+  </div>
+</header>
+
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+<div class="reader-layout">
+  <aside class="sidebar" id="sidebar" aria-label="文档目录">
+    <div class="side-head">
+      <div><p class="side-cap">LIBRARY · 27 篇正文</p><h2>文档目录</h2></div>
+      <button class="side-toggle" type="button" id="toggleAll" aria-label="展开或收起全部分组">展开全部</button>
+    </div>
+    <details class="nav-group"><summary><span><span class="gnum">01</span>全局认知</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="timeline.html" data-doc="timeline"><span>发展时间线</span><span class="en">timeline.md</span></a><a class="side-doc" href="concepts.html" data-doc="concepts"><span>核心概念与工程判断</span><span class="en">concepts.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">02</span>方案与工程</span><span class="gcount">6</span></summary><div class="docs"><a class="side-doc" href="architecture.html" data-doc="architecture"><span>分布式架构</span><span class="en">architecture.md</span></a><a class="side-doc" href="application.html" data-doc="application"><span>应用架构：分布式应用方案</span><span class="en">application.md</span></a><a class="side-doc" href="migration.html" data-doc="migration"><span>迁移工程</span><span class="en">migration.md</span></a><a class="side-doc" href="delivery.html" data-doc="delivery"><span>建设交付实施</span><span class="en">delivery.md</span></a><a class="side-doc" href="security.html" data-doc="security"><span>安全与合规</span><span class="en">security.md</span></a><a class="side-doc" href="testing.html" data-doc="testing"><span>测试与质量保障</span><span class="en">testing.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">03</span>技术组件</span><span class="gcount">3</span></summary><div class="docs"><a class="side-doc" href="databases.html" data-doc="databases"><span>分布式数据库</span><span class="en">databases.md</span></a><a class="side-doc" href="middleware.html" data-doc="middleware"><span>中间件</span><span class="en">middleware.md</span></a><a class="side-doc" href="bigdata.html" data-doc="bigdata"><span>大数据平台</span><span class="en">bigdata.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">04</span>基础设施与运维</span><span class="gcount">4</span></summary><div class="docs"><a class="side-doc" href="infrastructure.html" data-doc="infrastructure"><span>基础设施</span><span class="en">infrastructure.md</span></a><a class="side-doc" href="operations.html" data-doc="operations"><span>稳态运维</span><span class="en">operations.md</span></a><a class="side-doc" href="ecc.html" data-doc="ecc"><span>运维应急体系</span><span class="en">ecc.md</span></a><a class="side-doc" href="xinchuang.html" data-doc="xinchuang"><span>金融信创生态全景</span><span class="en">xinchuang.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">05</span>业务专题教程</span><span class="gcount">7</span></summary><div class="docs"><a class="side-doc" href="modeling.html" data-doc="modeling"><span>业务建模与领域模型</span><span class="en">modeling.md</span></a><a class="side-doc" href="channels.html" data-doc="channels"><span>渠道与前置</span><span class="en">channels.md</span></a><a class="side-doc" href="accounting.html" data-doc="accounting"><span>账务处理与账户体系</span><span class="en">accounting.md</span></a><a class="side-doc" href="deposits.html" data-doc="deposits"><span>存款业务</span><span class="en">deposits.md</span></a><a class="side-doc" href="loans.html" data-doc="loans"><span>贷款业务</span><span class="en">loans.md</span></a><a class="side-doc" href="credit-card.html" data-doc="credit-card"><span>信用卡核心</span><span class="en">credit-card.md</span></a><a class="side-doc" href="payments-reporting.html" data-doc="payments-reporting"><span>支付清算与监管报送</span><span class="en">payments-reporting.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">06</span>实践、市场与查阅</span><span class="gcount">5</span></summary><div class="docs"><a class="side-doc" href="cases.html" data-doc="cases"><span>银行实践案例</span><span class="en">cases.md</span></a><a class="side-doc" href="vendors.html" data-doc="vendors"><span>厂商与产品</span><span class="en">vendors.md</span></a><a class="side-doc" href="papers.html" data-doc="papers"><span>论文、白皮书与标准</span><span class="en">papers.md</span></a><a class="side-doc" href="resources.html" data-doc="resources"><span>学习资源</span><span class="en">resources.md</span></a><a class="side-doc" href="verification.html" data-doc="verification"><span>待核实与跟踪清单</span><span class="en">verification.md</span></a></div></details>
+<details class="nav-group" open><summary><span><span class="gnum">07</span>仓库说明</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="readme.html" data-doc="readme"><span>仓库说明与索引</span><span class="en">README.md</span></a><a class="side-doc active" href="contributing.html" data-doc="contributing"><span>贡献与维护指南</span><span class="en">CONTRIBUTING.md</span></a></div></details>
+    <div class="side-note">
+      <strong>按案例查：</strong><a href="../atlas.html">打开案例图谱 →</a><br>
+      <strong>回首页：</strong><a href="../index.html#map">六组内容地图</a>
+    </div>
+  </aside>
+
+  <article class="reader" id="article" data-doc="contributing">
+    <nav class="crumbs" aria-label="面包屑">
+      <a href="../index.html">首页</a><span>/</span><a href="../index.html">知识门户</a><span>/</span><span class="current">贡献与维护指南</span>
+    </nav>
+    <div class="doc-meta">
+      <span class="badge second">仓库说明</span>
+      <span>CONTRIBUTING.md</span>
+      <span>92 行</span>
+      <span>约 3 分钟</span>
+      <span>资料快照 2026-12-19</span>
+      <a class="meta-link" href="https://github.com/qqeasonchen/distributed-core-banking/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">在 GitHub 查看源文件 ↗</a>
+    </div>
+    <details class="mobile-toc" id="mobileToc">
+      <summary>本文目录</summary>
+      <div class="mobile-toc-body" id="mobileTocBody"></div>
+    </details>
+    <div class="md-body" id="mdBody">
+<h1 id="贡献指南">贡献指南<a class="h-anchor" href="#贡献指南" aria-label="复制本节链接">#</a></h1>
+<p>欢迎补充资料、纠正口径或改进结构。提交前请先阅读本页，并确保本地校验通过。</p>
+<h2 id="一仓库定位与边界">一、仓库定位与边界<a class="h-anchor" href="#一仓库定位与边界" aria-label="复制本节链接">#</a></h2>
+<p>本仓库是<strong>银行分布式核心系统（Distributed Core Banking System）</strong>的资料库：以真实案例为证据提炼方案与判据——<strong>案例在前、方案在后、不复述、来源分级、交叉索引</strong>。</p>
+<p>写之前先确定内容属于哪一层：</p>
+<div class="table-wrap"><table><thead><tr><th>内容类型</th><th>应放位置</th><th>不要放</th></tr></thead><tbody><tr><td>机构投产 / 招标 / 在建进展等具名案例</td><td><a href="cases.html">cases.md</a></td><td>行业观察、厂商软文、未具名传闻</td></tr><tr><td>概念辨析、术语、业务模块全景</td><td><a href="concepts.html">concepts.md</a></td><td>实施细节、项目档案</td></tr><tr><td>可复用的方案、判据、避坑经验（架构 / 应用 / 迁移 / 交付 / 安全 / 测试 / 运维）</td><td>对应知识层文档</td><td>与主题无关的原文摘抄</td></tr><tr><td>数据库、中间件、大数据、基础设施、信创等产品与生态</td><td>对应组件 / 基础设施文档</td><td>单家银行完整案例（放 cases.md）</td></tr><tr><td>一手公众号 / 教程原文要点提炼</td><td><code class="inline-code">accounting.md</code> / <code class="inline-code">deposits.md</code> / <code class="inline-code">loans.md</code> / <code class="inline-code">channels.md</code></td><td>核心方案正文（应在知识层）</td></tr><tr><td>业务专题提炼（信用卡核心、支付清算与监管报送）</td><td><a href="credit-card.html">credit-card.md</a> / <a href="payments-reporting.html">payments-reporting.md</a></td><td>与专题无关的单家机构全量档案（放 cases.md）</td></tr><tr><td>行业观察、披露渠道、学习资源、厂商清单</td><td><a href="resources.html">resources.md</a> / <a href="vendors.html">vendors.md</a></td><td>cases.md</td></tr><tr><td>论文、白皮书、标准与报告</td><td><a href="papers.html">papers.md</a></td><td>—</td></tr></tbody></table></div>
+<p><strong>硬约束</strong>：</p>
+<ul><li>文件名使用英文小写；根目录文档统一由 <a href="readme.html">README.md</a> 索引，新增或改名须同步。</li><li>同一事实只在一处展开，其余位置用交叉引用（<code class="inline-code">[xxx.md](xxx.md)</code>），不复述。</li><li>案例走「案例 → 方案」：案例给证据，方案从证据中提炼；不在方案文档里堆案例原文。</li><li>数字必须带来源与口径；区分「立项 / 投产 / 全面投产 / 全量切换」等不同节点。</li></ul>
+<h2 id="二来源分级与写法">二、来源分级与写法<a class="h-anchor" href="#二来源分级与写法" aria-label="复制本节链接">#</a></h2>
+<p>沿用 <a href="readme.html">README.md</a>「来源标注约定」：</p>
+<ul><li><strong>一手</strong>：银行 / 厂商官网、年报、官方公告、官方署名文章、原始演讲实录。</li><li><strong>权威二手</strong>：权威媒体、研究报告、行业协会转述，注明据何披露。</li><li><strong>二手</strong>：一般媒体、自媒体、第三方转述。</li><li><strong>待核实</strong>：仅有二手转述或搜索摘要线索，关键数字 / 日期 / 状态待确认。<strong>必须同步登记到 <a href="verification.html">verification.md</a>。</strong></li></ul>
+<p>写法要求：</p>
+<ul><li>厂商 / 媒体口径写明「厂商口径」「受访者预期，未经独立核实」，预期值不写成已实现结果。</li><li>同名指标跨行对比先核对口径（如「金融科技投入 / 信息科技投入 / 境内监管口径」；科技人员统计口径）。</li><li>二手来源不作为结论性数字的唯一依据；能补一手链接就补。</li><li>单模块、许可或年度维保的中标价，不当作整个核心项目总投入。</li></ul>
+<h2 id="三新增案例模板">三、新增案例模板<a class="h-anchor" href="#三新增案例模板" aria-label="复制本节链接">#</a></h2>
+<p>在 <a href="cases.html">cases.md</a> 对应分组下新增小节：</p>
+<pre class="code-block"><code>### 机构：项目名称（YYYY-MM）
+
+- **投产 / 进展**：时间、范围、是否全量、切换窗口。
+- **路径与范围**：重建 / 分层改造 / 只换数据库底座；系统数与关联系统数。
+- **技术栈**：架构、数据库、云平台、实施方（能确认才写）。
+- **成效（口径）**：TPS、响应、日终批量、成本等，标明口径与基期。
+- **来源**：[标题](URL)（一手 / 权威二手 / 二手）</code></pre>
+<p>若信息较少，可加入对应汇总表的单行：<code class="inline-code">| 机构 | 时间 | 要点 | 来源 |</code>，不要硬造专节。</p>
+<h2 id="四修改后必须校验">四、修改后必须校验<a class="h-anchor" href="#四修改后必须校验" aria-label="复制本节链接">#</a></h2>
+<p>本地运行：</p>
+<pre class="code-block"><code>python3 scripts/check_docs.py</code></pre>
+<p>脚本会检查：内部链接与锚点是否存在、Markdown 表格列数、README 是否索引全部根目录文档、是否残留旧术语「分布式核心银行」（论文原题除外）。CI（<code class="inline-code">.github/workflows/docs-check.yml</code>）在 push / PR 时运行同一脚本，失败即阻断合并。</p>
+<p>外链可用性另用非阻断脚本定期检查（<code class="inline-code">scripts/check_external.py</code>，GitHub Actions 每周一定时或手动运行）：<code class="inline-code">python3 scripts/check_external.py</code>；默认只报告不阻断，<code class="inline-code">--strict</code> 时失败返回非零。403 / 429 多为站点反爬，需人工抽查而非直接判死链。</p>
+<p><strong>同步重新生成网站</strong>（改动任何根目录 Markdown、README、CONTRIBUTING 之后）：</p>
+<pre class="code-block"><code>python3 scripts/build_site.py</code></pre>
+<p>该脚本用全部文档重新生成 <code class="inline-code">site/</code>（知识门户、案例图谱、29 个文档阅读页、搜索索引与案例数据），GitHub Pages 直接发布 <code class="inline-code">site/</code>。<code class="inline-code">site/</code> 是生成产物，不要手工编辑其中的 HTML/JS/CSS；只改 <code class="inline-code">scripts/build_site.py</code> 与 <code class="inline-code">site/assets/</code> 里的源样式与脚本，再重新构建并连同 <code class="inline-code">site/</code> 一起提交。</p>
+<p>提交清单：</p>
+<ul class="task-list"><li><input class="task-box" type="checkbox" disabled> <code class="inline-code">python3 scripts/check_docs.py</code> 通过</li><li><input class="task-box" type="checkbox" disabled> 改动过文档内容时已运行 <code class="inline-code">python3 scripts/build_site.py</code> 并提交更新后的 <code class="inline-code">site/</code></li><li><input class="task-box" type="checkbox" disabled> README 索引已同步（新增 / 重命名文件、条目描述与章节一致）</li><li><input class="task-box" type="checkbox" disabled> 交叉引用指向正确的文档与小节</li><li><input class="task-box" type="checkbox" disabled> 新增待核实项已登记 <a href="verification.html">verification.md</a></li><li><input class="task-box" type="checkbox" disabled> 未大段复制第三方文章原文（见下方版权说明）</li></ul>
+<h2 id="五版权与引用">五、版权与引用<a class="h-anchor" href="#五版权与引用" aria-label="复制本节链接">#</a></h2>
+<p>本仓库原创整理内容按 <a href="https://github.com/qqeasonchen/distributed-core-banking/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> 共享。引用的第三方文章、报告、图片与商标版权归原作者 / 机构，本仓库仅做要点提炼、摘要与来源链接，不替代原文；请勿在 PR 中大段搬运受版权保护的原文。权利人如认为内容不当，可提 Issue 联系调整或删除。</p>
+    </div>
+    <nav class="doc-pager" aria-label="上一篇与下一篇">
+      <a class="pager-card" href="readme.html"><small>← 上一篇</small><strong>仓库说明与索引</strong><span>README.md</span></a>
+      <span class="pager-card pager-empty"><small>NEXT</small><span>—</span></span>
+    </nav>
+    <div class="article-foot">
+      <span>原创整理内容 CC BY-SA 4.0 · 第三方引用归原作者，仅做要点提炼与来源索引</span>
+      <span>CONTRIBUTING.md · 2026-12-19</span>
+    </div>
+  </article>
+
+  <aside class="rail" aria-label="页内导航与关联">
+    <div class="rail-card">
+      <p class="rail-title">ON THIS PAGE</p>
+      <h3>本文目录</h3>
+      <ul class="toc" id="toc"></ul>
+    </div>
+    <div class="rail-card" id="relatedCard" hidden>
+      <p class="rail-title">RELATED CASES</p>
+      <h3>相关案例</h3>
+      <div class="rel" id="relatedCases"></div>
+    </div>
+    <div class="rail-card">
+      <p class="rail-title">SOURCE LEVELS</p>
+      <h3>证据级别</h3>
+      <div class="legend">
+        <div><span class="badge primary">一手</span><span>官网 / 年报 / 公告</span></div>
+        <div><span class="badge auth">权威二手</span><span>权威媒体 / 研究转述</span></div>
+        <div><span class="badge second">二手</span><span>一般媒体 / 第三方</span></div>
+        <div><span class="badge check">待核实</span><span><a href="verification.html">登记待核实清单</a></span></div>
+      </div>
+    </div>
+    <div class="rail-card rail-nav">
+      <a href="../index.html">← 返回知识门户</a>
+      <a href="../atlas.html">案例图谱 →</a>
+      <a href="../index.html?focus=search">全站搜索</a>
+    </div>
+    <a class="to-top" href="#top" data-to-top>↑ 返回顶部</a>
+  </aside>
+</div>
+
+<button class="to-top-float" type="button" id="toTopFloat" aria-label="返回顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/cases-data.js"></script>
+<script src="../assets/reader.js"></script>
+</body>
+</html>

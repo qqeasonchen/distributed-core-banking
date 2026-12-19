@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>银行分布式核心系统资料集 — 把银行核心系统一次读懂</title>
+<meta name="description" content="银行分布式核心系统资料集：29 份文档，按「案例在前、方案在后」组织，覆盖账务、架构、迁移、数据库、信用卡、支付清算与监管报送。">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="page-portal" id="top">
+
+<div class="hero-shell">
+  <div class="wrap">
+    <header class="site-header dark">
+      <a class="brand" href="index.html"><span class="brand-mark">核</span><span>银行分布式核心系统资料集<span class="brand-sub">DISTRIBUTED CORE BANKING</span></span></a>
+      <nav class="site-nav" aria-label="主导航">
+        <a class="nav-link active" href="index.html">知识门户</a>
+        <a class="nav-link" href="atlas.html">案例图谱</a>
+        <a class="nav-link" href="index.html#map">内容地图</a>
+        <a class="nav-link" href="docs/concepts.html">文档阅读</a>
+        <a class="nav-link" href="docs/readme.html">仓库说明</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="打开导航" data-nav-toggle><span></span></button>
+    </header>
+
+    <div class="hero">
+      <div class="hero-main">
+        <p class="eyebrow">Open Knowledge Base · 资料快照 2026-12-19</p>
+        <h1>把银行核心系统，<br>一次<em>读懂</em>。</h1>
+        <p class="hero-lead">从复式记账到主机下切，从热点账户到分布式事务。29 份文档按「整体到局部」组织：<strong>案例在前、方案在后</strong>，每个数字都标清来源与可信度。</p>
+        <div class="search-wrap" id="searchWrap">
+          <div class="search-box" role="search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+            <input id="docSearch" type="search" placeholder="搜索 29 份文档：热点账户 / 主机下切 / GoldenDB / 一表通" aria-label="全站搜索" autocomplete="off" spellcheck="false">
+            <button class="go" type="button" id="searchBtn">检索</button>
+          </div>
+          <div class="search-panel" id="searchPanel" role="listbox" aria-label="搜索结果" hidden></div>
+        </div>
+        <div class="quick">
+          <span>试试</span>
+          <button type="button" data-q="热点账户">热点账户</button>
+          <button type="button" data-q="双余额">双余额</button>
+          <button type="button" data-q="GoldenDB">GoldenDB</button>
+          <button type="button" data-q="信用卡">信用卡</button>
+          <button type="button" data-q="信创">信创</button>
+          <button type="button" data-q="EAST">EAST</button>
+          <span class="kbd-hint">按 <kbd>/</kbd> 聚焦搜索</span>
+        </div>
+        <div class="resume-slot" id="resumeSlot"></div>
+      </div>
+      <aside class="hero-side" aria-label="仓库快照">
+        <div>
+          <p class="snapshot-label">REPOSITORY SNAPSHOT · 2026-12-19</p>
+          <div class="snapshot-grid">
+            <div class="stat"><strong>29<span>份</span></strong><p>正文与指南文档</p></div>
+            <div class="stat"><strong>12<span>份</span></strong><p>提炼方案与判据的知识层</p></div>
+            <div class="stat"><strong>44<span>个</span></strong><p>案例节点（41 条机构索引）</p></div>
+            <div class="stat"><strong>16<span>条</span></strong><p>待核实证据缺口</p></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<section class="paths" id="paths">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">START HERE</p>
+        <h2>先选一条阅读路径</h2>
+      </div>
+      <p class="sec-desc">不必从第一篇读起。告诉网站你的角色或任务，它按依赖关系排好顺序，并标出每一步的产出。</p>
+    </div>
+
+    <div class="path-layout">
+      <div class="path-tabs" role="tablist" aria-label="阅读路径">
+        <button class="path-tab active" role="tab" data-path="beginner" aria-selected="true">
+          <span class="num">01</span><span><span class="pt-title">第一次接触核心系统</span><span class="pt-sub">先建立账本直觉，再理解「分布在哪」</span></span>
+        </button>
+        <button class="path-tab" role="tab" data-path="architect" aria-selected="false">
+          <span class="num">02</span><span><span class="pt-title">架构师 / 技术负责人</span><span class="pt-sub">从单元化、事务边界到迁移与安全闭环</span></span>
+        </button>
+        <button class="path-tab" role="tab" data-path="leader" aria-selected="false">
+          <span class="num">03</span><span><span class="pt-title">决策者 / 项目管理者</span><span class="pt-sub">先看别人怎么走通，再算投入与组织账</span></span>
+        </button>
+      </div>
+      <div class="path-panel" id="pathPanel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="map">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">KNOWLEDGE MAP</p>
+        <h2>六组内容，一张地图</h2>
+      </div>
+      <p class="sec-desc">沿用仓库「整体 → 局部」的目录结构。输入关键词可即时过滤文档，点击任一条目直接进入阅读页。</p>
+    </div>
+    <div class="map-top">
+      <div class="search-meta" id="searchMeta" aria-live="polite">共 27 篇正文 · 点击带「知」标的为知识层文档</div>
+      <button class="reset-btn" type="button" id="resetSearch">清除筛选</button>
+    </div>
+
+    <div class="groups" id="groups">
+      
+      <article class="group-card" data-group="global" id="group-global">
+        <div class="group-head">
+          <div><span class="g-num">GROUP 01</span><h3>全局认知</h3></div>
+          <span class="g-count">2 篇</span>
+        </div>
+        <p class="group-desc">先用一条时间线和一组概念，回答「是什么、从哪来」。适合作为全站入口。</p>
+        <div class="doc-list">
+          <a class="doc-chip" href="docs/timeline.html" data-doc="timeline" data-search="发展时间线 timeline.md 2014—2026 四阶段脉络：政策、产品、案例与国际。 发展 时间线 2014 2026 政策 主机下切 ai 阶段"><span class="doc-name">发展时间线</span><span class="en">timeline.md</span></a><a class="doc-chip" href="docs/concepts.html" data-doc="concepts" data-search="核心概念与工程判断 concepts.md 复式记账、账户、强一致与「分布在哪」的职责边界。 核心概念 复式记账 账户 强一致 概念辨析"><span class="doc-name"><span class="k-dot" title="知识层">知</span>核心概念与工程判断</span><span class="en">concepts.md</span></a>
+        </div>
+      </article>
+
+      <article class="group-card" data-group="engineering" id="group-engineering">
+        <div class="group-head">
+          <div><span class="g-num">GROUP 02</span><h3>方案与工程</h3></div>
+          <span class="g-count">6 篇</span>
+        </div>
+        <p class="group-desc">可复用的方法与判据：架构、应用、迁移、交付、安全与测试六条工程主线。</p>
+        <div class="doc-list">
+          <a class="doc-chip" href="docs/architecture.html" data-doc="architecture" data-search="分布式架构 architecture.md 单元化、流量路由、多活三形态与两地三中心。 分布式架构 单元化 多活 两地三中心 流量路由"><span class="doc-name"><span class="k-dot" title="知识层">知</span>分布式架构</span><span class="en">architecture.md</span></a><a class="doc-chip" href="docs/application.html" data-doc="application" data-search="应用架构：分布式应用方案 application.md 微服务边界、分布式事务两条路线与松耦合集成。 应用架构 分布式事务 微服务 集成 松耦合"><span class="doc-name"><span class="k-dot" title="知识层">知</span>应用架构：分布式应用方案</span><span class="en">application.md</span></a><a class="doc-chip" href="docs/migration.html" data-doc="migration" data-search="迁移工程 migration.md 不停机换引擎：双写、cdc、回放、灰度与完成判据。 迁移工程 不停机 双写 cdc 回放 灰度"><span class="doc-name"><span class="k-dot" title="知识层">知</span>迁移工程</span><span class="en">migration.md</span></a><a class="doc-chip" href="docs/delivery.html" data-doc="delivery" data-search="建设交付实施 delivery.md wbs、五大建设模式、投入基线、五年 tco 与组织保障。 建设交付 实施 投入 成本 tco 组织 wbs"><span class="doc-name"><span class="k-dot" title="知识层">知</span>建设交付实施</span><span class="en">delivery.md</span></a><a class="doc-chip" href="docs/security.html" data-doc="security" data-search="安全与合规 security.md 国密改造、密钥体系、数据分级与软件供应链治理。 安全 合规 国密 密钥 数据分级 sbom"><span class="doc-name"><span class="k-dot" title="知识层">知</span>安全与合规</span><span class="en">security.md</span></a><a class="doc-chip" href="docs/testing.html" data-doc="testing" data-search="测试与质量保障 testing.md 四级分层、机制专项测试、四层对账与全链路压测。 测试 质量 混沌 压测 对账 回放"><span class="doc-name"><span class="k-dot" title="知识层">知</span>测试与质量保障</span><span class="en">testing.md</span></a>
+        </div>
+      </article>
+
+      <article class="group-card" data-group="components" id="group-components">
+        <div class="group-head">
+          <div><span class="g-num">GROUP 03</span><h3>技术组件</h3></div>
+          <span class="g-count">3 篇</span>
+        </div>
+        <p class="group-desc">数据库、中间件与大数据平台：选型看场景，不只看榜单。</p>
+        <div class="doc-list">
+          <a class="doc-chip" href="docs/databases.html" data-doc="databases" data-search="分布式数据库 databases.md oceanbase / goldendb / gaussdb / tidb / tdsql 演进与选型。 分布式数据库 oceanbase goldendb gaussdb tidb tdsql 选型"><span class="doc-name">分布式数据库</span><span class="en">databases.md</span></a><a class="doc-chip" href="docs/middleware.html" data-doc="middleware" data-search="中间件 middleware.md eventmesh、defibus、weredis 与容器化取舍。 中间件 消息总线 eventmesh defibus 缓存 容器 可观测性"><span class="doc-name">中间件</span><span class="en">middleware.md</span></a><a class="doc-chip" href="docs/bigdata.html" data-doc="bigdata" data-search="大数据平台 bigdata.md 金融级数据平台自建、linkis 与生产 / 探索双集群。 大数据平台 数据湖 批流一体 微众 linkis"><span class="doc-name">大数据平台</span><span class="en">bigdata.md</span></a>
+        </div>
+      </article>
+
+      <article class="group-card" data-group="infra" id="group-infra">
+        <div class="group-head">
+          <div><span class="g-num">GROUP 04</span><h3>基础设施与运维</h3></div>
+          <span class="g-count">4 篇</span>
+        </div>
+        <p class="group-desc">从机房、云底座到稳态运维与应急；金融信创的产业背景单列一篇。</p>
+        <div class="doc-list">
+          <a class="doc-chip" href="docs/infrastructure.html" data-doc="infrastructure" data-search="基础设施 infrastructure.md 机房、全三层网络、pod 架构与蓝光归档。 基础设施 机房 网络 云 存储 灾备"><span class="doc-name">基础设施</span><span class="en">infrastructure.md</span></a><a class="doc-chip" href="docs/operations.html" data-doc="operations" data-search="稳态运维 operations.md 监控、slo、变更治理与三阶段演进。 稳态运维 slo 监控 变更 告警 成本"><span class="doc-name"><span class="k-dot" title="知识层">知</span>稳态运维</span><span class="en">operations.md</span></a><a class="doc-chip" href="docs/ecc.html" data-doc="ecc" data-search="运维应急体系 ecc.md ecc 总控、uioc 故障处置与告警治理。 运维应急 ecc 总控中心 uioc 故障处置"><span class="doc-name">运维应急体系</span><span class="en">ecc.md</span></a><a class="doc-chip" href="docs/xinchuang.html" data-doc="xinchuang" data-search="金融信创生态全景 xinchuang.md 政策节奏、六大环节图谱与全栈信创实证。 金融信创 国产化 鲲鹏 麒麟 一云多芯 政策"><span class="doc-name">金融信创生态全景</span><span class="en">xinchuang.md</span></a>
+        </div>
+      </article>
+
+      <article class="group-card" data-group="business" id="group-business">
+        <div class="group-head">
+          <div><span class="g-num">GROUP 05</span><h3>业务专题教程</h3></div>
+          <span class="g-count">7 篇</span>
+        </div>
+        <p class="group-desc">建模、渠道、账务、存款、贷款，以及信用卡与支付清算两个专题。</p>
+        <div class="doc-list">
+          <a class="doc-chip" href="docs/modeling.html" data-doc="modeling" data-search="业务建模与领域模型 modeling.md 邮储三模型、中信模型驱动、ddd 与 bian。 业务建模 领域模型 ddd bian 产品工厂"><span class="doc-name"><span class="k-dot" title="知识层">知</span>业务建模与领域模型</span><span class="en">modeling.md</span></a><a class="doc-chip" href="docs/channels.html" data-doc="channels" data-search="渠道与前置 channels.md 综合前置、交易渠道与电子银行三篇一手教程。 渠道 前置 综合前置 交易渠道 电子银行"><span class="doc-name">渠道与前置</span><span class="en">channels.md</span></a><a class="doc-chip" href="docs/accounting.html" data-doc="accounting" data-search="账务处理与账户体系 accounting.md 热点账户、业会分离、双余额日切与六条不变量。 账务处理 账户体系 热点账户 业会分离 双余额 日切 会计分录"><span class="doc-name"><span class="k-dot" title="知识层">知</span>账务处理与账户体系</span><span class="en">accounting.md</span></a><a class="doc-chip" href="docs/deposits.html" data-doc="deposits" data-search="存款业务 deposits.md 活期、定期、计息、支取方式与不动户。 存款 活期 定期 计息 结息 不动户"><span class="doc-name">存款业务</span><span class="en">deposits.md</span></a><a class="doc-chip" href="docs/loans.html" data-doc="loans" data-search="贷款业务 loans.md 授信、放款、还款、分期与计息。 贷款 授信 放款 还款 分期 计息"><span class="doc-name">贷款业务</span><span class="en">loans.md</span></a><a class="doc-chip" href="docs/credit-card.html" data-doc="credit-card" data-search="信用卡核心 credit-card.md 卡账客建模、额度树、单元化与六家股份行对比。 信用卡核心 starcard 额度树 卡账客 单元化"><span class="doc-name"><span class="k-dot" title="知识层">知</span>信用卡核心</span><span class="en">credit-card.md</span></a><a class="doc-chip" href="docs/payments-reporting.html" data-doc="payments-reporting" data-search="支付清算与监管报送 payments-reporting.md cnaps2、对账差错闭环与 1104 / east / 一表通。 支付清算 监管报送 cnaps 网联 银联 east 1104"><span class="doc-name"><span class="k-dot" title="知识层">知</span>支付清算与监管报送</span><span class="en">payments-reporting.md</span></a>
+        </div>
+      </article>
+
+      <article class="group-card" data-group="reference" id="group-reference">
+        <div class="group-head">
+          <div><span class="g-num">GROUP 06</span><h3>实践、市场与查阅</h3></div>
+          <span class="g-count">5 篇</span>
+        </div>
+        <p class="group-desc">案例档案、厂商与产品、论文标准、学习资源，以及待核实清单。</p>
+        <div class="doc-list">
+          <a class="doc-chip" href="docs/cases.html" data-doc="cases" data-search="银行实践案例 cases.md 41 条机构索引：大行收官、股份行分化、农信换芯与国际案例。 银行实践案例 工商银行 农业银行 中国银行 建设银行 广发银行 微众银行"><span class="doc-name">银行实践案例</span><span class="en">cases.md</span></a><a class="doc-chip" href="docs/vendors.html" data-doc="vendors" data-search="厂商与产品 vendors.md 国内外厂商、云厂商联合方案与 2026 市场格局。 厂商 产品 长亮 神州信息 中电金信 thought machine temenos"><span class="doc-name">厂商与产品</span><span class="en">vendors.md</span></a><a class="doc-chip" href="docs/papers.html" data-doc="papers" data-search="论文、白皮书与标准 papers.md 分布式数据库论文、厂商白皮书与监管标准。 论文 白皮书 标准 监管 39 号文 jr/t"><span class="doc-name">论文、白皮书与标准</span><span class="en">papers.md</span></a><a class="doc-chip" href="docs/resources.html" data-doc="resources" data-search="学习资源 resources.md 开源项目、社区、课程与书单。 学习资源 开源 课程 书单 社区"><span class="doc-name">学习资源</span><span class="en">resources.md</span></a><a class="doc-chip" href="docs/verification.html" data-doc="verification" data-search="待核实与跟踪清单 verification.md 16 条证据缺口与 11 条在建 / 观察项，逐条销项。 待核实 跟踪 清单 证据缺口"><span class="doc-name">待核实与跟踪清单</span><span class="en">verification.md</span></a>
+        </div>
+      </article>
+      <div class="empty-state" id="emptyState">没有匹配的文档。换一个关键词，或清除筛选。</div>
+    </div>
+  </div>
+</section>
+
+<section class="evidence" id="evidence">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">TRUST LAYER</p>
+        <h2>每个数字，都能回到出处</h2>
+      </div>
+      <p class="sec-desc">来源分级不是装饰，而是筛选器：一手的结论可直接引用，二手与待核实必须带着限定词使用。</p>
+    </div>
+    <div class="evidence-grid">
+      <ul class="levels">
+        <li><span class="badge primary">一手</span><p><strong>银行 / 厂商官网、年报、公告、官方署名文章。</strong>可直接作为结论引用，仍以原文口径为准。</p></li>
+        <li><span class="badge auth">权威二手</span><p><strong>权威媒体或研究报告转述。</strong>用于补充脉络；关键数字回查原始披露。</p></li>
+        <li><span class="badge second">二手</span><p><strong>一般媒体或第三方转述。</strong>只能作为线索，不写成已实现结论。</p></li>
+        <li><span class="badge check">待核实</span><p><strong>仅有二手转述或搜索摘要线索。</strong>集中登记在 <a href="docs/verification.html">verification.md</a>，逐条核实销项。</p></li>
+      </ul>
+      <aside class="maint">
+        <h3>持续维护，而不是一次性整理</h3>
+        <div class="maint-row"><span>文档与篇数</span><span>29 份 · 正文 27 篇 · 知识层 12 份</span></div><div class="maint-row"><span>案例节点</span><span>44 个（41 条机构索引 + 3 个国际单列）</span></div><div class="maint-row"><span>待核实 / 跟踪项</span><span>16 条 / 11 条</span></div><div class="maint-row"><span>内部链接与锚点</span><span>514 条链接 · 125 个锚点 · 0 断链</span></div><div class="maint-row"><span>自动校验</span><span>表格异常 0 · 校验错误 0 · CI 阻断</span></div><div class="maint-row"><span>外链巡检</span><span>每周一次 · 非阻断报告</span></div>
+        <div class="maint-code">$ python3 scripts/check_docs.py<br>markdown files: 29 · internal links: 514 · anchors: 125 · errors: 0</div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-row">
+    <span>资料截至 2026-12-19，不构成实施或投资建议 · 原创整理内容 CC BY-SA 4.0</span>
+    <span><a href="https://github.com/qqeasonchen/distributed-core-banking" target="_blank" rel="noopener">GitHub 仓库</a> · <a href="docs/contributing.html">贡献指南</a> · <a href="https://github.com/qqeasonchen/distributed-core-banking/tree/main/prototypes" target="_blank" rel="noopener">原型档案</a></span>
+  </div>
+</footer>
+
+<script src="assets/search-index.js"></script>
+<script src="assets/portal.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中间件 — 银行分布式核心系统资料集</title>
+<meta name="description" content="EventMesh、DeFiBus、WeRedis 与容器化取舍。">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="page-reader" id="top">
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header light reader-header">
+  <div class="wrap-wide top-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">阅</span><span>银行分布式核心系统资料集<span class="brand-sub">DEEP READER · 文档阅读</span></span></a>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="nav-link" href="../index.html">知识门户</a>
+        <a class="nav-link" href="../atlas.html">案例图谱</a>
+        <a class="nav-link" href="../index.html#map">内容地图</a>
+        <a class="nav-link active" href="../docs/concepts.html">文档阅读</a>
+        <a class="nav-link" href="../docs/readme.html">仓库说明</a>
+    </nav>
+    <div class="tools" aria-label="阅读工具">
+      <button class="menu-btn" type="button" id="menuBtn" aria-label="打开文档目录" aria-expanded="false">目录</button>
+      <span class="label">字号</span>
+      <button type="button" id="fontDown" aria-label="缩小字号">A−</button>
+      <button type="button" id="fontUp" aria-label="放大字号">A+</button>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="打开导航" data-nav-toggle><span></span></button>
+  </div>
+</header>
+
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+<div class="reader-layout">
+  <aside class="sidebar" id="sidebar" aria-label="文档目录">
+    <div class="side-head">
+      <div><p class="side-cap">LIBRARY · 27 篇正文</p><h2>文档目录</h2></div>
+      <button class="side-toggle" type="button" id="toggleAll" aria-label="展开或收起全部分组">展开全部</button>
+    </div>
+    <details class="nav-group"><summary><span><span class="gnum">01</span>全局认知</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="timeline.html" data-doc="timeline"><span>发展时间线</span><span class="en">timeline.md</span></a><a class="side-doc" href="concepts.html" data-doc="concepts"><span>核心概念与工程判断</span><span class="en">concepts.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">02</span>方案与工程</span><span class="gcount">6</span></summary><div class="docs"><a class="side-doc" href="architecture.html" data-doc="architecture"><span>分布式架构</span><span class="en">architecture.md</span></a><a class="side-doc" href="application.html" data-doc="application"><span>应用架构：分布式应用方案</span><span class="en">application.md</span></a><a class="side-doc" href="migration.html" data-doc="migration"><span>迁移工程</span><span class="en">migration.md</span></a><a class="side-doc" href="delivery.html" data-doc="delivery"><span>建设交付实施</span><span class="en">delivery.md</span></a><a class="side-doc" href="security.html" data-doc="security"><span>安全与合规</span><span class="en">security.md</span></a><a class="side-doc" href="testing.html" data-doc="testing"><span>测试与质量保障</span><span class="en">testing.md</span></a></div></details>
+<details class="nav-group" open><summary><span><span class="gnum">03</span>技术组件</span><span class="gcount">3</span></summary><div class="docs"><a class="side-doc" href="databases.html" data-doc="databases"><span>分布式数据库</span><span class="en">databases.md</span></a><a class="side-doc active" href="middleware.html" data-doc="middleware"><span>中间件</span><span class="en">middleware.md</span></a><a class="side-doc" href="bigdata.html" data-doc="bigdata"><span>大数据平台</span><span class="en">bigdata.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">04</span>基础设施与运维</span><span class="gcount">4</span></summary><div class="docs"><a class="side-doc" href="infrastructure.html" data-doc="infrastructure"><span>基础设施</span><span class="en">infrastructure.md</span></a><a class="side-doc" href="operations.html" data-doc="operations"><span>稳态运维</span><span class="en">operations.md</span></a><a class="side-doc" href="ecc.html" data-doc="ecc"><span>运维应急体系</span><span class="en">ecc.md</span></a><a class="side-doc" href="xinchuang.html" data-doc="xinchuang"><span>金融信创生态全景</span><span class="en">xinchuang.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">05</span>业务专题教程</span><span class="gcount">7</span></summary><div class="docs"><a class="side-doc" href="modeling.html" data-doc="modeling"><span>业务建模与领域模型</span><span class="en">modeling.md</span></a><a class="side-doc" href="channels.html" data-doc="channels"><span>渠道与前置</span><span class="en">channels.md</span></a><a class="side-doc" href="accounting.html" data-doc="accounting"><span>账务处理与账户体系</span><span class="en">accounting.md</span></a><a class="side-doc" href="deposits.html" data-doc="deposits"><span>存款业务</span><span class="en">deposits.md</span></a><a class="side-doc" href="loans.html" data-doc="loans"><span>贷款业务</span><span class="en">loans.md</span></a><a class="side-doc" href="credit-card.html" data-doc="credit-card"><span>信用卡核心</span><span class="en">credit-card.md</span></a><a class="side-doc" href="payments-reporting.html" data-doc="payments-reporting"><span>支付清算与监管报送</span><span class="en">payments-reporting.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">06</span>实践、市场与查阅</span><span class="gcount">5</span></summary><div class="docs"><a class="side-doc" href="cases.html" data-doc="cases"><span>银行实践案例</span><span class="en">cases.md</span></a><a class="side-doc" href="vendors.html" data-doc="vendors"><span>厂商与产品</span><span class="en">vendors.md</span></a><a class="side-doc" href="papers.html" data-doc="papers"><span>论文、白皮书与标准</span><span class="en">papers.md</span></a><a class="side-doc" href="resources.html" data-doc="resources"><span>学习资源</span><span class="en">resources.md</span></a><a class="side-doc" href="verification.html" data-doc="verification"><span>待核实与跟踪清单</span><span class="en">verification.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">07</span>仓库说明</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="readme.html" data-doc="readme"><span>仓库说明与索引</span><span class="en">README.md</span></a><a class="side-doc" href="contributing.html" data-doc="contributing"><span>贡献与维护指南</span><span class="en">CONTRIBUTING.md</span></a></div></details>
+    <div class="side-note">
+      <strong>按案例查：</strong><a href="../atlas.html">打开案例图谱 →</a><br>
+      <strong>回首页：</strong><a href="../index.html#map">六组内容地图</a>
+    </div>
+  </aside>
+
+  <article class="reader" id="article" data-doc="middleware">
+    <nav class="crumbs" aria-label="面包屑">
+      <a href="../index.html">首页</a><span>/</span><a href="../index.html#group-components">技术组件</a><span>/</span><span class="current">中间件</span>
+    </nav>
+    <div class="doc-meta">
+      <span class="badge second">资料层</span>
+      <span>middleware.md</span>
+      <span>156 行</span>
+      <span>约 12 分钟</span>
+      <span>资料快照 2026-12-19</span>
+      <a class="meta-link" href="https://github.com/qqeasonchen/distributed-core-banking/blob/main/middleware.md" target="_blank" rel="noopener">在 GitHub 查看源文件 ↗</a>
+    </div>
+    <details class="mobile-toc" id="mobileToc">
+      <summary>本文目录</summary>
+      <div class="mobile-toc-body" id="mobileTocBody"></div>
+    </details>
+    <div class="md-body" id="mdBody">
+<h1 id="中间件">中间件<a class="h-anchor" href="#中间件" aria-label="复制本节链接">#</a></h1>
+<p>银行分布式核心系统的服务通信与数据访问底座：消息、服务治理与缓存。微众银行依托 XML（X86 服务器 + MySQL + Linux）金融级分布式架构支撑亿级用户、日均亿级交易，中间件自研演进的路径——从商用消息总线到云原生 EventMesh/ServiceMesh、从缓存到持久化 KV——对同类机构有直接借鉴价值。本文五篇中四篇为微众一线团队一手分享、一篇为第三方报道（均在文内标明），来源标注约定同 <a href="cases.html">cases.md</a>。</p>
+<blockquote><p>单元化 DCN、多活与流量切换的架构方案见 <a href="architecture.html">architecture.md</a>；EventMesh 等开源项目的索引与社区脉络见 <a href="resources.html">resources.md</a>。本文聚焦中间件自身的架构演进与选型取舍，不复述上层方案与开源项目清单。</p></blockquote>
+<h2 id="云原生中间件演进消息总线--eventmesh--servicemesh2022">云原生中间件演进：消息总线 → EventMesh / ServiceMesh（2022）<a class="h-anchor" href="#云原生中间件演进消息总线--eventmesh--servicemesh2022" aria-label="复制本节链接">#</a></h2>
+<p>微众的服务按"分布式服务 → 多活服务 → 容器化服务 → 云原生服务"四阶段演进。服务形态的变化倒逼中间件架构同步迭代，形成四个里程碑：</p>
+<div class="table-wrap"><table><thead><tr><th>阶段</th><th>形态</th><th>关键能力</th><th>解决的核心问题</th></tr></thead><tbody><tr><td>消息总线 1.0</td><td>服务与事件均以 topic 存在，同步 RPC（request/reply）与异步 MQ（pub/sub）都基于 MQ 实现</td><td>一套开发框架覆盖同步/异步；消息持久化；按服务部署的单元化 DCN 做动态路由</td><td>生产者与消费者解耦，消费者升级/宕机不影响生产者；突发海量消息下平稳削峰</td></tr><tr><td>消息总线 1.0 的痛点</td><td>主节点硬件故障触发 HA 切换有几十秒中断；SAN 存储故障致短暂不可用；跨节点经 Bridge 转发，网络异常时 Bridge 不稳</td><td>闭源核心无法修改；DCN 增多后扩容与 Bridge 路由配置复杂</td><td>早期无多活时，交易时段中断不可接受——这是自研的直接动因</td></tr><tr><td>消息总线 2.0</td><td>2015 年起基于开源深度定制，完全自主设计（近 30 万行代码，累计万亿级消息）</td><td>同步用 Active-Active + Master、异步用 Active-Active + Master-Slave，全网无单点；机器故障/断网最快秒级、最慢 1 分钟隔离</td><td>3000 TPS 场景下在途交易失败 &lt;100 笔、成功率几乎不变；在线流量治理自动化，变更对应用无感</td></tr><tr><td>多活 + 云原生</td><td>单 IDC 高可靠之上支持多中心多活；容器化率接近 90%（K8s + Docker 池化资源）；云原生分请求响应型（ServiceMesh）与事件驱动型（EventMesh）</td><td>IDC 切换时中间件自动调拨流量、备节点参与承载；轻量 SDK / Access 代理把非功能逻辑收敛到基础设施</td><td>盘活备节点资源、提升利用率；SDK 升级与应用发版解耦</td></tr></tbody></table></div>
+<p><strong>EventMesh 的由来与架构</strong>：前身是消息总线 2.0 时代为多语言接入而设的 Access 代理——把通用逻辑收敛到代理、简化 SDK 与 Access 之间协议，使新增语言快速支持且 SDK 升级频率大降。云原生时代演化为 EventMesh：采用<strong>计算存储分离的微内核插件架构</strong>，EventMeshRuntime 作为计算组件处理 HTTP/gRPC/CloudEvents/MQTT/AMQP 协议并做过滤、路由、编排，再经 Connector 持久化到 RocketMQ / Kafka / Pulsar / Redis / MySQL / Pravega / Knative workflow 等不同 Store；通过 OpenTelemetry 与 Prometheus 插件做可观测、ACL 插件做安全管控。2021 年经 Apache 全票通过进入孵化器，2023 年毕业成为 TLP（首个进入 ASF 的中国金融项目，见 <a href="resources.html">resources.md</a>），微众银行、华为云、政采云、永辉彩食鲜等有规模化生产落地。</p>
+<p>在事件网格视角下，EventMesh 还承担<strong>函数工作流与云服务的事件枢纽</strong>：为 SaaS 应用事件、云服务事件提供标准化接入，事件经校验、过滤、路由和转化后推送给已订阅的函数触发业务处理；同时可作为云服务的标准事件中心，实现云服务之间、应用与应用之间的事件流转——这超出了"服务间消息转发"的范畴。</p>
+<p><strong>ServiceMesh 的取舍</strong>：ServiceMesh 控制面与数据面分离，在解耦、多语言支持上有收益，但带来架构复杂度与端到端时延上升，落地门槛高（Spring Cloud、Dubbo 仍是微服务化主力）。微众的选择是在<strong>每个节点部署一个代理</strong>，而非每个应用注入 Sidecar——更省资源，且中间件不与应用生命周期绑定、变更不影响业务。同步与异步虽分开治理，最终融合到一套云原生架构，各取所长。</p>
+<p><strong>工程要点</strong>：</p>
+<ul><li>中间件自研的触发点往往是"闭源核心的故障无法自行修复 + 多活切换时分钟级中断不可接受"——先确认是否真的撞到这两条，再决定自研，而非为自研而自研。</li><li>单元化 DCN 架构下，应用需把"提供/消费哪些服务、订阅/发布哪些事件、部署在哪些单元"登记到服务治理系统，中间件才能做动态路由——这是调用关系可管控、可切换的前提。</li><li>把非功能逻辑（多语言适配、治理、可观测）从 SDK 收敛到代理/基础设施，是降低应用发版成本的关键；容器化率与不可变镜像进一步让中间件"基础设施化"。</li><li>服务网格不必照搬每应用 Sidecar；节点级代理在资源占用与生命周期解耦上更适合中间件与业务强耦合度高的金融场景。</li><li>云原生改造的收益要落到可验证的账上：容器化后资源碎片闲置率下降、多语言客户端升级频率远低于直连、发布与扩容效率随容器平台提升，以及借助可观测性平台用<strong>一笔交易流水还原完整交易路径</strong>——后者是定位跨中间件问题的关键能力。</li></ul>
+<p>来源：<a href="https://mp.weixin.qq.com/s?__biz=MzIxMjI0NjQwNQ==&amp;mid=2654194160&amp;idx=1&amp;sn=f187bc4b99963d9a8475b50344de5aed" target="_blank" rel="noopener noreferrer">实战 | 数字银行的云原生中间件探索与实践</a>（<a href="https://mp.weixin.qq.com/s/HsS46ePRPVSiXJdDzMnngg" target="_blank" rel="noopener noreferrer">短链</a>，《金融电子化》，作者卢道和 / 陈广胜，微众银行基础科技产品部，2022-12，一手）。</p>
+<h2 id="从卡脖子到自主可控defibus-自研与-eventmesh-开源20142021">从卡脖子到自主可控：DeFiBus 自研与 EventMesh 开源（2014—2021）<a class="h-anchor" href="#从卡脖子到自主可控defibus-自研与-eventmesh-开源20142021" aria-label="复制本节链接">#</a></h2>
+<p>第一篇讲的是中间件"是什么、怎么演进"，这篇第三方报道补上了"为什么必须自己造、以及怎么走完自研到开源全程"的时间线——这段史实在一手技术文里着墨不多。</p>
+<p><strong>被卡脖子的起点</strong>：2014 年微众成立时，国内银行全是集中式架构、服务总线也是集中式，分布式几乎无人做；唯一可选的商用产品是某 C 国厂商的软硬结合方案，靠核心硬件卡加速、性能虽好但价格不菲。在微众的海量分布式架构下，面对不断扩大的并发需求，开发与运维都遭遇挑战——<strong>服务/消息总线是银行业务的中枢，这一环不通就等于被卡住脖子</strong>。而改造该产品本身面临技术问题，还要买更多设备、花更多钱，这两点促使微众下定决心自研替换。</p>
+<p><strong>自研与开源的时间线</strong>：</p>
+<div class="table-wrap"><table><thead><tr><th>时间</th><th>事件</th></tr></thead><tbody><tr><td>2014</td><td>立项自研分布式消息中间件作为科技攻关项目；参考开源软件时发现互联网公司多用 RPC、银行业不这么玩，只能从零开始；第一版架构不行即推翻重来，雏形"不够能打"则继续完善</td></tr><tr><td>2018 年初</td><td>经历三四轮迭代，自研产品成型并命名 <strong>DeFiBus</strong>——把事件存储与事件网格集成在一起，作为全行分布式服务总线；既支持异步 EDA 模式，也支持 RPC 同步调用</td></tr><tr><td>2018-08</td><td>小规模生产验证后，<strong>全部流量切换到自研</strong>，替换掉商用产品，结束卡脖子历史</td></tr><tr><td>2021-02</td><td>把 DeFiBus 中的消息中间件剥离、轻量化为 <strong>EventMesh</strong>（DeFiBus 集成了行内分布式架构与运维体系，整体偏重、不便外部采用）；经两轮评审全票通过，成为全球金融行业首个进入 Apache 基金会孵化的项目；此后又入选 CNCF Landscape</td></tr></tbody></table></div>
+<p>EventMesh 开源后贡献者扩展到华为、阿里、京东、OPPO、eBay、花旗银行、PerfMa、清华大学、密歇根大学等；截至 2021-08，微众累计对外开源 33 个项目、120+ 代码仓，Star 超 2.5 万、Fork 近 1 万（第三方报道口径，未逐一核实）。</p>
+<p><strong>工程要点</strong>：</p>
+<ul><li><strong>自研的门槛是"改造不如重写"</strong>：当商用产品在架构不匹配、改造要追加成本、核心能力又无法自主掌控三者同时成立时，自研才划算；单纯"想掌握核心技术"不足以支撑数年的投入。</li><li><strong>事件驱动与请求响应同等重要</strong>：EventMesh（事件驱动）与 ServiceMesh（请求响应）是支撑微服务的两块基石——开卡/交易触发短信通知这类场景用事件驱动解耦，生产者只管发事件、消费者按需取，不必同步等待。事件网格还可不依赖 K8s，适用场景比服务网格更广。</li><li><strong>"内部好用"到"外部能用"要做减法</strong>：DeFiBus 深度绑定行内架构和运维体系，直接开源外部难以上手；剥离出轻量的 EventMesh 才使其能被同行规模化采用——这是自研成果外溢的关键一步。</li><li><strong>彻底开源建立信任</strong>：社区版本与生产版本完全一致、不搞"阉割版"，是吸引外部贡献者、形成事实标准的前提（详见 <a href="resources.html">resources.md</a> 的开源项目索引）。</li></ul>
+<blockquote><p>说明：本文为第三方科技自媒体报道，叙述带科普与宣传色彩；时间节点（2018-08 全流量切换、2021-02 Apache 孵化）与第一篇一手文章相互印证，开源项目数量等数字属报道口径，未作独立核实。</p></blockquote>
+<p>来源：<a href="https://mp.weixin.qq.com/s/YpSGNAQAj78sEYXd6hAcPQ" target="_blank" rel="noopener noreferrer">从卡脖子到自主可控，微众银行搬砖记！</a>（微信公众号，作者小黑羊，2021-11，二手）。</p>
+<h2 id="缓存科普原理格式与一致性2019">缓存科普：原理、格式与一致性（2019）<a class="h-anchor" href="#缓存科普原理格式与一致性2019" aria-label="复制本节链接">#</a></h2>
+<blockquote><p>在 WeRedis 这类生产级缓存平台之前，先厘清缓存本身的基本概念——本节是入门科普，下一节 WeRedis 是行内工程落地，二者是"原理"与"实现"的关系。</p></blockquote>
+<p>来源：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484171&amp;idx=1&amp;sn=9b7cfd607778d8d58206e0401dfdb5f7" target="_blank" rel="noopener noreferrer">小白科普：缓存（2019-02-01）</a></p>
+<ul><li>缓存是在目标数据节点暂存传输过来的数据，可配置存储位置/IP/目录、保留时间与自动清理；类型含 CPU 的 L1/L2 缓存、Linux 文件缓存、浏览器缓存。</li><li>作用原理：数据库连接昂贵（I/O、TCP 连接）且连接池有限，多用户大并发会等待、关系库读写需加锁；数据放内存，CPU 读取依次查一级/二级/三级缓存再到内存；速度类比 CPU 1 秒、内存 6 分钟、网络 19 年；缓存降低数据库访问频率、减轻压力、缩短响应时间。</li><li>缓存数据格式：语言专有（Java 序列化/反序列化）、语言独立（protobuf）、XML/JSON、字符串 key-value、基本数据结构（Map）。</li><li>缓存空间满：启动时设缓存大小，用 LRU（最近最少使用）算法清除。</li><li>机制：查询先查缓存，命中即返回、未命中查库并写缓存；插入可先写库再淘汰缓存或先淘汰再写库，并发下均可能不一致（A 查到旧值、B 写新值删缓存、A 把旧值写缓存）；核心系统按模块/交易/事务维度，交易维度流程为通过 Key 找 Map→写记录→写数据库；写缓存分直写 write-through 与回写 write-back（回写只改本级缓存、最后一次性写入内存以避免同地址反复写提效）；删除通过 Key 找 Map 删记录同时删库。</li></ul>
+<h2 id="weredis缓存服务的架构选型与持久化演进2022">WeRedis：缓存服务的架构选型与持久化演进（2022）<a class="h-anchor" href="#weredis缓存服务的架构选型与持久化演进2022" aria-label="复制本节链接">#</a></h2>
+<p>WeRedis 是行内基于 Redis 的基础技术服务，为包括 GNS 在内的众多子系统提供低延迟、高性能、易接入的数据缓存，并计划向 KV 持久化存储演进以降低机器成本。</p>
+<p><strong>架构与选型逻辑</strong>：自研 Proxy 代理所有对后端 Redis 实例的流量，配合 Observer 做服务发现；接入方只需 UM 账户密码 + 集群名即可接入。之所以不直接暴露原生 Redis Cluster，核心是<strong>资源收敛</strong>：</p>
+<ul><li><strong>集群规模</strong>：Redis 实例间用 Gossip 协议传播节点数据，每个 Gossip 消息约 104 字节 payload，按 1000 实例集群计算、每两节点一次通信约消耗 24KB 带宽——规模越大网络带宽越先成为瓶颈（官方也建议集群规模不宜过多）。因此选择维护<strong>多个固定规格的 Redis Cluster</strong>，由 Proxy 统一对外。</li><li><strong>客户端接入</strong>：原生 Redis 把 slot 映射等逻辑放在客户端，增加有状态维护成本；Proxy 对外表现为一个个独立 Redis 实例、内部维护路由，既减轻客户端负担，也收敛了实例上的连接开销。</li></ul>
+<p><strong>新特性与生态</strong>：实现了可靠性更强的 RedLock 分布式锁（满足极端场景不丢锁，并提供更安全的解锁方式防误解锁）；加载 TairString（带版本号 string）、TairHash（字段级版本号 + 过期时间 hash）、BloomFilter 三个 module；Proxy 与 Cluster 接入 WePS、Client 2.0 内置 WeAPM，形成 metrics/tracing 全链路追踪。</p>
+<p><strong>持久化 KV 选型</strong>：Redis 全内存、存储成本高，无法满足大容量、低成本、强一致（多副本、偏数据库而非缓存）的需求。调研后计划引入并代理 TiKV 与 KvRocks，抽象为 WeRedis 的"分区"，对外仍提供 Redis 协议以实现业务最小改造迁移：</p>
+<div class="table-wrap"><table><thead><tr><th>候选</th><th>优势</th><th>短板</th></tr></thead><tbody><tr><td>TiKV</td><td>基于 Raft 提供强一致；原生水平扩容；底层 Put/Get 支持多命令批量事务</td><td>Java client 对事务 KV 支持弱、暂不支持悲观锁；事务 KV 备份导出未支持；Redis 数据结构映射到 KV 开发量大</td></tr><tr><td>KvRocks</td><td>原生 Redis 协议，Proxy 只需透传，开发量小</td><td>主从异步同步，master 故障有丢数据风险（官方计划后续支持半同步）；有冷备但缺热备</td></tr></tbody></table></div>
+<p><strong>工程要点</strong>：</p>
+<ul><li>"不暴露原生集群、加一层 Proxy"的价值在于把路由、连接、规模控制收口到平台侧；当集群规模受 gossip 开销制约时，多个固定规格小集群优于一个超大集群。</li><li>协议兼容是降低迁移成本的关键杠杆——对外维持 Redis 协议，业务可从缓存平滑切到持久化 KV 而少改代码。</li><li>强一致与协议兼容存在张力：TiKV 强一致但改造量大、KvRocks 兼容好但一致性弱；金融场景要在"丢数据风险"与"落地成本"之间做明确取舍，没有银弹。</li><li>中间件平台把可观测（metrics/tracing）与可靠性原语（RedLock）做成内置能力，是"服务自治、故障可定位"在缓存层的体现。</li></ul>
+<p>来源：<a href="https://mp.weixin.qq.com/s?__biz=MzIxMjI0NjQwNQ==&amp;mid=2654193955&amp;idx=1&amp;sn=181b24a6b52b7456c786e6ae03e8df29" target="_blank" rel="noopener noreferrer">WeRedis 的那些事</a>（微信公众号 TCTP，2022-08，作者 skyjiang / 中间件平台室，一手）。</p>
+<h2 id="容器化实践金融场景-k8s-落地的取舍2021">容器化实践：金融场景 K8s 落地的取舍（2021）<a class="h-anchor" href="#容器化实践金融场景-k8s-落地的取舍2021" aria-label="复制本节链接">#</a></h2>
+<p>微众容器平台负责人陈广镇、李焕在 Techo 开发者大会云原生专题的分享，讲的是容器化"怎么落地"——与前几节中间件的架构演进互为底座：容器承载了超过一半实例（含核心金融系统），WeRedis 这类 PaaS 应用的调度也运行其上。</p>
+<p><strong>里程碑</strong>：</p>
+<div class="table-wrap"><table><thead><tr><th>时间</th><th>进展</th></tr></thead><tbody><tr><td>2018 年底</td><td>应用容器化项目启动；生产在私有机房、基础设施有差异，容器管理系统走自研、基于开源定制</td></tr><tr><td>2019-01</td><td>第一个版本上线：多 K8s 集群管理，适配现有基础架构</td></tr><tr><td>2019-02</td><td>接入 TKE 快速构建开发测试环境，利用腾讯云伸缩能力减少环境维护</td></tr><tr><td>2019-06</td><td>优化核心调度，支持多业务多 DCN 共享资源池</td></tr><tr><td>2019-12</td><td>统一通用运维服务，收敛过往各式运维工具，增加金融级安全管理，优化 K8s 执行命令性能</td></tr><tr><td>2020 年初</td><td>启动全量应用容器化，超过一半实例跑在容器上，含核心金融系统</td></tr><tr><td>2020 年中</td><td>2.0 迭代：定制化 Harbor、应用画像、通用 Operator API</td></tr></tbody></table></div>
+<p><strong>实施策略</strong>：定位为公司级平台服务、功能全部 API 服务化、IaaS 服务化并与 PaaS 融合；迁移坚持两条——<strong>适配现有基础设施与运维体系</strong>（初期保持与 VM 一致的体验，应用无感迁移）、<strong>必须稳</strong>（金融监管压力下杜绝大面积不可用）。为此对 K8s 能力做了大量限制与定制。</p>
+<p><strong>三项关键工程取舍</strong>：</p>
+<ul><li><strong>网络选 underlay 而非 overlay</strong>：开源网络插件会带来两套网络体系无法直连、IP 难固定、拆包分包性能损耗（网联交易耗时敏感）三个问题。微众自研 wecni 把容器虚拟网卡插到网桥、由交换机做网关，容器与虚拟机同处一层网络、复用同一防火墙策略；ipamd 记录容器—IP—机架关系，发版与重启保持 IP 不变；DMZ/ECN 区支持单容器多网卡（默认出外网、内网走静态路由）。</li><li><strong>全局调度补 K8s 视野局限</strong>：K8s 只能看到本集群，而数据中心有多个 K8s 集群；微众开发跨集群、跨业务部门的全局调度服务，精确控制每个子系统在每个 DCN 的实例数，并兼顾未容器化的 VM 实例。再叠加基于应用画像的调度（聚合 Prometheus 监控、CMDB 元数据、运维属性、依赖关系），用亲和度与优先级打散相似实例。</li><li><strong>把 kubectl 关进运维平台</strong>：原生 K8s 发布要编辑 yaml、手工操作多、无法模板化与审计；微众做容器部署平台实现模板化、可视化、可审计，并用统一运维平台收敛登录、日志、上传下载等操作，审计过滤命令、封装高频操作；默认关闭容器特权模式，定位问题时有计划地临时放开。</li></ul>
+<p><strong>风险与问题</strong>：</p>
+<div class="table-wrap"><table><thead><tr><th>类别</th><th>实践中的问题</th><th>处置</th></tr></thead><tbody><tr><td>安全</td><td>Docker/K8s 漏洞需大规模升级集群，影响其上容器</td><td>定期评估、合并多个漏洞与 Feature 后升级；特权按需放开并审计</td></tr><tr><td>资源隔离</td><td>个别容器高磁盘 IO 拖垮同宿主的其他容器</td><td>IO 敏感与不敏感实例分开调度；调研 Cgroup2 等隔离技术</td></tr><tr><td>版本兼容</td><td>生产 OS 内核 3.10 与部分 K8s 版本组合导致内存泄漏、容器 OOM</td><td>关注社区、定时升级版本</td></tr><tr><td>数据丢失</td><td>K8s 用 ETCD 存取数据</td><td>多重备份 + 跨 IDC 多地高可用部署</td></tr><tr><td>故障影响</td><td>宿主机失联后恢复，K8s 驱逐容器、大量关闭操作推高 CPU，影响联机交易</td><td>具备快速介入与恢复能力</td></tr></tbody></table></div>
+<p><strong>工程要点</strong>：金融容器化的难点不在"把应用装进容器"，而在适配既有基础设施与运维体系、满足固定 IP 与审计等监管要求、并把稳定性置于资源利用率之上——这三点决定了微众选择 underlay、自研插件与收敛 kubectl，而非照搬开源云原生栈。后续规划从"推动系统容器化"转向拥抱云原生，在 CI/CD、微服务、动态扩缩容上发力并回馈开源。（DCN 单元化的架构语义见 <a href="architecture.html">architecture.md</a>；Redis 这类 PaaS 应用的容器化流程见本文 WeRedis 一节。）</p>
+<p>来源：<a href="https://mp.weixin.qq.com/s/AZgylzVXwzxCjdgeSXjowQ" target="_blank" rel="noopener noreferrer">微众银行案例｜容器化实践在金融行业落地面临的问题和挑战</a>（Techo 开发者大会分享，作者陈广镇 / 李焕，微众银行容器平台负责人，2021-01，一手）。</p>
+<h2 id="可观测性的中间件底座trace--log--metric-的组件选型2022">可观测性的中间件底座：Trace / Log / Metric 的组件选型（2022）<a class="h-anchor" href="#可观测性的中间件底座trace--log--metric-的组件选型2022" aria-label="复制本节链接">#</a></h2>
+<p>第一节提到"借助可观测性平台用一笔交易流水还原完整交易路径"——这条能力的底座同样是中间件。微众银行高级开发工程师陈翼（Apache EventMesh Committer / Skywalking Contributor）在 ArchSummit 深圳 2022 披露了三大支柱的选型与改造：主角不是新建一套平台，而是<strong>用消息、存储、采集类中间件把开源组件改造成能扛金融规模的基础设施</strong>。</p>
+<div class="table-wrap"><table><thead><tr><th>支柱</th><th>开源方案在金融规模下的问题</th><th>中间件选型与改造</th></tr></thead><tbody><tr><td><strong>Trace 追踪</strong></td><td>TraceSDK 接入成本高、JavaAgent 接入风险高；后端高 TPS 写入带来高存储成本</td><td>对比 Skywalking / Pinpoint / OpenTelemetry / ElasticAPM 后选 Skywalking 为基础原型；在 JavaAgent 之上抽取埋点 TraceSDK，提供两种埋点方式供业务接入；服务端用 <strong>TiDB</strong> 存追踪数据，持续优化 Batch 写入、写入前压缩、写入前合并</td></tr><tr><td><strong>Log 日志</strong></td><td>ELK 存储成本高、日志高峰丢数据、数据脱敏困难</td><td>从 ELK 定制转向 <strong>LOKI + Grafana</strong>；用 <strong>WeMQ 消息中间件</strong>做缓存、<strong>MSS-LOGIMPORT</strong> 模块做日志导入，解决存储成本与定制脱敏</td></tr><tr><td><strong>Metric 指标</strong></td><td>云原生主流 Prometheus 在行内需要统一入口</td><td><strong>Prometheus + JavaAgent</strong> 实现指标统一采集、统一存储查询，并基于 <strong>WeMQ</strong> 做指标共享与告警</td></tr></tbody></table></div>
+<p><strong>组件层面的四个判断</strong>：</p>
+<ul><li><strong>存储成本是金融规模下的第一约束</strong>：Trace 数据高 TPS 写入，直接照搬开源方案存储成本失控；改造方向是写入侧（Batch / 压缩 / 合并）与存储选型（TiDB 存 Trace、LOKI 替 ELK）双管齐下，而不是先上平台再优化。</li><li><strong>消息中间件是可观测性数据总线的枢纽</strong>：WeMQ 同时承担日志缓存与指标共享 / 告警，与它在消息总线演进中的角色一脉相承（见本文第一节）；<a href="ecc.html">ecc.md</a> 的告警治理是它的下游——这里解决"数据怎么采、怎么存"，那里解决"告警怎么降噪、怎么升级"。</li><li><strong>接入成本靠埋点抽象消化</strong>：在 JavaAgent 之上抽一层 TraceSDK、提供两种埋点方式，是降低业务接入成本、又不把 JavaAgent 风险直接暴露给应用的关键；这与"把非功能逻辑收敛到 SDK / 代理"的中间件主线一致。</li><li>EventMesh 的 OpenTelemetry / Prometheus 插件是可观测性在事件网格侧的对应形态（见本文第一节）——打通同步调用与异步事件的可观测，才能用一笔交易流水还原跨中间件的完整路径。</li></ul>
+<p>来源：<a href="https://archsummit.infoq.cn/2022/shenzhen/presentation/4742" target="_blank" rel="noopener noreferrer">微众银行可观测性探索与实践</a>（ArchSummit 全球架构师峰会深圳 2022，演讲人陈翼，微众银行高级开发工程师、Apache EventMesh Committer / Skywalking Contributor，一手会议演讲）。可观测性体系的运维价值（与核心改造同步验收、<code class="inline-code">trace_id</code> 贯穿、SLO 告警）见 <a href="operations.html">operations.md</a>。</p>
+    </div>
+    <nav class="doc-pager" aria-label="上一篇与下一篇">
+      <a class="pager-card" href="databases.html"><small>← 上一篇</small><strong>分布式数据库</strong><span>databases.md</span></a>
+      <a class="pager-card next" href="bigdata.html"><small>下一篇 →</small><strong>大数据平台</strong><span>bigdata.md</span></a>
+    </nav>
+    <div class="article-foot">
+      <span>原创整理内容 CC BY-SA 4.0 · 第三方引用归原作者，仅做要点提炼与来源索引</span>
+      <span>middleware.md · 2026-12-19</span>
+    </div>
+  </article>
+
+  <aside class="rail" aria-label="页内导航与关联">
+    <div class="rail-card">
+      <p class="rail-title">ON THIS PAGE</p>
+      <h3>本文目录</h3>
+      <ul class="toc" id="toc"></ul>
+    </div>
+    <div class="rail-card" id="relatedCard" hidden>
+      <p class="rail-title">RELATED CASES</p>
+      <h3>相关案例</h3>
+      <div class="rel" id="relatedCases"></div>
+    </div>
+    <div class="rail-card">
+      <p class="rail-title">SOURCE LEVELS</p>
+      <h3>证据级别</h3>
+      <div class="legend">
+        <div><span class="badge primary">一手</span><span>官网 / 年报 / 公告</span></div>
+        <div><span class="badge auth">权威二手</span><span>权威媒体 / 研究转述</span></div>
+        <div><span class="badge second">二手</span><span>一般媒体 / 第三方</span></div>
+        <div><span class="badge check">待核实</span><span><a href="verification.html">登记待核实清单</a></span></div>
+      </div>
+    </div>
+    <div class="rail-card rail-nav">
+      <a href="../index.html">← 返回知识门户</a>
+      <a href="../atlas.html">案例图谱 →</a>
+      <a href="../index.html?focus=search">全站搜索</a>
+    </div>
+    <a class="to-top" href="#top" data-to-top>↑ 返回顶部</a>
+  </aside>
+</div>
+
+<button class="to-top-float" type="button" id="toTopFloat" aria-label="返回顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/cases-data.js"></script>
+<script src="../assets/reader.js"></script>
+</body>
+</html>

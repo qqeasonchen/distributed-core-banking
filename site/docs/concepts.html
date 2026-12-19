@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>核心概念与工程判断 — 银行分布式核心系统资料集</title>
+<meta name="description" content="复式记账、账户、强一致与「分布在哪」的职责边界。">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="page-reader" id="top">
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header light reader-header">
+  <div class="wrap-wide top-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">阅</span><span>银行分布式核心系统资料集<span class="brand-sub">DEEP READER · 文档阅读</span></span></a>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="nav-link" href="../index.html">知识门户</a>
+        <a class="nav-link" href="../atlas.html">案例图谱</a>
+        <a class="nav-link" href="../index.html#map">内容地图</a>
+        <a class="nav-link active" href="../docs/concepts.html">文档阅读</a>
+        <a class="nav-link" href="../docs/readme.html">仓库说明</a>
+    </nav>
+    <div class="tools" aria-label="阅读工具">
+      <button class="menu-btn" type="button" id="menuBtn" aria-label="打开文档目录" aria-expanded="false">目录</button>
+      <span class="label">字号</span>
+      <button type="button" id="fontDown" aria-label="缩小字号">A−</button>
+      <button type="button" id="fontUp" aria-label="放大字号">A+</button>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="打开导航" data-nav-toggle><span></span></button>
+  </div>
+</header>
+
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+<div class="reader-layout">
+  <aside class="sidebar" id="sidebar" aria-label="文档目录">
+    <div class="side-head">
+      <div><p class="side-cap">LIBRARY · 27 篇正文</p><h2>文档目录</h2></div>
+      <button class="side-toggle" type="button" id="toggleAll" aria-label="展开或收起全部分组">展开全部</button>
+    </div>
+    <details class="nav-group" open><summary><span><span class="gnum">01</span>全局认知</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="timeline.html" data-doc="timeline"><span>发展时间线</span><span class="en">timeline.md</span></a><a class="side-doc active" href="concepts.html" data-doc="concepts"><span>核心概念与工程判断</span><span class="en">concepts.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">02</span>方案与工程</span><span class="gcount">6</span></summary><div class="docs"><a class="side-doc" href="architecture.html" data-doc="architecture"><span>分布式架构</span><span class="en">architecture.md</span></a><a class="side-doc" href="application.html" data-doc="application"><span>应用架构：分布式应用方案</span><span class="en">application.md</span></a><a class="side-doc" href="migration.html" data-doc="migration"><span>迁移工程</span><span class="en">migration.md</span></a><a class="side-doc" href="delivery.html" data-doc="delivery"><span>建设交付实施</span><span class="en">delivery.md</span></a><a class="side-doc" href="security.html" data-doc="security"><span>安全与合规</span><span class="en">security.md</span></a><a class="side-doc" href="testing.html" data-doc="testing"><span>测试与质量保障</span><span class="en">testing.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">03</span>技术组件</span><span class="gcount">3</span></summary><div class="docs"><a class="side-doc" href="databases.html" data-doc="databases"><span>分布式数据库</span><span class="en">databases.md</span></a><a class="side-doc" href="middleware.html" data-doc="middleware"><span>中间件</span><span class="en">middleware.md</span></a><a class="side-doc" href="bigdata.html" data-doc="bigdata"><span>大数据平台</span><span class="en">bigdata.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">04</span>基础设施与运维</span><span class="gcount">4</span></summary><div class="docs"><a class="side-doc" href="infrastructure.html" data-doc="infrastructure"><span>基础设施</span><span class="en">infrastructure.md</span></a><a class="side-doc" href="operations.html" data-doc="operations"><span>稳态运维</span><span class="en">operations.md</span></a><a class="side-doc" href="ecc.html" data-doc="ecc"><span>运维应急体系</span><span class="en">ecc.md</span></a><a class="side-doc" href="xinchuang.html" data-doc="xinchuang"><span>金融信创生态全景</span><span class="en">xinchuang.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">05</span>业务专题教程</span><span class="gcount">7</span></summary><div class="docs"><a class="side-doc" href="modeling.html" data-doc="modeling"><span>业务建模与领域模型</span><span class="en">modeling.md</span></a><a class="side-doc" href="channels.html" data-doc="channels"><span>渠道与前置</span><span class="en">channels.md</span></a><a class="side-doc" href="accounting.html" data-doc="accounting"><span>账务处理与账户体系</span><span class="en">accounting.md</span></a><a class="side-doc" href="deposits.html" data-doc="deposits"><span>存款业务</span><span class="en">deposits.md</span></a><a class="side-doc" href="loans.html" data-doc="loans"><span>贷款业务</span><span class="en">loans.md</span></a><a class="side-doc" href="credit-card.html" data-doc="credit-card"><span>信用卡核心</span><span class="en">credit-card.md</span></a><a class="side-doc" href="payments-reporting.html" data-doc="payments-reporting"><span>支付清算与监管报送</span><span class="en">payments-reporting.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">06</span>实践、市场与查阅</span><span class="gcount">5</span></summary><div class="docs"><a class="side-doc" href="cases.html" data-doc="cases"><span>银行实践案例</span><span class="en">cases.md</span></a><a class="side-doc" href="vendors.html" data-doc="vendors"><span>厂商与产品</span><span class="en">vendors.md</span></a><a class="side-doc" href="papers.html" data-doc="papers"><span>论文、白皮书与标准</span><span class="en">papers.md</span></a><a class="side-doc" href="resources.html" data-doc="resources"><span>学习资源</span><span class="en">resources.md</span></a><a class="side-doc" href="verification.html" data-doc="verification"><span>待核实与跟踪清单</span><span class="en">verification.md</span></a></div></details>
+<details class="nav-group"><summary><span><span class="gnum">07</span>仓库说明</span><span class="gcount">2</span></summary><div class="docs"><a class="side-doc" href="readme.html" data-doc="readme"><span>仓库说明与索引</span><span class="en">README.md</span></a><a class="side-doc" href="contributing.html" data-doc="contributing"><span>贡献与维护指南</span><span class="en">CONTRIBUTING.md</span></a></div></details>
+    <div class="side-note">
+      <strong>按案例查：</strong><a href="../atlas.html">打开案例图谱 →</a><br>
+      <strong>回首页：</strong><a href="../index.html#map">六组内容地图</a>
+    </div>
+  </aside>
+
+  <article class="reader" id="article" data-doc="concepts">
+    <nav class="crumbs" aria-label="面包屑">
+      <a href="../index.html">首页</a><span>/</span><a href="../index.html#group-global">全局认知</a><span>/</span><span class="current">核心概念与工程判断</span>
+    </nav>
+    <div class="doc-meta">
+      <span class="badge primary">知识层</span>
+      <span>concepts.md</span>
+      <span>193 行</span>
+      <span>约 9 分钟</span>
+      <span>资料快照 2026-12-19</span>
+      <a class="meta-link" href="https://github.com/qqeasonchen/distributed-core-banking/blob/main/concepts.md" target="_blank" rel="noopener">在 GitHub 查看源文件 ↗</a>
+    </div>
+    <details class="mobile-toc" id="mobileToc">
+      <summary>本文目录</summary>
+      <div class="mobile-toc-body" id="mobileTocBody"></div>
+    </details>
+    <div class="md-body" id="mdBody">
+<h1 id="核心概念与工程判断">核心概念与工程判断<a class="h-anchor" href="#核心概念与工程判断" aria-label="复制本节链接">#</a></h1>
+<blockquote><p><strong>本文定位</strong>：讲清"是什么"——核心银行系统的领域本质、职能边界、复式记账与账务基石、客户与账户的<strong>概念总览</strong>、分布式核心"分布在哪"，以及贯穿设计与改造的基本判断。只讲概念与判断，不讲历史叙事、科普细节与具体工程方案。 <strong>深度展开与外部交叉</strong>：账户体系详解（结构模型 / 账户类型 / 银行卡）见 <a href="accounting.html">accounting.md</a>「账户体系深度展开」，渠道与集成见 <a href="application.html">application.md</a>，演进史与技术科普见 <a href="timeline.html">timeline.md</a> / <a href="resources.html">resources.md</a>，换代建设模式见 <a href="migration.html">migration.md</a>。 具体<strong>银行案例</strong>见 <a href="cases.html">cases.md</a>，<strong>数据库产品</strong>见 <a href="databases.html">databases.md</a>，<strong>厂商</strong>见 <a href="vendors.html">vendors.md</a>，<strong>政策文号</strong>见 <a href="papers.html">papers.md</a>。</p></blockquote>
+<h2 id="core-banking核心银行系统">Core Banking（核心银行系统）<a class="h-anchor" href="#core-banking核心银行系统" aria-label="复制本节链接">#</a></h2>
+<p>银行用来支撑最基础业务运转的后台系统，本质是一个<strong>全行统一的复式账本 + 交易处理引擎</strong>。</p>
+<h3 id="功能范围与业务模块全景">功能范围与业务模块全景<a class="h-anchor" href="#功能范围与业务模块全景" aria-label="复制本节链接">#</a></h3>
+<p>新一代核心普遍按业务域拆成松耦合微服务。综合多家银行的公开架构，典型模块划分如下：</p>
+<div class="table-wrap"><table><thead><tr><th>业务模块</th><th>核心职能</th><th>主要技术痛点</th></tr></thead><tbody><tr><td><strong>客户信息</strong></td><td>客户主数据、统一客户视图、多法人客户管理</td><td>各系统客户数据割裂、无统一视图</td></tr><tr><td><strong>账户体系</strong></td><td>账户生命周期、多层级账户结构、I/II/III 类账户</td><td>账户离散、跨账户实体业务难支持、热点账户</td></tr><tr><td><strong>存款</strong></td><td>活期/定期、计息结息、双余额与日切</td><td>7×24 不间断与日终批处理的冲突、热点账户</td></tr><tr><td><strong>贷款</strong></td><td>授信、放款、还款计划、计息</td><td>产品与核算耦合、利率市场化</td></tr><tr><td><strong>支付清算</strong></td><td>转账、大小额、跨行清算、代收代付</td><td>清算账户热点、交易核算耦合</td></tr><tr><td><strong>产品与定价</strong></td><td>产品工厂、参数化配置、差异化定价</td><td>产品创新周期长、定制代码多</td></tr><tr><td><strong>会计核算 / 总账</strong></td><td>分录、总账、报表、业会分离</td><td>交易与核算强耦合、核算规则变更要停机</td></tr><tr><td><strong>参数与运营</strong></td><td>利率/费率/汇率配置、参数中心</td><td>参数散落、变更风险高</td></tr><tr><td><strong>批量与日切</strong></td><td>日终批处理、结息、跑批、日切</td><td>批处理窗口长、联机与批量互斥（落地实证：<a href="databases.html">微众银行 TiDB 贷款核心批量实践</a>）</td></tr></tbody></table></div>
+<blockquote><p><strong>共性判断</strong>：这些痛点高度同源——<strong>耦合</strong>。交易与核算耦合、账户与产品耦合、业务与技术耦合。新一代核心的设计主线就是逐层解耦，再叠加分布式与信创。各模块的痛点与业界解法见 <a href="accounting.html">accounting.md</a> 与 <a href="application.html">application.md</a>。</p></blockquote>
+<h3 id="关键特征">关键特征<a class="h-anchor" href="#关键特征" aria-label="复制本节链接">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>特征</th><th>说明</th><th>对工程的约束</th></tr></thead><tbody><tr><td>集中性</td><td>全行统一一套账</td><td>单一记账主体，避免双重记账</td></tr><tr><td>7×24 运行</td><td>实时交易 + 日终批处理</td><td>联机与批量混合，互相争抢资源</td></tr><tr><td>强一致</td><td>余额、账务绝对准确</td><td>账务操作不能容忍错账，宁可拒绝</td></tr><tr><td>高可用</td><td>宕机即全行停摆</td><td>故障必须隔离在局部，不能全行扩散</td></tr></tbody></table></div>
+<h3 id="概念辨析">概念辨析<a class="h-anchor" href="#概念辨析" aria-label="复制本节链接">#</a></h3>
+<ul><li>Core Banking ≠ 手机银行 / 网银（后者是<strong>渠道层</strong>）</li><li>Core Banking ≠ 信贷 / 反洗钱系统（<strong>外围专业系统</strong>，通过接口对接）</li><li>"分布式核心" ≠ 所有层都分布式：账务的强一致单元内部仍是集中式逻辑，分布式体现在应用微服务化、数据分片多副本、基础设施池化三层</li></ul>
+<blockquote><p>渠道层（网银 / 手机银行）的分层与安全认证是"渠道与核心分离"的具体落点，见 <a href="channels.html">channels.md</a>「电子银行渠道」；银行体系与机构层级等新人基础见 <a href="resources.html">resources.md</a>。</p></blockquote>
+<h2 id="复式记账银行账本的基石">复式记账：银行账本的基石<a class="h-anchor" href="#复式记账银行账本的基石" aria-label="复制本节链接">#</a></h2>
+<p>理解银行核心，先要理解它处理的对象——<strong>账</strong>，而不是"数据库表"。现代银行账本源自 1494 年卢卡·帕乔利（Luca Pacioli）系统化的<strong>复式记账法</strong>。</p>
+<h3 id="会计恒等式与账务不变量">会计恒等式与账务不变量<a class="h-anchor" href="#会计恒等式与账务不变量" aria-label="复制本节链接">#</a></h3>
+<pre class="code-block"><code>资产 = 负债 + 所有者权益        (Assets = Liabilities + Equity)</code></pre>
+<p>每一笔交易都记作<strong>金额相等、方向相反</strong>的两条记录（借 Debit / 贷 Credit），因此恒等式永远成立。这带给核心系统一个极其宝贵的工程性质：</p>
+<blockquote><p><strong>账务正确性可以由数学不变量校验</strong>——"有借必有贷，借贷必相等"。这正是"总分核对""账证核对"能够自动化的根本原因，也是分布式核心必须守住的单笔 ACID 底线。</p></blockquote>
+<p>理解这一点，才能明白为什么核心迁移后必须做恒等式校验、为什么"结果对了但账错了"是不可接受的。</p>
+<h3 id="借贷的方向语义">借贷的方向语义<a class="h-anchor" href="#借贷的方向语义" aria-label="复制本节链接">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>账户类型</th><th>借方（Dr）</th><th>贷方（Cr）</th></tr></thead><tbody><tr><td>资产</td><td>增加</td><td>减少</td></tr><tr><td>负债</td><td>减少</td><td>增加</td></tr><tr><td>收入</td><td>减少</td><td>增加</td></tr><tr><td>费用</td><td>增加</td><td>减少</td></tr></tbody></table></div>
+<ul><li>客户<strong>存款</strong>：银行视角负债增加 → 贷记客户存款账户；同时资产（现金/存放央行）增加 → 借记资产科目</li><li>客户<strong>取款</strong>：方向相反</li><li>银行对账单上的"借/贷"与记账主体视角<strong>互为镜像</strong>——这是核对时最容易混淆的地方</li></ul>
+<h2 id="客户与账户体系核心的锚点">客户与账户体系：核心的锚点<a class="h-anchor" href="#客户与账户体系核心的锚点" aria-label="复制本节链接">#</a></h2>
+<p>客户与账户是存款、贷款、支付、核算各模块共同依赖的主数据，其模型是否统一决定了整个核心能否真正解耦。</p>
+<ul><li><strong>客户中心化</strong>：沉淀客户主数据、形成统一客户视图，支持多法人客户管理——解决各系统客户数据割裂、无统一视图的通病。</li><li><strong>多层级账户结构</strong>：支持母虚子实、母实子虚、母实子实等结构，覆盖线上线下多类账户（含 I/II/III 类账户）及其升降级。</li><li><strong>以客户为中心构建账户核心</strong>：账户是客户、产品、核算三者的共同锚点；账户模型不统一，客户视图、产品体系、核算系统都无法统一。</li><li><strong>多法人托管</strong>：省级银行合并重组后，存款、贷款、客户、合约、总账全面解耦，支持多法人并行托管与渐进式合并。</li></ul>
+<blockquote><p><strong>关键判断</strong>：账户体系重构往往是合并重组类银行的<strong>第一优先级</strong>。业界实践中，广东华兴银行把分散的核心、贷款、储蓄、电子账户、综合账户体系汇聚为统一全功能核心，神州信息在多法人新核心中把账户与总账全面解耦。具体案例见 <a href="cases.html">cases.md</a>。</p></blockquote>
+<blockquote><p><strong>账户体系深度展开的去处</strong>：账户体系的监管脉络与层次解析、分类与结构模型、账户类型科普、银行卡账务本质四篇，见 <a href="accounting.html">accounting.md</a>「账户体系深度展开」；"交易"的联机 / 批量两种形态见 <a href="accounting.html">accounting.md</a>「7×24 不间断 vs 日终批处理」。本节只保留客户与账户的核心概念与关键判断。</p></blockquote>
+<p><strong>从客户信息到 ECIF</strong>：早期银行围绕存、贷、核算、信贷、理财各建系统，同一客户在核心 / 信贷 / 理财各有一套客户号，各系统保留不一致副本，制约"以客户为中心"。ECIF（企业级客户信息管理系统）的目标是统一客户信息、打通孤岛、形成全行统一可信的"统一客户视图"，向上支撑 CRM、风险评级、精准营销与客户画像。其建设可归纳为三件事：<strong>定标准</strong>（证件类型、地址、国家代码等数据标准，在开发测试中增加落标评审与校验节点）、<strong>洗数据</strong>（客户三要素 / 十二要素治理、重复客户分步整治、手机号实名核验）、<strong>建系统</strong>（客户识别 / 信息归并与回退、与渠道 / 业务 / 管理类系统交互）。ECIF 定位是定义标准、规范治理、提供识别与归并能力，<strong>不含客户画像、标签体系等更高阶应用</strong>；原则上除客户编号及三要素外，各业务系统不重复保存 ECIF 已有基础信息。来源：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247485128&amp;idx=1&amp;sn=44d776633a6db028f63da0491577c2e8" target="_blank" rel="noopener noreferrer">银行客户领域：经营之本、ECIF系统与常见术语</a>（「小代嘚吧嘚」，2026-02）。</p>
+<h2 id="核心系统的演进与边界从电子账本到分布式核心">核心系统的演进与边界：从电子账本到分布式核心<a class="h-anchor" href="#核心系统的演进与边界从电子账本到分布式核心" aria-label="复制本节链接">#</a></h2>
+<blockquote><p>前面讲核心"是什么"。这一节补充它<strong>怎么演化到今天</strong>、<strong>职责边界在哪</strong>——这决定了为什么新一代核心要"瘦"、要解耦、要分布式。内容源自「小代嘚吧嘚」整体认知系列，为作者对业界的个人梳理口径。</p></blockquote>
+<h3 id="六个发展阶段">六个发展阶段<a class="h-anchor" href="#六个发展阶段" aria-label="复制本节链接">#</a></h3>
+<p>国内银行核心大体经历六个阶段（不同作者对起止年份略有出入，此处取主流口径）：</p>
+<div class="table-wrap"><table><thead><tr><th>阶段</th><th>时期</th><th>形态与关键动因</th></tr></thead><tbody><tr><td>手工时代</td><td>1980 年前</td><td>账本 + 算盘、人工核算；遗留"台账 / 登记簿 / 出纳""储蓄天数按 30 天、一年 360 天"等概念</td></tr><tr><td>PC 单机（会计电算化）</td><td>1980 年代</td><td>网点各自"电子账本"，解决记账效率；<strong>以账户为中心</strong>，账户是唯一关联标识；无通存通兑，形成信息孤岛</td></tr><tr><td>联网联机</td><td>1980 末—1990 初</td><td>网络连通网点，通存通兑、区域主机、柜面与后台分离；ATM 与"金卡工程"（1993 发起、1997 年底发卡 5 万余张）</td></tr><tr><td>全国大集中</td><td>1990 末—2008</td><td>应对入世与风险管理，全行一本账、引入 IOE；工行"9991"3 年合并 36 个计算中心为京沪两中心、建行 DCC 覆盖 38 个一级分行；数据量增 10—100 倍，催生 7×24 与"以客户为中心"</td></tr><tr><td>瘦核心</td><td>2008—2015</td><td>针对"胖核心"提出"小核心、大外围"，剥离管理审批 / 统计分析 / 报表 / 第三方对接（ESB、ECIF），出现"大总账"、产品工厂与定价模型</td></tr><tr><td>分布式微服务</td><td>2015 至今</td><td>网商（2015-06）、微众（2015-09）走去 IOE 路线；2016—2017 年监管规划推动架构转型</td></tr></tbody></table></div>
+<blockquote><p>CORE Banking System 的 CORE 是 <strong>C</strong>entralized <strong>O</strong>nline <strong>R</strong>eal-time <strong>E</strong>xchange（集中式在线实时交互）的缩写，并非字面"核心"之意。</p></blockquote>
+<blockquote><p><strong>演进细节的去处</strong>：五大建设模式（外购 / 外包 / 自研 / 主导 / 托管）属换代实施方法，见 <a href="delivery.html">delivery.md</a>「五大建设模式」；主机技术栈（z/OS / COBOL / DB2 / CICS）与 COBOL 兴衰属历史科普，见 <a href="resources.html">resources.md</a>「主机时代技术栈与语言科普」；金融科技三阶段见 <a href="timeline.html">timeline.md</a>「补充视角：金融科技的三个阶段」。本节只保留"是什么 / 边界在哪"的主线。</p></blockquote>
+<h3 id="功能边界核心是什么不是什么">功能边界：核心是什么、不是什么<a class="h-anchor" href="#功能边界核心是什么不是什么" aria-label="复制本节链接">#</a></h3>
+<div class="table-wrap"><table><thead><tr><th>核心系统<strong>是</strong></th><th>核心系统<strong>不是</strong></th></tr></thead><tbody><tr><td>处理最基本的存贷款，是其他系统的基础、处于承上启下位置</td><td>不面对客户的渠道前端（网银 / 手机银行属渠道层）</td></tr><tr><td>相对稳定，只涵盖需求稳定的产品与处理环节</td><td>不承担信贷 / 贸易融资等复杂流程审批</td></tr><tr><td>封闭、被动的服务提供者，只对外提供交易处理（加密机调用例外）</td><td>不承担管理会计、风险管理、客户分析，但提供多维分析依据</td></tr><tr><td>可是一个系统，也可是覆盖相关业务的系统群</td><td>只保留业务与报表必需的客户信息，不含全量客户信息</td></tr><tr><td>含必要内部辅助管理（机构、现金、尾箱）</td><td>原则上不主动发起业务、不直接对外连渠道、不开放数据库调用</td></tr></tbody></table></div>
+<p>"胖核心"因大而全、耦合强而受限；真正要拆的是<strong>管理审批、历史冷数据、统计报表</strong>三类。各行拆法不同（有的拆核算做交易核算分离、有的拆客户建 ECIF），无统一标准。信用卡 / 投行等业务与传统核心差异大，宜分系统处理。</p>
+<p><strong>应用集成与松耦合的方法</strong>（集成五阶段、松耦合三判断）属应用架构设计方法，已移至 <a href="application.html">application.md</a> 的"应用集成与松耦合"一节。</p>
+<blockquote><p><strong>认知类文章来源</strong>（「小代嘚吧嘚」整体认知系列，代堂鸣等，2018—2022，作者个人梳理）：<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484370&amp;idx=1&amp;sn=968a30339b61f3c1769a1fbb9a6a0e31" target="_blank" rel="noopener noreferrer">核心系统历史与发展</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484517&amp;idx=1&amp;sn=0e6a76723bc1f7b2cbcac52a191c8779" target="_blank" rel="noopener noreferrer">国内银行核心系统的发展</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484539&amp;idx=1&amp;sn=f18145903e3e3e16b331c59e7f47e286" target="_blank" rel="noopener noreferrer">分布式和集中式的对比</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247485058&amp;idx=1&amp;sn=d631c12c335848b17529437e9b022aed" target="_blank" rel="noopener noreferrer">发展历程与五大模式</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484737&amp;idx=1&amp;sn=abdda83167621e46fea0b47c9ed4777c" target="_blank" rel="noopener noreferrer">功能边界</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484395&amp;idx=1&amp;sn=e8cb0ac9fb606da42249a5fb12df5f99" target="_blank" rel="noopener noreferrer">企业架构与核心建设</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484406&amp;idx=1&amp;sn=4d0e37218fcbc540f66b4e1114a2f067" target="_blank" rel="noopener noreferrer">核心业务模块介绍</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484957&amp;idx=1&amp;sn=cd22a6431a9a591e2c4ff716cfd5080c" target="_blank" rel="noopener noreferrer">应用集成</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484900&amp;idx=1&amp;sn=c0c64a1f3b4954310cfa2d8ac2e04783" target="_blank" rel="noopener noreferrer">松耦合</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484443&amp;idx=1&amp;sn=902ca15106bc6628ce590a7676e59f4b" target="_blank" rel="noopener noreferrer">交易是什么</a>。业务模块与机构 / 账户科普另见<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247483982&amp;idx=1&amp;sn=6f3c1f1db8250a6f270cc71078b26d50" target="_blank" rel="noopener noreferrer">小胖介绍银行业务系统</a>、<a href="https://mp.weixin.qq.com/s?__biz=MzIzMTk2NjAzMg==&amp;mid=2247484967&amp;idx=1&amp;sn=f43da808f8ac3d60587d9d10e87fccf0" target="_blank" rel="noopener noreferrer">同城票据业务</a>（提出 / 提入 / 退票、纸质与电子交换、票据池与提示承兑的报文流程）。项目过程与科普类文章见 <a href="migration.html">migration.md</a>，国际市场数据见 <a href="vendors.html">vendors.md</a>。</p></blockquote>
+<h2 id="分布式核心分布在哪">分布式核心"分布在哪"<a class="h-anchor" href="#分布式核心分布在哪" aria-label="复制本节链接">#</a></h2>
+<p>一个常见误解是把"分布式"等同于"全部打散"。实际上核心的分布式是分层的，各层分布的意义不同：</p>
+<div class="table-wrap"><table><thead><tr><th>层</th><th>分布的是什么</th><th>工程价值</th></tr></thead><tbody><tr><td><strong>应用层</strong></td><td>单体拆微服务，按业务域独立部署</td><td>隔离变化、独立发布、故障影响范围可控</td></tr><tr><td><strong>数据层</strong></td><td>数据分片 + 多副本</td><td>突破单机容量、跨机房高可用</td></tr><tr><td><strong>单元层</strong></td><td>数据与流量按维度切到独立单元，单元内闭环</td><td>故障隔离、异地多活、细粒度灰度（见 <a href="architecture.html">architecture.md</a>）</td></tr><tr><td><strong>基础设施层</strong></td><td>x86 集群、容器、多数据中心、一云多芯</td><td>池化弹性、摆脱单一硬件供应</td></tr></tbody></table></div>
+<p>真实实践印证了这种分层：网商银行作为首个把分布式数据库用于银行核心账务的案例，走的是"数据层 + 基础设施层"分布、账务强一致逻辑不变的路径；蚂蚁 LDC、交通银行贷记卡则进一步把分布推进到<strong>单元层</strong>（数据与流量按维度切分、单元内闭环），但账务操作本身仍在单元内强一致完成。</p>
+<blockquote><p><strong>关键判断</strong>：账务的强一致单元内部仍是集中式逻辑。"分布"解决的是容量、可用性与隔离，不是把一笔账务拆成多个不一致的片段。</p></blockquote>
+<h2 id="一致性与可用性工程上怎么用">一致性与可用性：工程上怎么用<a class="h-anchor" href="#一致性与可用性工程上怎么用" aria-label="复制本节链接">#</a></h2>
+<p>分布式系统的理论边界（CAP、一致性模型、隔离级别）已有成熟定论，这里不重复推导，只给出<strong>落到核心工程上的判断</strong>。理论出处见文末。</p>
+<h3 id="按操作粒度做权衡不按系统贴标签">按操作粒度做权衡，不按系统贴标签<a class="h-anchor" href="#按操作粒度做权衡不按系统贴标签" aria-label="复制本节链接">#</a></h3>
+<ul><li><strong>账务类操作</strong>（记账、余额变更）：属强一致路径，宁可拒绝也不能错账，接受为此付出的延迟代价；</li><li><strong>查询类操作</strong>（历史明细、报表、对账）：可容忍短暂滞后，用最终一致换取可用性与低延迟；</li><li><strong>结论</strong>：同一个系统内，不同操作可以有不同的一致性强度。<strong>"我们的系统是 CP 还是 AP"是个伪命题</strong>——正确的问题是"哪类操作在分区时优先保一致，哪类优先保可用"。</li></ul>
+<h3 id="事务隔离不能凭名字推断保证">事务隔离：不能凭名字推断保证<a class="h-anchor" href="#事务隔离不能凭名字推断保证" aria-label="复制本节链接">#</a></h3>
+<blockquote><p><strong>厂商映射陷阱</strong>：不同数据库对同一隔离级别名称的实现差异很大（如某数据库的 <code class="inline-code">REPEATABLE READ</code> 实际是快照隔离，仍可能出现写偏斜）。<strong>不能凭隔离级别的名字推断实际保证</strong>。</p></blockquote>
+<p>工程对策：</p>
+<ul><li>资金类业务不依赖数据库默认隔离级别，而在<strong>业务层用 TCC/Saga 做冻结与补偿</strong>（见 <a href="architecture.html">architecture.md</a>）；</li><li>对关键一致性场景，用<strong>故障注入实测</strong>验证厂商承诺，而不是只读文档（见 <a href="migration.html">migration.md</a> 的对抗性验证）；</li><li>写偏斜（两个事务各读各写、单看合法合起来破坏不变量）是金融系统最需警惕的异常类型。</li></ul>
+<h2 id="常见误区辨析">常见误区辨析<a class="h-anchor" href="#常见误区辨析" aria-label="复制本节链接">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>误区</th><th>事实</th><th>来自实践的证据</th></tr></thead><tbody><tr><td>"上了分布式数据库就完成核心改造了"</td><td>数据库只是数据底座；应用拆分、业务建模、单元化、迁移工艺、运维体系缺一不可</td><td>国有大行核心换代都伴随企业级业务建模（领域/组件拆解）与六步实施工艺，而非只换库</td></tr><tr><td>"TPC-C 榜首就能上核心"</td><td>基准测试是入场券，真正的落地标准是长期稳定运行、零事故、生态成熟度</td><td>金融核心数据库多经过 5—6 年与共建银行的联合研发和长期运行才被信任</td></tr><tr><td>"单元切得越多越好"</td><td>单元数应与容灾需求、数据量级、团队驾驭能力匹配，过度单元化徒增运维复杂度</td><td>平安银行按零售/对公分别划分 64 / 16 个单元，头部客户独享，是按业务分层而非一味求多</td></tr><tr><td>"切换成功 = 迁移完成"</td><td>只有老系统真正下线、单轨运行才算完成；长期双轨是新债务</td><td>工行、四川农商等以大机/主机正式下电作为改造收官标志</td></tr><tr><td>"两地三中心 = 异地多活"</td><td>两地三中心的异地中心常是冷备，"有而不敢用"；多活要求备单元日常承接真实流量</td><td>网商银行四个单元跨两城承载真实流量，区别于异地冷备</td></tr></tbody></table></div>
+<h2 id="术语对照">术语对照<a class="h-anchor" href="#术语对照" aria-label="复制本节链接">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>中文</th><th>英文</th></tr></thead><tbody><tr><td>核心银行系统</td><td>Core Banking System</td></tr><tr><td>复式记账 / 借贷记账</td><td>Double-entry Bookkeeping</td></tr><tr><td>会计恒等式</td><td>Accounting Equation</td></tr><tr><td>总分核对 / 账证核对</td><td>Ledger Reconciliation</td></tr><tr><td>强一致 / 最终一致</td><td>Strong / Eventual Consistency</td></tr><tr><td>可串行化 / 快照隔离</td><td>Serializability / Snapshot Isolation (SI)</td></tr><tr><td>写偏斜</td><td>Write Skew</td></tr><tr><td>分区容错</td><td>Partition Tolerance</td></tr><tr><td>单元 / 逻辑数据中心</td><td>Set / Logical Data Center (LDC)</td></tr><tr><td>同城双活 / 异地多活</td><td>Same-city Active-Active / Multi-region Active-Active</td></tr><tr><td>恢复点目标 / 恢复时间目标</td><td>RPO / RTO</td></tr></tbody></table></div>
+<h2 id="延伸阅读">延伸阅读<a class="h-anchor" href="#延伸阅读" aria-label="复制本节链接">#</a></h2>
+<ul><li>账务与复式记账：<a href="https://www.double-entry-bookkeeping.com/bookkeeping-basics/debit-and-credit/" target="_blank" rel="noopener noreferrer">Double Entry Bookkeeping — Debit and Credit</a></li><li>CAP 与一致性的工程解读：<a href="https://www.theorempath.com/topics/cap-theorem" target="_blank" rel="noopener noreferrer">CAP Theorem 的定义与证明</a>、<a href="https://valery.tech/engineering/distributed-systems/guarantees" target="_blank" rel="noopener noreferrer">Consistency Guarantees</a></li><li>事务隔离的工程实测：<a href="https://github.com/ept/hermitage" target="_blank" rel="noopener noreferrer">Hermitage 项目</a></li><li>系统综合理论：<a href="https://dataintensive.net/" target="_blank" rel="noopener noreferrer">Designing Data-Intensive Applications</a>（O'Reilly, 2017）一致性模型与事务章节</li></ul>
+    </div>
+    <nav class="doc-pager" aria-label="上一篇与下一篇">
+      <a class="pager-card" href="timeline.html"><small>← 上一篇</small><strong>发展时间线</strong><span>timeline.md</span></a>
+      <a class="pager-card next" href="architecture.html"><small>下一篇 →</small><strong>分布式架构</strong><span>architecture.md</span></a>
+    </nav>
+    <div class="article-foot">
+      <span>原创整理内容 CC BY-SA 4.0 · 第三方引用归原作者，仅做要点提炼与来源索引</span>
+      <span>concepts.md · 2026-12-19</span>
+    </div>
+  </article>
+
+  <aside class="rail" aria-label="页内导航与关联">
+    <div class="rail-card">
+      <p class="rail-title">ON THIS PAGE</p>
+      <h3>本文目录</h3>
+      <ul class="toc" id="toc"></ul>
+    </div>
+    <div class="rail-card" id="relatedCard" hidden>
+      <p class="rail-title">RELATED CASES</p>
+      <h3>相关案例</h3>
+      <div class="rel" id="relatedCases"></div>
+    </div>
+    <div class="rail-card">
+      <p class="rail-title">SOURCE LEVELS</p>
+      <h3>证据级别</h3>
+      <div class="legend">
+        <div><span class="badge primary">一手</span><span>官网 / 年报 / 公告</span></div>
+        <div><span class="badge auth">权威二手</span><span>权威媒体 / 研究转述</span></div>
+        <div><span class="badge second">二手</span><span>一般媒体 / 第三方</span></div>
+        <div><span class="badge check">待核实</span><span><a href="verification.html">登记待核实清单</a></span></div>
+      </div>
+    </div>
+    <div class="rail-card rail-nav">
+      <a href="../index.html">← 返回知识门户</a>
+      <a href="../atlas.html">案例图谱 →</a>
+      <a href="../index.html?focus=search">全站搜索</a>
+    </div>
+    <a class="to-top" href="#top" data-to-top>↑ 返回顶部</a>
+  </aside>
+</div>
+
+<button class="to-top-float" type="button" id="toTopFloat" aria-label="返回顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/cases-data.js"></script>
+<script src="../assets/reader.js"></script>
+</body>
+</html>
