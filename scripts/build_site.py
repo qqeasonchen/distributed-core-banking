@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""把仓库里的 Markdown 资料集构建为静态网站 site/。
+"""把仓库里的 Markdown 知识库构建为静态网站 site/。
 
 只依赖 Python 标准库：
   python3 scripts/build_site.py
@@ -27,7 +27,7 @@ DOCS_OUT = SITE / "docs"
 ASSETS = SITE / "assets"
 REPO_URL = "https://github.com/qqeasonchen/distributed-core-banking"
 SNAPSHOT_DATE = "2026-12-19"
-SITE_NAME = "银行分布式核心系统资料集"
+SITE_NAME = "银行分布式核心系统知识库"
 
 # ---------------------------------------------------------------------------
 # 文档元数据（与 README 六组结构一致；27 篇正文 + README / CONTRIBUTING）
@@ -77,7 +77,7 @@ GROUPS = [
 ]
 
 EXTRA_DOCS = [
-    ("readme", "README.md", "仓库说明与索引", "资料集总览、双层结构、来源标注约定与维护入口。", "README 仓库说明 总览 索引 来源", False),
+    ("readme", "README.md", "仓库说明与索引", "知识库总览、双层结构、来源标注约定与维护入口。", "README 仓库说明 总览 索引 来源", False),
     ("contributing", "CONTRIBUTING.md", "贡献与维护指南", "文档边界、来源分级、案例条目模板、提交前校验与版权约定。", "贡献 维护 CONTRIBUTING 模板 校验", False),
 ]
 
@@ -1022,8 +1022,8 @@ def portal_html(index: dict) -> str:
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{SITE_NAME} — 把银行核心系统一次读懂</title>
-<meta name="description" content="银行分布式核心系统资料集：29 份文档，按「案例在前、方案在后」组织，覆盖账务、架构、迁移、数据库、信用卡、支付清算与监管报送。">
+<title>{SITE_NAME} — 案例、方案与判据</title>
+<meta name="description" content="{SITE_NAME}：29 份文档，按「案例在前、方案在后」组织，覆盖账务、架构、迁移、数据库、信用卡、支付清算与监管报送。">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body class="page-portal" id="top">
