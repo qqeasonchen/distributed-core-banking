@@ -68,6 +68,8 @@ python3 scripts/check_docs.py
 
 脚本会检查：内部链接与锚点是否存在、Markdown 表格列数、README 是否索引全部根目录文档、是否残留旧术语「分布式核心银行」（论文原题除外）。CI（`.github/workflows/docs-check.yml`）在 push / PR 时运行同一脚本，失败即阻断合并。
 
+外链可用性另用非阻断脚本定期检查（`scripts/check_external.py`，GitHub Actions 每周一定时或手动运行）：`python3 scripts/check_external.py`；默认只报告不阻断，`--strict` 时失败返回非零。403 / 429 多为站点反爬，需人工抽查而非直接判死链。
+
 提交清单：
 
 - [ ] `python3 scripts/check_docs.py` 通过
