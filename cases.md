@@ -465,7 +465,7 @@
 | Lloyds Banking Group | 2016 起，2024-2025 推进 | Thought Machine 首个 Tier 1 客户；2024 宣布部分零售存款迁至 Vault，**英国四大行首次采用第三方核心系统** | [Thought Machine 官网](https://www.thoughtmachine.net/our-story)（厂商自述） |
 | JPMorgan Chase | 2025 | 部分全球批发银行交易处理部署 Vault，并为 Thought Machine Series E 投资方（「银行即股东」） | [RecodeX](https://recodex.pro/?p=9044)（二手，待核实） |
 | Standard Chartered | 2020 起，持续推进 | 选择 Thought Machine 推进现代化，多市场投产 | [官网](https://www.thoughtmachine.net/)（厂商自述） |
-| Deutsche Bank | 2026-08 | 选择 Vault Core，签署 **10 年**核心现代化合同；核心系统由 15 套压至 2 套，投入约 6 亿欧元、目标 2028 年节省约 3 亿欧元 | [德意志银行新闻稿](https://www.db.com/news/detail/20260827-deutsche-bank-s-private-bank-reaches-technology-transformation-milestone?language_id=1)（一手） |
+| Deutsche Bank | 2026-08 | 选择 Vault Core，签署 **10 年**核心现代化合同 | [FinTech Futures 报道](https://www.fintechfutures.com/venture-capital-funding/thought-machine-raises-30m-from-new-investor)（二手，站点反爬，待核实） |
 | Shawbrook Bank（英国） | 2025-05 首产品 / 2025-08 全面上线 | Vault Core 上线，从签约到上线不足 9 个月 | [Thought Machine 新闻稿](https://thoughtmachine.net/press-releases/shawbrook)（一手） |
 | Thought Machine + AWS | 2026-09-29 | AI 迁移管线：AWS Transform 逆向工程 + Vault Forge，COBOL → 经测试的 Python 金融产品，含 human-in-the-loop 关卡 | [AI Frontier Post](https://aifrontierpost.com/articles/thought-machine-aws-ai-banking-migration)（二手，待核实） |
 | HBL（巴基斯坦） | 2026-05-07 | Temenos Core Banking 上线，一期 200 家分支；全面推广覆盖 4000 万+ 账户、日均约 2000 万笔 | [Nasdaq/GlobeNewswire](https://www.nasdaq.com/press-release/pakistans-hbl-goes-live-temenos-core-banking-2026-05-07)（一手新闻稿，已核对） |
