@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>原型 A · 知识门户 — 银行分布式核心系统资料集</title>
+<style>
+  :root{
+    --ink:#101b2b;
+    --navy:#0a1a2c;
+    --navy-2:#10263c;
+    --paper:#f6f2ea;
+    --card:#fffdf8;
+    --line:#e2dacd;
+    --gold:#c28a3d;
+    --gold-soft:#e8c88f;
+    --teal:#1e656d;
+    --muted:#6f6a60;
+    --red:#a54432;
+    --green:#2f6f4f;
+    --shadow:0 18px 50px rgba(16,27,43,.08);
+    --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,serif;
+    --mono:"SFMono-Regular","JetBrains Mono",Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;color:var(--ink);background:var(--paper);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+  /* ---------- Header ---------- */
+  .hero-shell{background:var(--navy);color:#f6f2ea;position:relative;overflow:hidden}
+  .hero-shell::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:
+      linear-gradient(rgba(232,200,143,.07) 1px,transparent 1px) 0 0/100% 72px,
+      linear-gradient(90deg,rgba(232,200,143,.05) 1px,transparent 1px) 0 0/72px 100%,
+      radial-gradient(900px 420px at 78% 8%,rgba(194,138,61,.18),transparent 65%),
+      radial-gradient(600px 360px at 8% 100%,rgba(30,101,109,.35),transparent 70%);
+  }
+  .site-header{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 0;border-bottom:1px solid rgba(232,200,143,.18)}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:650;letter-spacing:.02em}
+  .brand-mark{width:38px;height:38px;border:1px solid rgba(232,200,143,.55);display:grid;place-items:center;font-family:var(--serif);font-size:19px;color:var(--gold-soft);background:rgba(232,200,143,.06)}
+  .brand-sub{display:block;font-size:11px;font-weight:400;letter-spacing:.16em;color:rgba(246,242,234,.55);margin-top:2px}
+  .site-nav{display:flex;align-items:center;gap:24px;font-size:14px;color:rgba(246,242,234,.72)}
+  .site-nav a{padding:6px 0;border-bottom:1px solid transparent;transition:.2s}
+  .site-nav a:hover{color:#fff;border-color:var(--gold)}
+  .proto-pill{border:1px solid rgba(232,200,143,.4);padding:6px 13px !important;color:var(--gold-soft) !important;font-size:12px;letter-spacing:.08em}
+  .proto-pill:hover{background:rgba(232,200,143,.12);border-color:var(--gold-soft)}
+
+  .hero{position:relative;z-index:2;padding:76px 0 58px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:end}
+  .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-soft);margin:0 0 18px;display:flex;align-items:center;gap:12px}
+  .eyebrow::before{content:"";width:28px;height:1px;background:var(--gold)}
+  h1{font-family:var(--serif);font-size:clamp(38px,5vw,62px);line-height:1.16;font-weight:600;margin:0 0 20px;letter-spacing:.01em}
+  h1 em{font-style:normal;color:var(--gold-soft);position:relative;white-space:nowrap}
+  .hero-lead{font-size:16px;color:rgba(246,242,234,.72);max-width:520px;margin:0 0 32px}
+  .search-box{display:flex;align-items:center;gap:10px;background:rgba(255,253,248,.96);border:1px solid rgba(232,200,143,.35);padding:6px 8px 6px 16px;max-width:560px;box-shadow:0 20px 45px rgba(0,0,0,.25)}
+  .search-box svg{flex:none;opacity:.45}
+  .search-box input{flex:1;border:0;outline:0;background:transparent;font:inherit;font-size:15px;color:var(--ink);min-width:0;padding:10px 0}
+  .search-box input::placeholder{color:#9a9489}
+  .search-box .go{background:var(--navy);color:var(--gold-soft);border:1px solid var(--navy);padding:10px 16px;font-size:13px;letter-spacing:.08em;transition:.2s}
+  .search-box .go:hover{background:var(--teal);border-color:var(--teal)}
+  .quick{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;color:rgba(246,242,234,.5)}
+  .quick button{background:rgba(246,242,234,.08);border:1px solid rgba(246,242,234,.14);color:rgba(246,242,234,.78);padding:4px 10px;font-size:12px;border-radius:999px;transition:.2s}
+  .quick button:hover{background:rgba(232,200,143,.16);border-color:rgba(232,200,143,.45);color:#fff}
+
+  .hero-side{border-left:1px solid rgba(232,200,143,.2);padding-left:32px;display:grid;gap:22px}
+  .snapshot-label{font-size:11px;letter-spacing:.16em;color:rgba(246,242,234,.45);margin:0 0 4px}
+  .snapshot-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px 28px}
+  .stat strong{font-family:var(--serif);font-size:34px;font-weight:600;color:#fff;line-height:1;letter-spacing:.02em}
+  .stat strong span{font-family:var(--sans);font-size:13px;color:var(--gold-soft);margin-left:4px;font-weight:400}
+  .stat p{margin:7px 0 0;font-size:12px;color:rgba(246,242,234,.58)}
+
+  /* ---------- Section base ---------- */
+  section{padding:74px 0}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:34px}
+  .sec-kicker{font-size:11px;letter-spacing:.2em;color:var(--gold);margin:0 0 10px;display:flex;align-items:center;gap:10px}
+  .sec-kicker::before{content:"";width:20px;height:1px;background:var(--gold)}
+  h2{font-family:var(--serif);font-size:clamp(26px,3vw,36px);line-height:1.25;margin:0;font-weight:600}
+  .sec-desc{max-width:430px;margin:0;color:var(--muted);font-size:14px}
+
+  /* ---------- Paths ---------- */
+  .paths{background:#fbf8f2;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .path-layout{display:grid;grid-template-columns:360px 1fr;gap:0;border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow)}
+  .path-tabs{display:flex;flex-direction:column;border-right:1px solid var(--line)}
+  .path-tab{text-align:left;background:transparent;border:0;border-bottom:1px solid var(--line);padding:24px 26px;display:grid;grid-template-columns:38px 1fr;gap:14px;align-items:start;color:var(--ink);position:relative;transition:.2s}
+  .path-tab:last-child{border-bottom:0}
+  .path-tab .num{font-family:var(--serif);font-size:13px;color:var(--gold);border:1px solid rgba(194,138,61,.45);width:30px;height:30px;display:grid;place-items:center}
+  .path-tab .pt-title{display:block;font-size:16px;font-weight:600;line-height:1.4}
+  .path-tab .pt-sub{display:block;margin-top:4px;font-size:12.5px;color:var(--muted);line-height:1.5}
+  .path-tab:hover{background:#faf4e9}
+  .path-tab.active{background:var(--navy);color:#f6f2ea}
+  .path-tab.active .pt-sub{color:rgba(246,242,234,.6)}
+  .path-tab.active .num{border-color:var(--gold);color:var(--gold-soft);background:rgba(232,200,143,.08)}
+  .path-tab.active::after{content:"";position:absolute;right:-1px;top:50%;transform:translateY(-50%);border:8px solid transparent;border-right-color:var(--card)}
+  .path-panel{padding:34px 38px;display:flex;flex-direction:column;min-height:300px}
+  .path-panel .p-label{font-size:11px;letter-spacing:.16em;color:var(--gold);margin:0 0 8px}
+  .path-panel h3.pt{font-family:var(--serif);font-size:24px;margin:0 0 8px;font-weight:600}
+  .path-panel .p-desc{color:var(--muted);font-size:14px;margin:0 0 22px}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 26px;padding:0;list-style:none}
+  .steps li{border-top:2px solid var(--gold-soft);padding-top:12px;position:relative}
+  .steps li .s-n{font-family:var(--mono);font-size:11px;color:var(--gold);display:block;margin-bottom:5px}
+  .steps li strong{display:block;font-size:13.5px;margin-bottom:3px}
+  .steps li span{font-size:11.5px;color:var(--muted);line-height:1.45;display:block}
+  .path-cta{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;margin-top:auto;background:var(--ink);color:#fff;padding:11px 18px;font-size:13px;letter-spacing:.04em;transition:.2s}
+  .path-cta:hover{background:var(--teal)}
+
+  /* ---------- Map ---------- */
+  .map-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+  .search-meta{font-size:13px;color:var(--teal);min-height:20px}
+  .reset-btn{background:transparent;border:1px solid var(--line);padding:6px 12px;font-size:12px;color:var(--muted)}
+  .reset-btn:hover{border-color:var(--gold);color:var(--ink)}
+  .groups{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .group-card{background:var(--card);border:1px solid var(--line);padding:22px 22px 20px;display:flex;flex-direction:column;gap:14px;transition:.25s;position:relative}
+  .group-card:hover{border-color:#cdbfa5;box-shadow:var(--shadow);transform:translateY(-2px)}
+  .group-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+  .group-head .g-num{font-family:var(--serif);font-size:12px;color:var(--gold);letter-spacing:.08em}
+  .group-head h3{margin:2px 0 0;font-size:17px;font-weight:650}
+  .group-head .g-count{font-family:var(--mono);font-size:11px;color:var(--muted);border:1px solid var(--line);padding:2px 8px;white-space:nowrap}
+  .group-desc{margin:0;font-size:12.5px;color:var(--muted);line-height:1.6}
+  .doc-list{display:flex;flex-wrap:wrap;gap:7px}
+  .doc-chip{border:1px solid #e8e0d2;background:#fbf8f2;padding:6px 9px 6px 10px;display:inline-flex;align-items:baseline;gap:7px;font-size:12px;color:var(--ink);transition:.18s;text-align:left}
+  .doc-chip .en{font-family:var(--mono);font-size:10px;color:#9b8c74}
+  .doc-chip:hover{border-color:var(--gold);background:#fff;color:#000}
+  .doc-chip.hidden,.group-card.hidden{display:none}
+  .empty-state{display:none;grid-column:1/-1;border:1px dashed var(--line);padding:40px;text-align:center;color:var(--muted);font-size:14px}
+  .empty-state.show{display:block}
+
+  /* ---------- Evidence ---------- */
+  .evidence{background:var(--navy);color:#f6f2ea;position:relative;overflow:hidden}
+  .evidence::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(232,200,143,.06) 1px,transparent 1px) 0 0/88px 100%,radial-gradient(700px 300px at 90% 100%,rgba(30,101,109,.4),transparent 70%);pointer-events:none}
+  .evidence .wrap{position:relative;z-index:1}
+  .evidence .sec-desc{color:rgba(246,242,234,.6)}
+  .evidence-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+  .levels{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+  .levels li{display:grid;grid-template-columns:84px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid rgba(232,200,143,.15);align-items:baseline}
+  .levels li:first-child{border-top:1px solid rgba(232,200,143,.15)}
+  .badge{display:inline-flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:.06em;padding:3px 9px;border:1px solid;white-space:nowrap}
+  .badge.primary{color:#f0cf9a;border-color:rgba(232,200,143,.5);background:rgba(232,200,143,.08)}
+  .badge.auth{color:#9ed3d6;border-color:rgba(158,211,214,.45);background:rgba(158,211,214,.08)}
+  .badge.second{color:#c9c3b7;border-color:rgba(201,195,183,.35)}
+  .badge.check{color:#e7a58f;border-color:rgba(231,165,143,.4);background:rgba(231,165,143,.08)}
+  .levels p{margin:0;font-size:13px;color:rgba(246,242,234,.72)}
+  .levels p strong{color:#fff;font-weight:600}
+  .maint{background:rgba(255,253,248,.05);border:1px solid rgba(232,200,143,.2);padding:26px}
+  .maint h3{margin:0 0 16px;font-family:var(--serif);font-size:19px;font-weight:600}
+  .maint-row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid rgba(232,200,143,.12);font-size:12.5px}
+  .maint-row:last-child{border-bottom:0}
+  .maint-row span:first-child{color:rgba(246,242,234,.55)}
+  .maint-row span:last-child{color:#f2e9d9;text-align:right}
+  .maint-code{margin-top:16px;background:rgba(0,0,0,.28);border:1px solid rgba(232,200,143,.15);padding:11px 13px;font-family:var(--mono);font-size:11px;color:#d9c8a8;overflow-x:auto}
+
+  /* ---------- Footer ---------- */
+  footer{padding:30px 0;background:#071420;color:rgba(246,242,234,.5);font-size:12px}
+  .foot-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  .foot-row a{color:var(--gold-soft);border-bottom:1px solid rgba(232,200,143,.3)}
+
+  .toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,16px);background:var(--ink);color:#fff;padding:10px 18px;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:50;box-shadow:0 12px 30px rgba(0,0,0,.25);max-width:calc(100vw - 40px)}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  @media (max-width:980px){
+    .hero{grid-template-columns:1fr;gap:42px;padding:52px 0 46px}
+    .hero-side{border-left:0;border-top:1px solid rgba(232,200,143,.2);padding:26px 0 0}
+    .path-layout{grid-template-columns:1fr}
+    .path-tabs{border-right:0;border-bottom:1px solid var(--line);flex-direction:row;overflow-x:auto}
+    .path-tab{border-bottom:0;border-right:1px solid var(--line);min-width:220px}
+    .path-tab.active::after{display:none}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .evidence-grid{grid-template-columns:1fr;gap:32px}
+  }
+  @media (max-width:720px){
+    .wrap{padding:0 18px}
+    .site-nav a:not(.proto-pill){display:none}
+    .groups{grid-template-columns:1fr}
+    section{padding:52px 0}
+    .sec-head{flex-direction:column;align-items:flex-start;gap:10px}
+    .path-panel{padding:26px 22px}
+    .steps{grid-template-columns:1fr}
+    .search-box{flex-wrap:nowrap}
+    .search-box .go{padding:9px 11px}
+  }
+</style>
+</head>
+<body>
+
+<div class="hero-shell">
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">核</span>
+        <span>分布式核心资料集<span class="brand-sub">DISTRIBUTED CORE BANKING</span></span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#paths">阅读路径</a>
+        <a href="#map">内容地图</a>
+        <a href="#evidence">证据分级</a>
+        <a href="02-case-atlas.html">案例图谱</a>
+        <a href="03-reader.html">文档阅读</a>
+        <a class="proto-pill" href="index.html">原型目录</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Open Knowledge Base · 2026 版</p>
+        <h1>把银行核心系统，<br>一次<em>读懂</em>。</h1>
+        <p class="hero-lead">从复式记账到主机下切，从热点账户到分布式事务。29 份文档按「整体到局部」组织：案例在前、方案在后，每个数字都标清来源与可信度。</p>
+        <div class="search-box" role="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+          <input id="docSearch" type="search" placeholder="搜索文档、案例或问题：热点账户 / 主机下切 / OceanBase" aria-label="搜索文档">
+          <button class="go" type="button" id="searchBtn">检索</button>
+        </div>
+        <div class="quick">
+          <span>试试</span>
+          <button type="button" data-q="热点账户">热点账户</button>
+          <button type="button" data-q="双余额">双余额</button>
+          <button type="button" data-q="GoldenDB">GoldenDB</button>
+          <button type="button" data-q="信用卡">信用卡</button>
+          <button type="button" data-q="信创">信创</button>
+        </div>
+      </div>
+      <aside class="hero-side" aria-label="仓库快照">
+        <div>
+          <p class="snapshot-label">REPOSITORY SNAPSHOT · 2026-12-19</p>
+          <div class="snapshot-grid">
+            <div class="stat"><strong>29<span>份</span></strong><p>正文与指南文档</p></div>
+            <div class="stat"><strong>12<span>份</span></strong><p>提炼方案与判据的知识层</p></div>
+            <div class="stat"><strong>41<span>家</span></strong><p>机构与厂商案例索引</p></div>
+            <div class="stat"><strong>16<span>条</span></strong><p>待核实证据缺口</p></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<section class="paths" id="paths">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">START HERE</p>
+        <h2>先选一条阅读路径</h2>
+      </div>
+      <p class="sec-desc">不必从第一篇读起。告诉网站你的角色或任务，它按依赖关系排好顺序，并标出每一步的产出。</p>
+    </div>
+
+    <div class="path-layout">
+      <div class="path-tabs" role="tablist" aria-label="阅读路径">
+        <button class="path-tab active" role="tab" data-path="beginner" aria-selected="true">
+          <span class="num">01</span><span><span class="pt-title">第一次接触核心系统</span><span class="pt-sub">先建立账本直觉，再理解「分布在哪」</span></span>
+        </button>
+        <button class="path-tab" role="tab" data-path="architect" aria-selected="false">
+          <span class="num">02</span><span><span class="pt-title">架构师 / 技术负责人</span><span class="pt-sub">从单元化、事务边界到迁移与安全闭环</span></span>
+        </button>
+        <button class="path-tab" role="tab" data-path="leader" aria-selected="false">
+          <span class="num">03</span><span><span class="pt-title">决策者 / 项目管理者</span><span class="pt-sub">先看别人怎么走通，再算投入与组织账</span></span>
+        </button>
+      </div>
+      <div class="path-panel" id="pathPanel">
+        <!-- rendered by JS -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="map">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">KNOWLEDGE MAP</p>
+        <h2>六组内容，一张地图</h2>
+      </div>
+      <p class="sec-desc">沿用仓库「整体 → 局部」的目录结构。输入关键词可即时过滤文档；点击带下划线的条目进入阅读器原型。</p>
+    </div>
+    <div class="map-top">
+      <div class="search-meta" id="searchMeta"></div>
+      <button class="reset-btn" type="button" id="resetSearch">清除筛选</button>
+    </div>
+
+    <div class="groups" id="groups">
+      <article class="group-card" data-group="1">
+        <div class="group-head">
+          <div><span class="g-num">GROUP 01</span><h3>全局认知</h3></div>
+          <span class="g-count">2 篇</span>
+        </div>
+        <p class="group-desc">先用一条时间线和一组概念，回答「是什么、从哪来」。适合作为全站入口。</p>
+        <div class="doc-list">
+          <button class="doc-chip" data-doc="timeline" data-title="timeline 发展时间线 2014 2026 政策 主机下切 AI 阶段"><span class="doc-name">发展时间线</span><span class="en">timeline.md</span></button>
+          <button class="doc-chip" data-doc="concepts" data-title="concepts 核心概念 复式记账 账户 强一致 概念辨析"><span class="doc-name">核心概念与工程判断</span><span class="en">concepts.md</span></button>
+        </div>
+      </article>
+
+      <article class="group-card" data-group="2">
+        <div class="group-head">
+          <div><span class="g-num">GROUP 02</span><h3>方案与工程</h3></div>
+          <span class="g-count">6 篇</span>
+        </div>
+        <p class="group-desc">可复用的方法与判据：架构、应用、迁移、交付、安全与测试六条工程主线。</p>
+        <div class="doc-list">
+          <button class="doc-chip" data-doc="architecture" data-title="architecture 分布式架构 单元化 多活 两地三中心 流量路由"><span class="doc-name">分布式架构</span><span class="en">architecture.md</span></button>
+          <button class="doc-chip" data-doc="application" data-title="application 应用架构 分布式事务 微服务 集成 松耦合"><span class="doc-name">应用架构</span><span class="en">application.md</span></button>
+          <button class="doc-chip" data-doc="migration" data-title="migration 迁移工程 不停机 双写 CDC 回放 灰度"><span class="doc-name">迁移工程</span><span class="en">migration.md</span></button>
+          <button class="doc-chip" data-doc="delivery" data-title="delivery 建设交付 实施 投入 成本 TCO 组织 WBS"><span class="doc-name">建设交付实施</span><span class="en">delivery.md</span></button>
+          <button class="doc-chip" data-doc="security" data-title="security 安全 合规 国密 密钥 数据分级 SBOM"><span class="doc-name">安全与合规</span><span class="en">security.md</span></button>
+          <button class="doc-chip" data-doc="testing" data-title="testing 测试 质量 混沌 压测 对账 回放"><span class="doc-name">测试与质量保障</span><span class="en">testing.md</span></button>
+        </div>
+      </article>
+
+      <article class="group-card" data-group="3">
+        <div class="group-head">
+          <div><span class="g-num">GROUP 03</span><h3>技术组件</h3></div>
+          <span class="g-count">3 篇</span>
+        </div>
+        <p class="group-desc">数据库、中间件与大数据平台：选型看场景，不只看榜单。</p>
+        <div class="doc-list">
+          <button class="doc-chip" data-doc="databases" data-title="databases 分布式数据库 OceanBase GoldenDB GaussDB TiDB TDSQL 选型"><span class="doc-name">分布式数据库</span><span class="en">databases.md</span></button>
+          <button class="doc-chip" data-doc="middleware" data-title="middleware 中间件 消息总线 EventMesh DeFiBus 缓存 容器 可观测性"><span class="doc-name">中间件</span><span class="en">middleware.md</span></button>
+          <button class="doc-chip" data-doc="bigdata" data-title="bigdata 大数据平台 数据湖 批流一体 微众 Linkis"><span class="doc-name">大数据平台</span><span class="en">bigdata.md</span></button>
+        </div>
+      </article>
+
+      <article class="group-card" data-group="4">
+        <div class="group-head">
+          <div><span class="g-num">GROUP 04</span><h3>基础设施与运维</h3></div>
+          <span class="g-count">4 篇</span>
+        </div>
+        <p class="group-desc">从机房、云底座到稳态运维与应急；金融信创的产业背景单列一篇。</p>
+        <div class="doc-list">
+          <button class="doc-chip" data-doc="infrastructure" data-title="infrastructure 基础设施 机房 网络 云 存储 灾备"><span class="doc-name">基础设施</span><span class="en">infrastructure.md</span></button>
+          <button class="doc-chip" data-doc="operations" data-title="operations 稳态运维 SLO 监控 变更 告警 成本"><span class="doc-name">稳态运维</span><span class="en">operations.md</span></button>
+          <button class="doc-chip" data-doc="ecc" data-title="ecc 运维应急 ECC 总控中心 UIOC 故障处置"><span class="doc-name">运维应急体系</span><span class="en">ecc.md</span></button>
+          <button class="doc-chip" data-doc="xinchuang" data-title="xinchuang 金融信创 国产化 鲲鹏 麒麟 一云多芯 政策"><span class="doc-name">金融信创生态全景</span><span class="en">xinchuang.md</span></button>
+        </div>
+      </article>
+
+      <article class="group-card" data-group="5">
+        <div class="group-head">
+          <div><span class="g-num">GROUP 05</span><h3>业务专题教程</h3></div>
+          <span class="g-count">7 篇</span>
+        </div>
+        <p class="group-desc">建模、渠道、账务、存款、贷款，以及信用卡与支付清算两个专题。</p>
+        <div class="doc-list">
+          <button class="doc-chip" data-doc="modeling" data-title="modeling 业务建模 领域模型 DDD BIAN 产品工厂"><span class="doc-name">业务建模与领域模型</span><span class="en">modeling.md</span></button>
+          <button class="doc-chip" data-doc="channels" data-title="channels 渠道 前置 综合前置 交易渠道 电子银行"><span class="doc-name">渠道与前置</span><span class="en">channels.md</span></button>
+          <button class="doc-chip" data-doc="accounting" data-title="accounting 账务处理 账户体系 热点账户 业会分离 双余额 日切 会计分录"><span class="doc-name">账务处理与账户体系</span><span class="en">accounting.md</span></button>
+          <button class="doc-chip" data-doc="deposits" data-title="deposits 存款 活期 定期 计息 结息 不动户"><span class="doc-name">存款业务</span><span class="en">deposits.md</span></button>
+          <button class="doc-chip" data-doc="loans" data-title="loans 贷款 授信 放款 还款 分期 计息"><span class="doc-name">贷款业务</span><span class="en">loans.md</span></button>
+          <button class="doc-chip" data-doc="credit-card" data-title="credit-card 信用卡核心 StarCard 额度树 卡账客 单元化"><span class="doc-name">信用卡核心</span><span class="en">credit-card.md</span></button>
+          <button class="doc-chip" data-doc="payments-reporting" data-title="payments-reporting 支付清算 监管报送 CNAPS 网联 银联 EAST 1104"><span class="doc-name">支付清算与监管报送</span><span class="en">payments-reporting.md</span></button>
+        </div>
+      </article>
+
+      <article class="group-card" data-group="6">
+        <div class="group-head">
+          <div><span class="g-num">GROUP 06</span><h3>实践、市场与查阅</h3></div>
+          <span class="g-count">5 篇</span>
+        </div>
+        <p class="group-desc">案例档案、厂商与产品、论文标准、学习资源，以及待核实清单。</p>
+        <div class="doc-list">
+          <button class="doc-chip" data-doc="cases" data-title="cases 银行实践案例 工商银行 农业银行 中国银行 建设银行 广发银行 微众银行"><span class="doc-name">银行实践案例</span><span class="en">cases.md</span></button>
+          <button class="doc-chip" data-doc="vendors" data-title="vendors 厂商 产品 长亮 神州信息 中电金信 Thought Machine Temenos"><span class="doc-name">厂商与产品</span><span class="en">vendors.md</span></button>
+          <button class="doc-chip" data-doc="papers" data-title="papers 论文 白皮书 标准 监管 39 号文 JR/T"><span class="doc-name">论文、白皮书与标准</span><span class="en">papers.md</span></button>
+          <button class="doc-chip" data-doc="resources" data-title="resources 学习资源 开源 课程 书单 社区"><span class="doc-name">学习资源</span><span class="en">resources.md</span></button>
+          <button class="doc-chip" data-doc="verification" data-title="verification 待核实 跟踪 清单 证据缺口"><span class="doc-name">待核实与跟踪清单</span><span class="en">verification.md</span></button>
+        </div>
+      </article>
+
+      <div class="empty-state" id="emptyState">没有匹配的文档。换一个关键词，或清除筛选。</div>
+    </div>
+  </div>
+</section>
+
+<section class="evidence" id="evidence">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker" style="color:var(--gold-soft)">TRUST LAYER</p>
+        <h2 style="color:#fff">每个数字，都能回到出处</h2>
+      </div>
+      <p class="sec-desc">来源分级不是装饰，而是筛选器：一手的结论可直接引用，二手与待核实必须带着限定词使用。</p>
+    </div>
+    <div class="evidence-grid">
+      <ul class="levels">
+        <li><span class="badge primary">一手</span><p><strong>银行 / 厂商官网、年报、公告、官方署名文章。</strong>可直接作为结论引用，仍以原文口径为准。</p></li>
+        <li><span class="badge auth">权威二手</span><p><strong>权威媒体或研究报告转述。</strong>用于补充脉络；关键数字回查原始披露。</p></li>
+        <li><span class="badge second">二手</span><p><strong>一般媒体或第三方转述。</strong>只能作为线索，不写成已实现结论。</p></li>
+        <li><span class="badge check">待核实</span><p><strong>仅有二手转述或搜索摘要线索。</strong>集中登记在 verification.md，逐条核实销项。</p></li>
+      </ul>
+      <aside class="maint">
+        <h3>持续维护，而不是一次性整理</h3>
+        <div class="maint-row"><span>文档与篇数</span><span>29 份 · 知识层 12 份</span></div>
+        <div class="maint-row"><span>案例索引</span><span>41 家机构与厂商</span></div>
+        <div class="maint-row"><span>待核实 / 跟踪项</span><span>16 条 / 11 条</span></div>
+        <div class="maint-row"><span>自动校验</span><span>内部链接 · 锚点 · 表格 · 索引覆盖</span></div>
+        <div class="maint-row"><span>外链巡检</span><span>每周一次 · 非阻断报告</span></div>
+        <div class="maint-code">$ python3 scripts/check_docs.py<br>markdown files: 29 · internal links: 514 · errors: 0</div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-row">
+    <span>原型 A · 知识门户型｜数据截至 2026-12-19，仅作网站设计演示，不构成实施或投资建议。</span>
+    <span>原创整理内容 CC BY-SA 4.0 · <a href="index.html">返回原型目录</a></span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  // ---------- Reading paths ----------
+  const PATHS = {
+    beginner: {
+      label: "路径 01 · 建立直觉",
+      title: "先懂账，再懂「分布式」",
+      desc: "不从中间件开始。先理解核心系统为什么难、难在哪，再回头看分布式解决了什么、又引入了什么。",
+      steps: [
+        ["核心概念", "concepts.md", "读懂复式记账、账户与强一致底线"],
+        ["发展时间线", "timeline.md", "用 2014—2026 四个阶段建立坐标"],
+        ["分布式架构", "architecture.md", "单元化、多活与流量路由是什么"],
+        ["账务处理", "accounting.md", "热点账户、业会分离、双余额日切"]
+      ],
+      cta: "从账务处理开始阅读 →",
+      href: "03-reader.html"
+    },
+    architect: {
+      label: "路径 02 · 工程方案",
+      title: "把架构、迁移与安全连成闭环",
+      desc: "这一路径按「怎么拆 → 事务放哪 → 怎么迁 → 怎么守底线」排列，适合方案评审前通读。",
+      steps: [
+        ["应用架构", "application.md", "微服务边界与分布式事务两条路线"],
+        ["迁移工程", "migration.md", "不停机换引擎、回放与灰度切换"],
+        ["测试与质量", "testing.md", "混沌、压测与四层对账"],
+        ["安全合规", "security.md", "国密、密钥体系与供应链治理"]
+      ],
+      cta: "打开文档阅读器 →",
+      href: "03-reader.html"
+    },
+    leader: {
+      label: "路径 03 · 决策视角",
+      title: "先看真实路径，再算组织与成本",
+      desc: "不从技术细节切入。先看不同规模银行怎么选路线，再用交付与成本框架校准预期。",
+      steps: [
+        ["实践案例", "cases.md", "大行收官、股份行分化、农信换芯"],
+        ["建设交付", "delivery.md", "五大建设模式与项目启动三件事"],
+        ["投入与成本", "delivery.md", "科技投入基线、五年 TCO 与组织保障"],
+        ["厂商与产品", "vendors.md", "交付格局与选型边界"]
+      ],
+      cta: "打开案例图谱 →",
+      href: "02-case-atlas.html"
+    }
+  };
+
+  const panel = document.getElementById('pathPanel');
+  function renderPath(key){
+    const p = PATHS[key];
+    panel.innerHTML = `
+      <p class="p-label">${p.label}</p>
+      <h3 class="pt">${p.title}</h3>
+      <p class="p-desc">${p.desc}</p>
+      <ol class="steps">
+        ${p.steps.map((s,i)=>`<li><span class="s-n">STEP 0${i+1}</span><strong>${s[0]}</strong><span>${s[2]}</span></li>`).join('')}
+      </ol>
+      <a class="path-cta" href="${p.href}">${p.cta}</a>
+    `;
+  }
+  document.querySelectorAll('.path-tab').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      document.querySelectorAll('.path-tab').forEach(b=>{b.classList.remove('active');b.setAttribute('aria-selected','false')});
+      btn.classList.add('active');btn.setAttribute('aria-selected','true');
+      renderPath(btn.dataset.path);
+    });
+  });
+  renderPath('beginner');
+
+  // ---------- Search filter ----------
+  const input = document.getElementById('docSearch');
+  const meta = document.getElementById('searchMeta');
+  const empty = document.getElementById('emptyState');
+  const groups = [...document.querySelectorAll('.group-card')];
+  const chips = [...document.querySelectorAll('.doc-chip')];
+  const toast = document.getElementById('toast');
+  let toastTimer;
+
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(()=>toast.classList.remove('show'), 2200);
+  }
+
+  function filterDocs(raw){
+    const q = raw.trim().toLowerCase();
+    let matched = 0;
+    chips.forEach(chip=>{
+      const hay = (chip.dataset.title + ' ' + chip.textContent).toLowerCase();
+      const ok = !q || hay.includes(q);
+      chip.classList.toggle('hidden', !ok);
+      if(ok && q) matched++;
+    });
+    groups.forEach(g=>{
+      const visible = [...g.querySelectorAll('.doc-chip:not(.hidden)')].length;
+      g.classList.toggle('hidden', !!q && visible === 0);
+    });
+    empty.classList.toggle('show', !!q && matched === 0);
+    meta.textContent = q ? `「${raw.trim()}」匹配 ${matched} 篇文档` : '';
+  }
+
+  input.addEventListener('input', e=>filterDocs(e.target.value));
+  input.addEventListener('keydown', e=>{
+    if(e.key === 'Enter'){
+      filterDocs(input.value);
+      document.getElementById('map').scrollIntoView({behavior:'smooth'});
+    }
+  });
+  document.getElementById('searchBtn').addEventListener('click',()=>{
+    filterDocs(input.value);
+    document.getElementById('map').scrollIntoView({behavior:'smooth'});
+  });
+  document.querySelectorAll('.quick button').forEach(b=>{
+    b.addEventListener('click',()=>{
+      input.value = b.dataset.q;
+      filterDocs(input.value);
+      document.getElementById('map').scrollIntoView({behavior:'smooth'});
+    });
+  });
+  document.getElementById('resetSearch').addEventListener('click',()=>{
+    input.value=''; filterDocs(''); input.focus();
+  });
+
+  // ---------- Doc clicks ----------
+  chips.forEach(chip=>{
+    chip.addEventListener('click',()=>{
+      const doc = chip.dataset.doc;
+      if(['accounting','architecture','concepts','application'].includes(doc)){
+        window.location.href = '03-reader.html';
+      } else if(['cases','timeline'].includes(doc)){
+        window.location.href = '02-case-atlas.html';
+      } else {
+        showToast(`原型演示：${chip.querySelector('.doc-name').textContent} 的文档页未展开`);
+      }
+    });
+  });
+</script>
+</body>
+</html>
