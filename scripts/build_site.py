@@ -1022,7 +1022,7 @@ def portal_html(index: dict) -> str:
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{SITE_NAME} — 案例、方案与判据</title>
+<title>{SITE_NAME}</title>
 <meta name="description" content="{SITE_NAME}：29 份文档，按「案例在前、方案在后」组织，覆盖账务、架构、迁移、数据库、信用卡、支付清算与监管报送。">
 <link rel="stylesheet" href="assets/site.css">
 </head>
