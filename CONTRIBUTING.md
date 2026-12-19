@@ -15,6 +15,7 @@
 | 可复用的方案、判据、避坑经验（架构 / 应用 / 迁移 / 交付 / 安全 / 测试 / 运维） | 对应知识层文档 | 与主题无关的原文摘抄 |
 | 数据库、中间件、大数据、基础设施、信创等产品与生态 | 对应组件 / 基础设施文档 | 单家银行完整案例（放 cases.md） |
 | 一手公众号 / 教程原文要点提炼 | `accounting.md` / `deposits.md` / `loans.md` / `channels.md` | 核心方案正文（应在知识层） |
+| 业务专题提炼（信用卡核心、支付清算与监管报送） | [credit-card.md](credit-card.md) / [payments-reporting.md](payments-reporting.md) | 与专题无关的单家机构全量档案（放 cases.md） |
 | 行业观察、披露渠道、学习资源、厂商清单 | [resources.md](resources.md) / [vendors.md](vendors.md) | cases.md |
 | 论文、白皮书、标准与报告 | [papers.md](papers.md) | — |
 

@@ -4,7 +4,7 @@
 >
 > **整理说明**：教程部分按时间倒序排列，每篇标注原文时间与链接；账户体系 4 篇作为深度展开置于文末。要点均基于公众号原文全文提炼，未逐字引用。作为作者个人经验分享，文中流程、数字与口径供理解参考，落地以本行规范与监管要求为准。
 >
-> **交叉阅读**：复式记账基础概念与账户概念总览见 [concepts.md](concepts.md)；应用侧怎么拆、怎么集成、事务放在哪一层见 [application.md](application.md)；哪家银行何时投产、规模数字见 [cases.md](cases.md)。
+> **交叉阅读**：复式记账基础概念与账户概念总览见 [concepts.md](concepts.md)；应用侧怎么拆、怎么集成、事务放在哪一层见 [application.md](application.md)；哪家银行何时投产、规模数字见 [cases.md](cases.md)；支付清算体系、对账差错与监管报送的业务专题见 [payments-reporting.md](payments-reporting.md)。
 
 ## 目录
 

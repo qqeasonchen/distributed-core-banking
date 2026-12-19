@@ -1,6 +1,6 @@
 # Distributed Core Banking System / 银行分布式核心系统资料集
 
-收集整理银行分布式核心系统（Distributed Core Banking System）的相关资料：核心概念、业务建模与领域模型、分布式架构、应用架构、迁移工程、建设交付实施、安全与合规、测试与质量保障、分布式数据库、中间件、大数据平台、基础设施、稳态运维与运维应急、金融信创生态全景、银行实践案例、厂商与产品、论文、白皮书与标准、学习资源，以及代堂鸣银行业务技术系列专题教程。目录按"整体到局部"组织，详见下方。
+收集整理银行分布式核心系统（Distributed Core Banking System）的相关资料：核心概念、业务建模与领域模型、分布式架构、应用架构、迁移工程、建设交付实施、安全与合规、测试与质量保障、分布式数据库、中间件、大数据平台、基础设施、稳态运维与运维应急、金融信创生态全景、银行实践案例、厂商与产品、论文、白皮书与标准、学习资源，以及信用卡核心、支付清算与监管报送等业务专题与代堂鸣银行业务技术系列专题教程。目录按"整体到局部"组织，详见下方。
 
 > **Core Banking**：银行支撑基础业务运转的后台核心系统（客户账户、存款、贷款、支付结算、总账会计）。
 >
@@ -54,8 +54,10 @@
 | [accounting.md](accounting.md) | **账务处理与账户体系**：第一部分工程方案（案例在前、方案在后）——热点账户、业会分离与会计引擎、双余额与毫秒级日切、产品工厂与参数化、数据标准与全链路追溯、账务底座六条不变量、专项业务账务处理，附痛点—方案速查表与来源；第二部分代堂鸣一手 14 篇——账务处理 10 篇（资金业务同业 / 定价利息核算 / 清算 / 内部户 / 错账 / 账务设计与分录 / 第三方支付账务 / 银行会计科普）+ 账户体系 4 篇（演进与层次 / 分类与结构模型 / 账户类型 / 银行卡） |
 | [deposits.md](deposits.md) | **存款业务**（7 篇）：存款（一/二）、支取方式、计提、自贸区、不动户/久悬户 |
 | [loans.md](loans.md) | **贷款业务**（8 篇）：贷款（一~四）、账单分期、贷款流程科普与入门 |
+| [credit-card.md](credit-card.md) | **信用卡核心**（业务专题，案例在前、方案在后）：信用卡核心与存款 / 借记卡核心的差异；六家股份行路径对比（中信 StarCard / 平安 A+ / 浦发 / 广发 / 民生 / 光大）与口径辨析；提炼六条判据——卡账客建模、额度树、单元化、联机批量与授权账务解耦、参数化、切换工艺 |
+| [payments-reporting.md](payments-reporting.md) | **支付清算与监管报送**（业务专题，案例在前、方案在后）：CNAPS2 大小额 / 超网 / 境内外币 / SAPS 与银联 / 网联 / 城银清 / 农信银 / CIPS；行内支付系统三层架构与支付中台；对账差错闭环与案例（四川 / 绍兴 / 天津 / 中关村 / 东莞等）；1104 / EAST / RCPMIS / 一表通、报送区 + 可信区、数据治理左移与湖仓双活 |
 
-> **篇数与打散去向**：本组四篇业务教程为「账务处理」10 篇、「渠道与前置」3 篇、「存款业务」7 篇、「贷款业务」8 篇独立成篇（文件名用英文）；业务建模一篇为跨案例方法提炼，不属于公众号文章。「银行核心系统」专辑 **51 篇**与「整体认知」**23 篇**已全部按主题打散融入前面各组文档——架构技术/灾备/微服务入 [architecture.md](architecture.md) 与 [application.md](application.md)，7×24/批量/双余额/产品工厂入 [accounting.md](accounting.md)，综合前置/交易渠道/电子银行入 [channels.md](channels.md)，分表分区/SQL/死锁/缓存入 [databases.md](databases.md) / [middleware.md](middleware.md)，账户体系/银行卡入 [accounting.md](accounting.md)、技术演进入 [concepts.md](concepts.md)，迁移方法论入 [migration.md](migration.md)、建设实施过程入 [delivery.md](delivery.md)、测试阶段方法与质量保障入 [testing.md](testing.md)，厂商名单入 [vendors.md](vendors.md)，金融科技观察（含 P2P 风险反思）与工程工具、职业成长入 [resources.md](resources.md)，CRS 入 [papers.md](papers.md)。跨专辑去重后共 **88 篇**，每篇保留原文链接。
+> **篇数与打散去向**：本组代堂鸣公众号教程为四篇——「账务处理」10 篇、「渠道与前置」3 篇、「存款业务」7 篇、「贷款业务」8 篇独立成篇（文件名用英文）；业务建模、信用卡核心、支付清算与监管报送三篇为跨案例或业务专题提炼，不属于公众号文章。「银行核心系统」专辑 **51 篇**与「整体认知」**23 篇**已全部按主题打散融入前面各组文档——架构技术/灾备/微服务入 [architecture.md](architecture.md) 与 [application.md](application.md)，7×24/批量/双余额/产品工厂入 [accounting.md](accounting.md)，综合前置/交易渠道/电子银行入 [channels.md](channels.md)，分表分区/SQL/死锁/缓存入 [databases.md](databases.md) / [middleware.md](middleware.md)，账户体系/银行卡入 [accounting.md](accounting.md)、技术演进入 [concepts.md](concepts.md)，迁移方法论入 [migration.md](migration.md)、建设实施过程入 [delivery.md](delivery.md)、测试阶段方法与质量保障入 [testing.md](testing.md)，厂商名单入 [vendors.md](vendors.md)，金融科技观察（含 P2P 风险反思）与工程工具、职业成长入 [resources.md](resources.md)，CRS 入 [papers.md](papers.md)。跨专辑去重后共 **88 篇**，每篇保留原文链接。
 
 ### 六、实践、市场与查阅
 
@@ -67,7 +69,7 @@
 | [resources.md](resources.md) | **学习资源**：开源项目（基础/金融中间件/核心实现与可观测性）及起源时间线、按角色查阅、社区、认证课程、书单、架构专题与迁移工程方法体系 |
 | [verification.md](verification.md) | **待核实与跟踪清单**：集中登记各文档「待核实」证据缺口与在建 / 观察项，给出核实路径、状态与销项约定 |
 
-从内容性质看，文档分为两层：`concepts.md` / `modeling.md` / `architecture.md` / `application.md` / `accounting.md` / `migration.md` / `delivery.md` / `security.md` / `testing.md` / `operations.md` 十份为**知识层**（分布在上方第一、二、四、五组），从业界主流真实实践提炼可复用的方案、判据与踩坑经验；其余为**资料层**（案例、厂商、论文、资源、待核实清单），[CONTRIBUTING.md](CONTRIBUTING.md) 为贡献维护指南。两层互不复述、交叉索引——案例档案在资料层，方法与知识点在概念/业务建模/分布式架构/应用架构/账务处理/迁移工程/建设交付/安全合规/测试质量/稳态运维十份文档。
+从内容性质看，文档分为两层：`concepts.md` / `modeling.md` / `architecture.md` / `application.md` / `accounting.md` / `credit-card.md` / `payments-reporting.md` / `migration.md` / `delivery.md` / `security.md` / `testing.md` / `operations.md` 十二份为**知识层**（分布在上方第一、二、四、五组），从业界主流真实实践提炼可复用的方案、判据与踩坑经验；其余为**资料层**（案例、厂商、论文、资源、待核实清单），[CONTRIBUTING.md](CONTRIBUTING.md) 为贡献维护指南。两层互不复述、交叉索引——案例档案在资料层，方法与知识点在概念/业务建模/分布式架构/应用架构/账务处理/信用卡核心/支付清算与监管报送/迁移工程/建设交付/安全合规/测试质量/稳态运维十二份文档。
 
 ## 来源标注约定
 
