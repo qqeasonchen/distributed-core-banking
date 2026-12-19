@@ -149,7 +149,7 @@
 ## 案例披露渠道
 
 - 银行官网新闻 / 年报（如 psbc.com、citicbank.com、boc.cn）
-- 《金融电子化》（[fcmag.com.cn](https://www.fcmag.com.cn/)）：银行业信息化官方期刊，核心改造案例主阵地；《中国金融电脑》常有架构负责人署名长文
+- 《金融电子化》（[icfcc.com](https://www.icfcc.com/col73/21)）：银行业信息化官方期刊，核心改造案例主阵地；《中国金融电脑》常有架构负责人署名长文
 - 厂商官网与公众号（腾讯云数据库、OceanBase、华为 GaussDB、中兴通讯 GoldenDB、中电金信）
 - 北京金融科技产业联盟、金融信创生态实验室等产业组织案例集
 

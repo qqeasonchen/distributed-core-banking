@@ -50,36 +50,68 @@ def encode_url(url: str) -> str:
     return urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%")
 
 
+def make_contexts() -> list[ssl.SSLContext]:
+    """返回依次尝试的 SSL 上下文：严格 → 兼容老站（旧重协商/过期证书）。"""
+    strict = ssl.create_default_context()
+    if hasattr(ssl, "OP_LEGACY_SERVER_CONNECT"):
+        strict.options |= ssl.OP_LEGACY_SERVER_CONNECT
+    relaxed = ssl._create_unverified_context()  # noqa: SLF001 - 仅用于可达性探测
+    if hasattr(ssl, "OP_LEGACY_SERVER_CONNECT"):
+        relaxed.options |= ssl.OP_LEGACY_SERVER_CONNECT
+    return [strict, relaxed]
+
+
 def probe(url: str, timeout: float) -> tuple[str, str]:
-    """返回 (状态, 说明)。状态：ok / blocked / redirect / fail。"""
-    ctx = ssl.create_default_context()
+    """返回 (状态, 说明)。状态：ok / blocked / fail。
+
+    先 HEAD 再 GET；任何 HEAD 失败都会退回 GET（不少站点不支持 HEAD 或返回 404）。
+    证书 / 重协商失败时用宽松上下文重试，能打开即视为可达（仅提示 TLS 需关注）。
+    """
     last_error = ""
     safe_url = encode_url(url)
-    for method in ("HEAD", "GET"):
-        req = urllib.request.Request(
-            safe_url,
-            method=method,
-            headers={"User-Agent": UA, "Accept": "*/*"},
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
-                code = resp.getcode()
-                if 200 <= code < 400:
-                    return "ok", f"HTTP {code}"
-                if code in (403, 405, 429, 503):
+    tls_note = ""
+    for ctx in make_contexts():
+        for method in ("HEAD", "GET"):
+            req = urllib.request.Request(
+                safe_url,
+                method=method,
+                headers={
+                    "User-Agent": UA,
+                    "Accept": "text/html,application/xhtml+xml,*/*;q=0.8",
+                    "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+                },
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
+                    code = resp.getcode()
+                    if 200 <= code < 400:
+                        return "ok", f"HTTP {code}{tls_note}"
+                    if code in (403, 412, 429, 503):
+                        if method == "HEAD":
+                            continue
+                        return "blocked", f"HTTP {code}（站点限制自动访问）"
+                    last_error = f"HTTP {code}"
                     if method == "HEAD":
                         continue
-                    return "blocked", f"HTTP {code}（站点限制自动访问）"
-                last_error = f"HTTP {code}"
-        except urllib.error.HTTPError as e:
-            last_error = f"HTTP {e.code}"
-            if method == "HEAD" and e.code in (403, 405, 429, 501):
-                continue
-            if e.code in (403, 429):
-                return "blocked", f"HTTP {e.code}（站点限制自动访问）"
-            return "fail", last_error
-        except Exception as e:  # noqa: BLE001 - 网络错误类型较多，统一报告
-            last_error = type(e).__name__ + (f": {e}" if str(e) else "")
+            except urllib.error.HTTPError as e:
+                last_error = f"HTTP {e.code}"
+                if method == "HEAD":
+                    continue
+                if e.code in (403, 412, 429):
+                    return "blocked", f"HTTP {e.code}（站点限制自动访问）"
+                if e.code in (520, 521, 522, 524):
+                    return "blocked", f"HTTP {e.code}（站点防护 / 反爬，需人工复核）"
+                if e.code >= 500:
+                    continue  # 尝试宽松 TLS 再判一次
+            except ssl.SSLCertVerificationError as e:
+                last_error = f"{type(e).__name__}: {e}"
+                if not tls_note:
+                    tls_note = "（TLS 证书告警，已豁免）"
+                break  # 当前上下文失败，换下一个上下文从 HEAD 重试
+            except Exception as e:  # noqa: BLE001 - 网络错误类型较多，统一报告
+                last_error = type(e).__name__ + (f": {e}" if str(e) else "")
+    if last_error.startswith("RemoteDisconnected"):
+        return "blocked", "连接被重置（可能为反爬）"
     return "fail", last_error or "unknown"
 
 

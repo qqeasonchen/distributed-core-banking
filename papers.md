@@ -146,7 +146,7 @@
 
 ## 会议 / 期刊
 
-- 《金融电子化》杂志（[fcmag.com.cn](https://www.fcmag.com.cn/)）：银行业信息化官方期刊，核心改造案例主阵地
+- 《金融电子化》杂志（[icfcc.com](https://www.icfcc.com/col73/21)）：银行业信息化官方期刊，核心改造案例主阵地
 - 《中国金融电脑》：常有银行架构负责人署名长文（如工行核心转型，见 [cases.md](cases.md)）
 - 技术大会：QCon / ArchSummit 金融科技专场、OceanBase DevCon、TiDB DevCon、DTCC（中国数据库技术大会）
 
